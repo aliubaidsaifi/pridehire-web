@@ -110,3 +110,9 @@ Schema describes what the site actually does today, never what it will do. If un
 - Arabic (/sa/ar/*) stays a 404 in production until a native reviewer reviews it and the owner approves it; the EN/AR toggle in the navbar only appears when both languages render.
 - Open: photo for /sa/restaurant-digital-menu (drop public/services/restaurant-digital-menu.webp, it is picked up automatically); menu delivery details (QR, languages) and the 3D menu card format are not claimed anywhere; Privacy/Terms link to the shared English pages.
 - To REVERSE: remove PH_SHOW_SA in Vercel and/or set `MARKETS.sa.locales.en.live: false`.
+
+## Saudi URL migration /sa -> /sa/en (Phase 1, branch seo/sa-en-migration, NOT merged yet)
+- Routes: `app/sa/(en)` -> `app/sa/en`; the restaurant page route is now `/sa/en/restaurant-menu-design` (content id stays `restaurant-digital-menu`). Arabic routes are untouched (`/sa/ar/*`, still a 404 in production); the Arabic restaurant slug (`restaurant-digital-menu`) is aligned with the English one in Phase 4.
+- Redirects: `next.config.js` `SA_REDIRECTS`, real 301 (`statusCode`), one hop, slash variants included, no catch-all. Keep for at least 12 months. Test: `node scripts/test-redirects.js <baseUrl>`.
+- Content: `scripts/content-relink.js` rewrote paths and English link targets only; approval statuses unchanged; each changed field has a `history` entry with the previous text. Phase 1B (compliance copy) is separate.
+- Known, pre-existing and NOT part of Phase 1: validator word-count errors on `about` sections.2 (38 words) and `hub` sections.7 (65 words).

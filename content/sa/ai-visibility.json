@@ -2,7 +2,7 @@
   "id": "ai-visibility",
   "market": "sa",
   "paths": {
-    "en": "/sa/ai-visibility",
+    "en": "/sa/en/ai-visibility",
     "ar": "/sa/ar/ai-visibility"
   },
   "cluster": "AI visibility / GEO",
@@ -499,7 +499,7 @@
         60
       ],
       "en": {
-        "text": "Request a [free website & SEO audit](/sa/free-audit) and tell us you are interested in AI visibility. We look at whether search and AI crawlers can reach your key pages, what your site says about your business, and what to fix first. The audit is a review of your website, with no commitment to buy anything afterwards.",
+        "text": "Request a [free website & SEO audit](/sa/en/free-audit) and tell us you are interested in AI visibility. We look at whether search and AI crawlers can reach your key pages, what your site says about your business, and what to fix first. The audit is a review of your website, with no commitment to buy anything afterwards.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -507,7 +507,13 @@
         "approvedAt": "2026-11-18T12:55:39.128Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Request a [free website & SEO audit](/sa/free-audit) and tell us you are interested in AI visibility. We look at whether search and AI crawlers can reach your key pages, what your site says about your business, and what to fix first. The audit is a review of your website, with no commitment to buy anything afterwards.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "اطلب [تدقيقًا مجانيًا لموقعك ولظهوره في محركات البحث](/sa/ar/free-audit) وأخبرنا أنك مهتم بالظهور في الذكاء الاصطناعي. نفحص هل تستطيع زواحف البحث والذكاء الاصطناعي الوصول إلى صفحاتك المهمة، وماذا يقول موقعك عن نشاطك، وما الذي يجب إصلاحه أولًا. التدقيق مراجعة لموقعك، دون أي التزام بالشراء بعده.",
@@ -553,7 +559,7 @@
       "required": false,
       "kind": "related",
       "en": {
-        "text": "Looking for a website or business automation? See what we offer businesses in [Khobar, Dammam and Dhahran](/sa).",
+        "text": "Looking for a website or business automation? See what we offer businesses in [Khobar, Dammam and Dhahran](/sa/en).",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -561,7 +567,13 @@
         "approvedAt": "2026-11-24T07:06:00.702Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Looking for a website or business automation? See what we offer businesses in [Khobar, Dammam and Dhahran](/sa).",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "تبحث عن موقع إلكتروني أو أتمتة للأعمال؟ تعرّف على ما نقدمه للشركات في [الخبر والدمام والظهران](/sa/ar).",
@@ -577,7 +589,7 @@
     }
   },
   "ctaHrefs": {
-    "en": "/sa/free-audit",
+    "en": "/sa/en/free-audit",
     "ar": "/sa/ar/free-audit"
   }
 }

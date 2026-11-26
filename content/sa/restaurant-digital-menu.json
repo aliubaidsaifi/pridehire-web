@@ -2,14 +2,14 @@
   "id": "restaurant-digital-menu",
   "market": "sa",
   "paths": {
-    "en": "/sa/restaurant-digital-menu",
+    "en": "/sa/en/restaurant-menu-design",
     "ar": "/sa/ar/restaurant-digital-menu"
   },
   "cluster": "restaurant digital menus + 3D menu cards (Saudi)",
   "notes": "NEW 2026-11-23, all DRAFT. Digital only, no printing. Facts used: digital menus for restaurants (already on the hub), 3D menu cards (owner, 2026-11-23), SFDA guide link (guide says rules cover electronic menus), remote from India + in-person via partner in Al Khobar. NOT claimed (unconfirmed): QR codes, languages, update process, hosting, ordering, timelines, prices, proof. OWNER: tell us what a menu delivery actually includes so these can be added.",
-  "ctaHref": "/sa/contact",
+  "ctaHref": "/sa/en/contact",
   "ctaHrefs": {
-    "en": "/sa/contact",
+    "en": "/sa/en/contact",
     "ar": "/sa/ar/contact"
   },
   "fields": {
@@ -217,7 +217,7 @@
         60
       ],
       "en": {
-        "text": "A 3D menu card shows your menu with three-dimensional visuals instead of a flat list, and is designed to be viewed on a phone or a screen. It is part of our [digital design service](/sa/graphic-design). Tell us your dishes and your brand style, and we agree the format and scope with you in writing.",
+        "text": "A 3D menu card shows your menu with three-dimensional visuals instead of a flat list, and is designed to be viewed on a phone or a screen. It is part of our [digital design service](/sa/en/graphic-design). Tell us your dishes and your brand style, and we agree the format and scope with you in writing.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -225,7 +225,13 @@
         "approvedAt": "2026-11-24T07:05:59.964Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "A 3D menu card shows your menu with three-dimensional visuals instead of a flat list, and is designed to be viewed on a phone or a screen. It is part of our [digital design service](/sa/graphic-design). Tell us your dishes and your brand style, and we agree the format and scope with you in writing.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "قائمة الطعام ثلاثية الأبعاد تعرض قائمتك بعناصر مرئية ثلاثية الأبعاد بدل قائمة مسطحة، وهي مصممة لتُعرض على الهاتف أو الشاشة. وهي جزء من [خدمة التصميم الرقمي](/sa/ar/graphic-design). أخبرنا بأطباقك وأسلوب علامتك، ونتفق معك كتابةً على الصيغة ونطاق العمل.",
@@ -275,7 +281,7 @@
         60
       ],
       "en": {
-        "text": "SFDA's own guide says its menu information rules cover electronic menus as well as physical ones. We have written a plain-language guide taken only from SFDA's documents: the [SFDA menu labelling guide](/sa/sfda-menu-labelling). What your menu shows stays your responsibility. We build the layout to support it.",
+        "text": "SFDA's own guide says its menu information rules cover electronic menus as well as physical ones. We have written a plain-language guide taken only from SFDA's documents: the [SFDA menu labelling guide](/sa/en/sfda-menu-labelling). What your menu shows stays your responsibility. We build the layout to support it.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -283,7 +289,13 @@
         "approvedAt": "2026-11-24T07:05:59.964Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "SFDA's own guide says its menu information rules cover electronic menus as well as physical ones. We have written a plain-language guide taken only from SFDA's documents: the [SFDA menu labelling guide](/sa/sfda-menu-labelling). What your menu shows stays your responsibility. We build the layout to support it.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "يقول دليل الهيئة العامة للغذاء والدواء نفسه إن قواعدها بشأن معلومات القوائم تشمل القوائم الإلكترونية كما تشمل الورقية. وقد أعددنا دليلًا مبسطًا مأخوذًا من وثائق الهيئة وحدها: [دليل وسم القوائم وفق الهيئة](/sa/ar/sfda-menu-labelling). وما تعرضه قائمتك يبقى مسؤوليتك، ونبني التصميم ليدعم ذلك.",
@@ -449,7 +461,7 @@
         60
       ],
       "en": {
-        "text": "Yes. We can design the menu together with your logo and brand identity through our [digital design service](/sa/graphic-design), and alongside your [website](/sa/web-development), so a customer sees the same look everywhere. You can also hire us for the menu on its own.",
+        "text": "Yes. We can design the menu together with your logo and brand identity through our [digital design service](/sa/en/graphic-design), and alongside your [website](/sa/en/web-development), so a customer sees the same look everywhere. You can also hire us for the menu on its own.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -457,7 +469,13 @@
         "approvedAt": "2026-11-24T07:05:59.964Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Yes. We can design the menu together with your logo and brand identity through our [digital design service](/sa/graphic-design), and alongside your [website](/sa/web-development), so a customer sees the same look everywhere. You can also hire us for the menu on its own.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "نعم. يمكننا تصميم القائمة مع شعارك وهويتك البصرية عبر [خدمة التصميم الرقمي](/sa/ar/graphic-design)، ومع [موقعك الإلكتروني](/sa/ar/web-development)، ليرى العميل الشكل نفسه في كل مكان. ويمكنك أيضًا طلب القائمة وحدها.",
@@ -619,7 +637,7 @@
       "required": false,
       "kind": "text",
       "en": {
-        "text": "Want a logo or brand first? See [digital graphic design for businesses in Khobar, Dammam and Dhahran](/sa/graphic-design).",
+        "text": "Want a logo or brand first? See [digital graphic design for businesses in Khobar, Dammam and Dhahran](/sa/en/graphic-design).",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -627,7 +645,13 @@
         "approvedAt": "2026-11-24T07:05:59.964Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Want a logo or brand first? See [digital graphic design for businesses in Khobar, Dammam and Dhahran](/sa/graphic-design).",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "تريد شعارًا أو هوية أولًا؟ تعرّف على [التصميم الجرافيكي الرقمي للشركات في الخبر والدمام والظهران](/sa/ar/graphic-design).",

@@ -2,14 +2,14 @@
   "id": "hub",
   "market": "sa",
   "paths": {
-    "en": "/sa",
+    "en": "/sa/en",
     "ar": "/sa/ar"
   },
   "cluster": "tri-city hub (Khobar / Dammam / Dhahran)",
   "notes": "Services on Saudi pages (owner, 2026-11-22): web development (incl. Arabic/RTL), restaurant digital menus, business automation incl. custom AI agents, graphic design (DIGITAL design only: logos, branding, 3D menu cards; NO printing; owner 2026-11-23). No digital marketing / SEO / ads, no flex printing, no staffing. No proof, no office wording, nothing on contracts/invoicing/VAT/ZATCA, no hours/time-zone/response-time/pricing claims. Arabic drafted by a non-native writer: unverified. REWRITTEN 2026-11-22: back to draft.",
-  "ctaHref": "/sa/free-audit",
+  "ctaHref": "/sa/en/free-audit",
   "ctaHrefs": {
-    "en": "/sa/free-audit",
+    "en": "/sa/en/free-audit",
     "ar": "/sa/ar/free-audit"
   },
   "fields": {
@@ -159,7 +159,7 @@
         60
       ],
       "en": {
-        "text": "We do four things: [website development](/sa/web-development), [digital menus for restaurants](/sa/restaurant-digital-menu), [business automation and AI agents](/sa/business-automation) and [digital graphic design](/sa/graphic-design). Websites include company sites and online stores, in English or Arabic. Design is digital only: we do not print. You can hire us for one service or combine them.",
+        "text": "We do four things: [website development](/sa/en/web-development), [digital menus for restaurants](/sa/en/restaurant-menu-design), [business automation and AI agents](/sa/en/business-automation) and [digital graphic design](/sa/en/graphic-design). Websites include company sites and online stores, in English or Arabic. Design is digital only: we do not print. You can hire us for one service or combine them.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -167,7 +167,13 @@
         "approvedAt": "2026-11-24T07:05:59.492Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "We do four things: [website development](/sa/web-development), [digital menus for restaurants](/sa/restaurant-digital-menu), [business automation and AI agents](/sa/business-automation) and [digital graphic design](/sa/graphic-design). Websites include company sites and online stores, in English or Arabic. Design is digital only: we do not print. You can hire us for one service or combine them.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "نقدم أربع خدمات: [تطوير المواقع الإلكترونية](/sa/ar/web-development)، و[القوائم الرقمية للمطاعم](/sa/ar/restaurant-digital-menu)، و[أتمتة الأعمال ووكلاء الذكاء الاصطناعي](/sa/ar/business-automation)، و[التصميم الجرافيكي الرقمي](/sa/ar/graphic-design). وتشمل المواقع مواقع الشركات والمتاجر الإلكترونية، بالعربية أو الإنجليزية. والتصميم رقمي فقط، فنحن لا نطبع. ويمكنك طلب خدمة واحدة أو الجمع بينها.",
@@ -333,7 +339,7 @@
         60
       ],
       "en": {
-        "text": "We design and build [business websites](/sa/web-development), landing pages and online stores, in English or Arabic. Arabic sites are built with proper right-to-left layout. Every site is built mobile-first and for fast loading, and structured so that search engines can read it clearly. We agree the pages, features and content with you at the start.",
+        "text": "We design and build [business websites](/sa/en/web-development), landing pages and online stores, in English or Arabic. Arabic sites are built with proper right-to-left layout. Every site is built mobile-first and for fast loading, and structured so that search engines can read it clearly. We agree the pages, features and content with you at the start.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -341,7 +347,13 @@
         "approvedAt": "2026-11-24T07:05:59.493Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "We design and build [business websites](/sa/web-development), landing pages and online stores, in English or Arabic. Arabic sites are built with proper right-to-left layout. Every site is built mobile-first and for fast loading, and structured so that search engines can read it clearly. We agree the pages, features and content with you at the start.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "نصمم وننفذ [مواقع الشركات](/sa/ar/web-development) وصفحات الهبوط والمتاجر الإلكترونية، بالعربية أو الإنجليزية. وتُبنى المواقع العربية بتخطيط صحيح من اليمين إلى اليسار. ويُبنى كل موقع للجوال أولًا وبسرعة تحميل عالية، ومهيّأ بحيث تقرأه محركات البحث بوضوح. ونتفق معك في البداية على الصفحات والمزايا والمحتوى.",
@@ -391,7 +403,7 @@
         60
       ],
       "en": {
-        "text": "We build digital menus for restaurants. SFDA has rules on calorie labelling for menus, and we have written a plain-language guide to them, taken only from SFDA’s own documents: the [SFDA menu labelling guide](/sa/sfda-menu-labelling). We agree the scope of your menu with you in writing before work starts.",
+        "text": "We build digital menus for restaurants. SFDA has rules on calorie labelling for menus, and we have written a plain-language guide to them, taken only from SFDA’s own documents: the [SFDA menu labelling guide](/sa/en/sfda-menu-labelling). We agree the scope of your menu with you in writing before work starts.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -399,7 +411,13 @@
         "approvedAt": "2026-11-24T07:05:59.493Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "We build digital menus for restaurants. SFDA has rules on calorie labelling for menus, and we have written a plain-language guide to them, taken only from SFDA’s own documents: the [SFDA menu labelling guide](/sa/sfda-menu-labelling). We agree the scope of your menu with you in writing before work starts.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "نبني قوائم رقمية للمطاعم. وللهيئة العامة للغذاء والدواء قواعد بشأن عرض السعرات الحرارية في القوائم، وقد أعددنا دليلًا مبسطًا لها مأخوذًا من وثائق الهيئة وحدها: [دليل وسم القوائم وفق الهيئة](/sa/ar/sfda-menu-labelling). ونتفق معك كتابةً على نطاق قائمتك قبل بدء العمل.",
@@ -449,7 +467,7 @@
         60
       ],
       "en": {
-        "text": "We build [business automation and custom AI agents](/sa/business-automation). Automation connects the tools you already use, so routine work such as replying to enquiries, following up leads and handling WhatsApp messages happens without someone doing it by hand. An AI agent can answer customer questions within rules we agree with you. We agree what to build before we build it.",
+        "text": "We build [business automation and custom AI agents](/sa/en/business-automation). Automation connects the tools you already use, so routine work such as replying to enquiries, following up leads and handling WhatsApp messages happens without someone doing it by hand. An AI agent can answer customer questions within rules we agree with you. We agree what to build before we build it.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -457,7 +475,13 @@
         "approvedAt": "2026-11-24T07:05:59.493Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "We build [business automation and custom AI agents](/sa/business-automation). Automation connects the tools you already use, so routine work such as replying to enquiries, following up leads and handling WhatsApp messages happens without someone doing it by hand. An AI agent can answer customer questions within rules we agree with you. We agree what to build before we build it.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "نبني [أتمتة الأعمال ووكلاء الذكاء الاصطناعي المخصصين](/sa/ar/business-automation). تربط الأتمتة الأدوات التي تستخدمها بالفعل، فتتم الأعمال الروتينية، مثل الرد على الاستفسارات ومتابعة العملاء المحتملين والتعامل مع رسائل واتساب، دون تدخل يدوي. ويمكن لوكيل الذكاء الاصطناعي الإجابة عن أسئلة العملاء ضمن قواعد نتفق عليها معك. ونتفق على ما سنبنيه قبل أن نبنيه.",
@@ -507,7 +531,7 @@
         60
       ],
       "en": {
-        "text": "We design [logos and full brand identities](/sa/graphic-design), and the materials that go with them: social media graphics, advertising graphics for online use and 3D menu cards for restaurants. Our service is digital design only, and we deliver digital files. We do not print, so any printing is arranged separately with a printer of your choice. Design can stand alone or be done alongside your website.",
+        "text": "We design [logos and full brand identities](/sa/en/graphic-design), and the materials that go with them: social media graphics, advertising graphics for online use and 3D menu cards for restaurants. Our service is digital design only, and we deliver digital files. We do not print, so any printing is arranged separately with a printer of your choice. Design can stand alone or be done alongside your website.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -515,7 +539,13 @@
         "approvedAt": "2026-11-24T07:05:59.493Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "We design [logos and full brand identities](/sa/graphic-design), and the materials that go with them: social media graphics, advertising graphics for online use and 3D menu cards for restaurants. Our service is digital design only, and we deliver digital files. We do not print, so any printing is arranged separately with a printer of your choice. Design can stand alone or be done alongside your website.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "نصمم [الشعارات والهويات البصرية الكاملة](/sa/ar/graphic-design) وما يرتبط بها: تصاميم وسائل التواصل الاجتماعي والتصاميم الإعلانية وقوائم الطعام ثلاثية الأبعاد للمطاعم. خدمتنا تصميمٌ رقمي فقط ونسلّم ملفات رقمية، ونحن لا نطبع، وتُرتَّب أي طباعة بشكل منفصل لدى المطبعة التي تختارها. ويمكن أن يكون التصميم خدمة مستقلة أو يُنفَّذ مع موقعك الإلكتروني.",
@@ -565,7 +595,7 @@
         60
       ],
       "en": {
-        "text": "Request a [free website audit](/sa/free-audit), or [send us a message](/sa/contact). Tell us about your business, what you want to achieve and any deadline you have in mind. We review your situation and reply with a recommendation and a proposed scope, so you can decide what makes sense without any obligation.",
+        "text": "Request a [free website audit](/sa/en/free-audit), or [send us a message](/sa/en/contact). Tell us about your business, what you want to achieve and any deadline you have in mind. We review your situation and reply with a recommendation and a proposed scope, so you can decide what makes sense without any obligation.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -573,7 +603,13 @@
         "approvedAt": "2026-11-24T07:05:59.493Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Request a [free website audit](/sa/free-audit), or [send us a message](/sa/contact). Tell us about your business, what you want to achieve and any deadline you have in mind. We review your situation and reply with a recommendation and a proposed scope, so you can decide what makes sense without any obligation.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit)، أو [راسلنا](/sa/ar/contact). أخبرنا عن نشاطك وما تريد تحقيقه وأي موعد نهائي لديك. سنراجع وضعك ونرد عليك بتوصية ونطاق عمل مقترح، لتقرر ما يناسبك دون أي التزام.",
@@ -619,7 +655,7 @@
       "required": false,
       "kind": "text",
       "en": {
-        "text": "Curious how AI assistants find and cite businesses? Read about [AI visibility](/sa/ai-visibility).",
+        "text": "Curious how AI assistants find and cite businesses? Read about [AI visibility](/sa/en/ai-visibility).",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -627,7 +663,13 @@
         "approvedAt": "2026-11-24T07:05:59.493Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Curious how AI assistants find and cite businesses? Read about [AI visibility](/sa/ai-visibility).",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "هل تتساءل كيف تجد مساعدات الذكاء الاصطناعي الشركات وتستشهد بها؟ اقرأ عن [الظهور في الذكاء الاصطناعي](/sa/ar/ai-visibility).",

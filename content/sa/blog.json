@@ -2,14 +2,14 @@
   "id": "blog",
   "market": "sa",
   "paths": {
-    "en": "/sa/blog",
+    "en": "/sa/en/blog",
     "ar": "/sa/ar/blog"
   },
   "cluster": "blog index (Saudi)",
   "notes": "NEW 2026-11-23, all DRAFT. Index only: the guide list is built from the Saudi guide pages (SFDA menu labelling, AI visibility) that are renderable in the current environment.",
-  "ctaHref": "/sa/contact",
+  "ctaHref": "/sa/en/contact",
   "ctaHrefs": {
-    "en": "/sa/contact",
+    "en": "/sa/en/contact",
     "ar": "/sa/ar/contact"
   },
   "fields": {

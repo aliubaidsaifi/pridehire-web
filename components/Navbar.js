@@ -46,7 +46,7 @@ function LangSwitch({ sw, className = '', onClick }) {
 }
 
 // On Saudi pages the audit and contact links go to the Saudi (+966 only) pages.
-const SA_PATHS = { '/free-audit': '/sa/free-audit', '/contact': '/sa/contact' };
+const SA_PATHS = { '/free-audit': '/sa/en/free-audit', '/contact': '/sa/en/contact' };
 
 // saNav (Saudi pages only, from lib/sa-nav.js): the Saudi service set, linking only to /sa pages. The global site uses NAV + SERVICES.
 export default function Navbar({ market = 'global', saNav = null }) {

@@ -2,14 +2,14 @@
   "id": "web-development",
   "market": "sa",
   "paths": {
-    "en": "/sa/web-development",
+    "en": "/sa/en/web-development",
     "ar": "/sa/ar/web-development"
   },
   "cluster": "web development (Saudi)",
   "notes": "Adapted from the owner-confirmed India web page (content/in/web-design-muzaffarnagar.json). No proof/stats/reviews/images, no timelines, prices, response times or hours. Arabic/RTL capability confirmed by the owner. No link to /services/* (global pages show +91).",
-  "ctaHref": "/sa/free-audit",
+  "ctaHref": "/sa/en/free-audit",
   "ctaHrefs": {
-    "en": "/sa/free-audit",
+    "en": "/sa/en/free-audit",
     "ar": "/sa/ar/free-audit"
   },
   "fields": {
@@ -507,7 +507,7 @@
         60
       ],
       "en": {
-        "text": "Request a [free website audit](/sa/free-audit), or [send us a message](/sa/contact). Tell us about your business, what you want to achieve and any deadline you have in mind. We review your situation and reply with a recommendation and a proposed scope, so you can decide what makes sense without any obligation.",
+        "text": "Request a [free website audit](/sa/en/free-audit), or [send us a message](/sa/en/contact). Tell us about your business, what you want to achieve and any deadline you have in mind. We review your situation and reply with a recommendation and a proposed scope, so you can decide what makes sense without any obligation.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -515,7 +515,13 @@
         "approvedAt": "2026-11-24T07:05:59.848Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Request a [free website audit](/sa/free-audit), or [send us a message](/sa/contact). Tell us about your business, what you want to achieve and any deadline you have in mind. We review your situation and reply with a recommendation and a proposed scope, so you can decide what makes sense without any obligation.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit)، أو [راسلنا](/sa/ar/contact). أخبرنا عن نشاطك وما تريد تحقيقه وأي موعد نهائي لديك. سنراجع وضعك ونرد عليك بتوصية ونطاق عمل مقترح، لتقرر ما يناسبك دون أي التزام.",
@@ -561,7 +567,7 @@
       "required": false,
       "kind": "text",
       "en": {
-        "text": "Need a logo or brand identity as well? See [graphic design for businesses in Khobar, Dammam and Dhahran](/sa/graphic-design).",
+        "text": "Need a logo or brand identity as well? See [graphic design for businesses in Khobar, Dammam and Dhahran](/sa/en/graphic-design).",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -569,7 +575,13 @@
         "approvedAt": "2026-11-24T07:05:59.848Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Need a logo or brand identity as well? See [graphic design for businesses in Khobar, Dammam and Dhahran](/sa/graphic-design).",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "تحتاج إلى شعار أو هوية بصرية أيضًا؟ تعرّف على [التصميم الجرافيكي للشركات في الخبر والدمام والظهران](/sa/ar/graphic-design).",

@@ -8,7 +8,7 @@
   "layout": "guide",
   "reviewedDate": "2026-11-21",
   "paths": {
-    "en": "/sa/sfda-menu-labelling",
+    "en": "/sa/en/sfda-menu-labelling",
     "ar": "/sa/ar/sfda-menu-labelling"
   },
   "cluster": "SFDA menu labelling guide (informational)",
@@ -2161,7 +2161,7 @@
     }
   },
   "ctaHrefs": {
-    "en": "/sa/contact",
+    "en": "/sa/en/contact",
     "ar": "/sa/ar/contact"
   }
 }

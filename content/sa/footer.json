@@ -3,14 +3,14 @@
   "market": "sa",
   "utility": true,
   "paths": {
-    "en": "/sa/footer-labels",
+    "en": "/sa/en/footer-labels",
     "ar": "/sa/ar/footer-labels"
   },
   "cluster": "Saudi footer + cookie banner labels (utility, no page of its own)",
   "notes": "NEW 2026-11-23, DRAFT. Labels only. The Saudi footer deliberately has NO office/address, NO Udyam/registration line and NO India number (Saudi blocklist: no office / registration wording). Privacy and Terms link to the shared /privacy and /terms pages (English). Not a page: utility=true keeps it out of the sitemap and llms.txt.",
-  "ctaHref": "/sa/contact",
+  "ctaHref": "/sa/en/contact",
   "ctaHrefs": {
-    "en": "/sa/contact",
+    "en": "/sa/en/contact",
     "ar": "/sa/ar/contact"
   },
   "fields": {

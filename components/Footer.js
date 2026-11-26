@@ -6,7 +6,7 @@ import { saFooterLink } from '@/lib/sa-links';
 import { inFooterLink } from '@/lib/in-links';
 import FooterContact from '@/components/FooterContact';
 
-const SA_PATHS = { '/free-audit': '/sa/free-audit', '/contact': '/sa/contact' };
+const SA_PATHS = { '/free-audit': '/sa/en/free-audit', '/contact': '/sa/en/contact' };
 
 const NAV_LEFT = [
   { label: 'Services', href: '/services' },

@@ -2,14 +2,14 @@
   "id": "graphic-design",
   "market": "sa",
   "paths": {
-    "en": "/sa/graphic-design",
+    "en": "/sa/en/graphic-design",
     "ar": "/sa/ar/graphic-design"
   },
   "cluster": "digital graphic design, logo / brand identity / 3D menu cards (Saudi)",
   "notes": "DIGITAL DESIGN ONLY (owner, 2026-11-23): logos, brand identity, social/ad graphics for online use, restaurant digital and 3D menu cards, delivered as digital files. We do not print. No claim about Arabic typography/lettering (capability not confirmed). 3D menu card wording is deliberately general: the owner must confirm what is delivered before approval. No proof, timelines, prices, response times or hours. No link to /services/*. REWRITTEN 2026-11-23: back to draft.",
-  "ctaHref": "/sa/contact",
+  "ctaHref": "/sa/en/contact",
   "ctaHrefs": {
-    "en": "/sa/contact",
+    "en": "/sa/en/contact",
     "ar": "/sa/ar/contact"
   },
   "fields": {
@@ -449,7 +449,7 @@
         60
       ],
       "en": {
-        "text": "Yes. Design can be done together with your [website](/sa/web-development) and your advertising graphics, so a customer sees the same look on your site, on social media and in your marketing materials. You can also hire us for design on its own, without a website.",
+        "text": "Yes. Design can be done together with your [website](/sa/en/web-development) and your advertising graphics, so a customer sees the same look on your site, on social media and in your marketing materials. You can also hire us for design on its own, without a website.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -457,7 +457,13 @@
         "approvedAt": "2026-11-24T07:06:00.225Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Yes. Design can be done together with your [website](/sa/web-development) and your advertising graphics, so a customer sees the same look on your site, on social media and in your marketing materials. You can also hire us for design on its own, without a website.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "نعم. يمكن تنفيذ التصميم مع [موقعك الإلكتروني](/sa/ar/web-development) والتصاميم الإعلانية، ليرى العميل الشكل نفسه في موقعك ووسائل التواصل ومواد التسويق. ويمكنك أيضًا طلب التصميم وحده دون موقع.",
@@ -619,7 +625,7 @@
       "required": false,
       "kind": "text",
       "en": {
-        "text": "Planning a website too? See [website development for businesses in Khobar, Dammam and Dhahran](/sa/web-development).",
+        "text": "Planning a website too? See [website development for businesses in Khobar, Dammam and Dhahran](/sa/en/web-development).",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -627,7 +633,13 @@
         "approvedAt": "2026-11-24T07:06:00.225Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Planning a website too? See [website development for businesses in Khobar, Dammam and Dhahran](/sa/web-development).",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "تخطط لموقع إلكتروني أيضًا؟ تعرّف على [تطوير المواقع الإلكترونية للشركات في الخبر والدمام والظهران](/sa/ar/web-development).",

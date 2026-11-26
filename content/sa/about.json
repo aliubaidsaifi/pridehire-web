@@ -2,14 +2,14 @@
   "id": "about",
   "market": "sa",
   "paths": {
-    "en": "/sa/about",
+    "en": "/sa/en/about",
     "ar": "/sa/ar/about"
   },
   "cluster": "about / company (Saudi)",
   "notes": "NEW 2026-11-23, all DRAFT. Facts only: Indian agency, works remotely, partner in Al Khobar for in-person meetings, four services, digital design only. NO stats, team photo, office, years, client counts or proof (the global About page has figures that must NOT be copied here).",
-  "ctaHref": "/sa/contact",
+  "ctaHref": "/sa/en/contact",
   "ctaHrefs": {
-    "en": "/sa/contact",
+    "en": "/sa/en/contact",
     "ar": "/sa/ar/contact"
   },
   "fields": {
@@ -217,7 +217,7 @@
         60
       ],
       "en": {
-        "text": "We offer four services: [website development](/sa/web-development), [digital menus for restaurants](/sa/restaurant-digital-menu), [business automation and AI agents](/sa/business-automation), and [digital graphic design](/sa/graphic-design). Design is digital only, and we do not print. You can hire us for one service or combine them.",
+        "text": "We offer four services: [website development](/sa/en/web-development), [digital menus for restaurants](/sa/en/restaurant-menu-design), [business automation and AI agents](/sa/en/business-automation), and [digital graphic design](/sa/en/graphic-design). Design is digital only, and we do not print. You can hire us for one service or combine them.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -225,7 +225,13 @@
         "approvedAt": "2026-11-24T07:05:59.614Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "We offer four services: [website development](/sa/web-development), [digital menus for restaurants](/sa/restaurant-digital-menu), [business automation and AI agents](/sa/business-automation), and [digital graphic design](/sa/graphic-design). Design is digital only, and we do not print. You can hire us for one service or combine them.",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "نقدم أربع خدمات: [تطوير المواقع الإلكترونية](/sa/ar/web-development) و[القوائم الرقمية للمطاعم](/sa/ar/restaurant-digital-menu) و[أتمتة الأعمال ووكلاء الذكاء الاصطناعي](/sa/ar/business-automation) و[التصميم الجرافيكي الرقمي](/sa/ar/graphic-design). والتصميم رقمي فقط، ونحن لا نطبع. ويمكنك طلب خدمة واحدة أو الجمع بينها.",

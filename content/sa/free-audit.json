@@ -2,7 +2,7 @@
   "id": "free-audit",
   "market": "sa",
   "paths": {
-    "en": "/sa/free-audit",
+    "en": "/sa/en/free-audit",
     "ar": "/sa/ar/free-audit"
   },
   "cluster": "utility: free audit page (+966 only)",

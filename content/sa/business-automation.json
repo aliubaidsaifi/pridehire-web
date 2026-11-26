@@ -2,14 +2,14 @@
   "id": "business-automation",
   "market": "sa",
   "paths": {
-    "en": "/sa/business-automation",
+    "en": "/sa/en/business-automation",
     "ar": "/sa/ar/business-automation"
   },
   "cluster": "business automation + AI agents (Saudi)",
   "notes": "Adapted from the owner-confirmed India page (content/in/business-automation-muzaffarnagar.json): workflow automation + custom AI agents. No video-call, timeline, price, hours or response-time claims. No proof or client counts. No link to /services/*.",
-  "ctaHref": "/sa/contact",
+  "ctaHref": "/sa/en/contact",
   "ctaHrefs": {
-    "en": "/sa/contact",
+    "en": "/sa/en/contact",
     "ar": "/sa/ar/contact"
   },
   "fields": {
@@ -561,7 +561,7 @@
       "required": false,
       "kind": "text",
       "en": {
-        "text": "Want a website to go with it? See [website development for businesses in Khobar, Dammam and Dhahran](/sa/web-development).",
+        "text": "Want a website to go with it? See [website development for businesses in Khobar, Dammam and Dhahran](/sa/en/web-development).",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -569,7 +569,13 @@
         "approvedAt": "2026-11-24T07:06:00.093Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Want a website to go with it? See [website development for businesses in Khobar, Dammam and Dhahran](/sa/web-development).",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          }
+        ]
       },
       "ar": {
         "text": "تريد موقعًا إلكترونيًا مع ذلك؟ تعرّف على [تطوير المواقع الإلكترونية للشركات في الخبر والدمام والظهران](/sa/ar/web-development).",

@@ -2,7 +2,7 @@
   "id": "contact",
   "market": "sa",
   "paths": {
-    "en": "/sa/contact",
+    "en": "/sa/en/contact",
     "ar": "/sa/ar/contact"
   },
   "cluster": "utility: contact page (+966 only)",

@@ -3,6 +3,27 @@
 // Permanent redirects (308 — treated like 301 by Google). Every source resolves in exactly one hop.
 const NZ_PAGES = ['web-design-auckland', 'seo-auckland', 'google-ads-auckland', 'meta-ads-auckland', 'ecommerce-auckland'];
 
+// Saudi English moved from /sa to /sa/en (approved migration). These are real 301s (statusCode, not `permanent`, which would send 308),
+// one hop to the FINAL url (slash variants included), query strings are kept by Next. Keep for at least 12 months.
+// Explicit list on purpose, no catch-all: an unknown /sa/<anything> must stay a proper 404. /sa/ar/* is never redirected.
+const SA_MOVED = ['web-development', 'graphic-design', 'business-automation', 'about', 'blog', 'sfda-menu-labelling', 'ai-visibility', 'contact', 'free-audit'];
+const SA_RENAMED = { 'restaurant-digital-menu': 'restaurant-menu-design' };
+const SA_REDIRECTS = [
+  { source: '/sa', destination: '/sa/en', statusCode: 301 },
+  { source: '/sa/', destination: '/sa/en', statusCode: 301 },
+  ...SA_MOVED.flatMap((slug) => [
+    { source: `/sa/${slug}`, destination: `/sa/en/${slug}`, statusCode: 301 },
+    { source: `/sa/${slug}/`, destination: `/sa/en/${slug}`, statusCode: 301 },
+  ]),
+  ...Object.entries(SA_RENAMED).flatMap(([from, to]) => [
+    { source: `/sa/${from}`, destination: `/sa/en/${to}`, statusCode: 301 },
+    { source: `/sa/${from}/`, destination: `/sa/en/${to}`, statusCode: 301 },
+  ]),
+  // trailing-slash variants of the NEW urls: also a 301 straight to the canonical no-slash URL
+  { source: '/sa/en/', destination: '/sa/en', statusCode: 301 },
+  { source: '/sa/en/:path+/', destination: '/sa/en/:path+', statusCode: 301 },
+];
+
 const nextConfig = {
   reactStrictMode: true,
   images: { formats: ['image/avif', 'image/webp'] },
@@ -20,6 +41,7 @@ const nextConfig = {
         { source: `/${slug}/`, destination: `/nz/${slug}`, permanent: true },
         { source: `/${slug}`, destination: `/nz/${slug}`, permanent: true },
       ]),
+      ...SA_REDIRECTS,
       { source: '/:path+/', destination: '/:path+', permanent: true }, // trailing-slash normalisation (must stay last)
     ];
   },
