@@ -50,7 +50,7 @@ export default function ShareLinks({ title, slug }) {
           )}
         </button>
       </div>
-      {copied && <span className="text-sm text-accent">Link copied</span>}
+      {copied && <span className="text-sm text-accent-ink">Link copied</span>}
     </div>
   );
 }

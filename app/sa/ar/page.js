@@ -1,10 +1,9 @@
 import { notFound } from 'next/navigation';
-import MarketContentPage from '@/components/MarketContentPage';
-import { loadRenderablePage, pageView, isDraftPreview } from '@/lib/market-pages';
-import { saNav } from '@/lib/sa-nav';
+import SaHomeV3 from '@/components/SaHomeV3';
+import { loadRenderablePage, pageView, homeView } from '@/lib/market-pages';
 import { buildMetadata } from '@/lib/seo';
 
-const ID = 'hub'; // content/sa/hub.json (ARABIC DRAFT: staged, dev preview only; a 404 in any production build until a native reviewer and the owner have approved it)
+const ID = 'hub'; // content/sa/hub.json (ARABIC DRAFT: a 404 in any production build until a native reviewer has reviewed it and the owner has approved it)
 
 export async function generateMetadata() {
   const page = loadRenderablePage('sa', ID, 'ar');
@@ -16,6 +15,7 @@ export async function generateMetadata() {
 export default function Page() {
   const page = loadRenderablePage('sa', ID, 'ar');
   if (!page) notFound(); // not approved, or not allowed to render here
-  const nav = saNav('ar');
-  return <MarketContentPage view={pageView(page, 'ar')} locale="ar-SA" draft={isDraftPreview(page, 'ar')} cards={nav.services ? { title: nav.services.label, items: nav.items } : null} audit={nav.cta} hub />;
+  const view = homeView(page, 'ar'); // strict parse of the homepage fields
+  if (!view) notFound(); // any required homepage field missing or malformed: fail closed
+  return <SaHomeV3 view={view} locale="ar-SA" />;
 }

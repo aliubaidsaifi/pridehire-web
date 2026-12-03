@@ -1,0 +1,821 @@
+{
+  "date": "2026-12-01",
+  "gitHead": "1904526",
+  "note": "On-site facts only. Null fields need external access (source named).",
+  "pages": {
+    "saudiContentPages": 27,
+    "routes": 54,
+    "nonUtility": 25,
+    "keywordTargetedPages": 21
+  },
+  "contentStatus": {
+    "english": {
+      "draft": 501,
+      "approved": 213
+    },
+    "arabic": {
+      "draft": 714
+    },
+    "arabicNativeReviewed": 0
+  },
+  "wordCounts": {
+    "englishTotal": 14799,
+    "arabicTotal": 11561
+  },
+  "answerEngine": {
+    "visibleQuestionSectionsEnglish": 210,
+    "visibleQuestionSectionsArabic": 210,
+    "answerLengthRule": "40-60 words per English answer (enforced by check-content)"
+  },
+  "structuredDataByDesign": [
+    "Organization",
+    "WebSite (language follows locale)",
+    "WebPage",
+    "Service (service pages)",
+    "BreadcrumbList",
+    "FAQPage (visible Q&A)"
+  ],
+  "perPage": {
+    "about": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/about",
+        "status": {
+          "draft": 7,
+          "approved": 9
+        },
+        "words": 351,
+        "questionSections": 5,
+        "titleChars": 54,
+        "descriptionChars": 142,
+        "internalLinks": 4,
+        "inboundFromContent": 0
+      },
+      "ar": {
+        "path": "/sa/ar/about",
+        "status": {
+          "draft": 16
+        },
+        "words": 259,
+        "questionSections": 5,
+        "titleChars": 44,
+        "descriptionChars": 118,
+        "internalLinks": 4,
+        "inboundFromContent": 0
+      }
+    },
+    "ai-visibility": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/ai-visibility",
+        "status": {
+          "approved": 17,
+          "draft": 1
+        },
+        "words": 490,
+        "questionSections": 6,
+        "titleChars": 55,
+        "descriptionChars": 154,
+        "internalLinks": 2,
+        "inboundFromContent": 1
+      },
+      "ar": {
+        "path": "/sa/ar/ai-visibility",
+        "status": {
+          "draft": 18
+        },
+        "words": 440,
+        "questionSections": 6,
+        "titleChars": 55,
+        "descriptionChars": 141,
+        "internalLinks": 2,
+        "inboundFromContent": 1
+      }
+    },
+    "arabic-seo": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/arabic-seo",
+        "status": {
+          "draft": 25
+        },
+        "words": 538,
+        "questionSections": 9,
+        "titleChars": 31,
+        "descriptionChars": 159,
+        "internalLinks": 4,
+        "inboundFromContent": 1
+      },
+      "ar": {
+        "path": "/sa/ar/arabic-seo",
+        "status": {
+          "draft": 25
+        },
+        "words": 431,
+        "questionSections": 9,
+        "titleChars": 26,
+        "descriptionChars": 145,
+        "internalLinks": 4,
+        "inboundFromContent": 1
+      }
+    },
+    "b2b-lead-generation": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/b2b-lead-generation",
+        "status": {
+          "draft": 25
+        },
+        "words": 549,
+        "questionSections": 9,
+        "titleChars": 39,
+        "descriptionChars": 158,
+        "internalLinks": 5,
+        "inboundFromContent": 2
+      },
+      "ar": {
+        "path": "/sa/ar/b2b-lead-generation",
+        "status": {
+          "draft": 25
+        },
+        "words": 408,
+        "questionSections": 9,
+        "titleChars": 43,
+        "descriptionChars": 112,
+        "internalLinks": 5,
+        "inboundFromContent": 2
+      }
+    },
+    "blog": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/blog",
+        "status": {
+          "draft": 4,
+          "approved": 2
+        },
+        "words": 42,
+        "questionSections": 0,
+        "titleChars": 40,
+        "descriptionChars": 85,
+        "internalLinks": 0,
+        "inboundFromContent": 0
+      },
+      "ar": {
+        "path": "/sa/ar/blog",
+        "status": {
+          "draft": 6
+        },
+        "words": 38,
+        "questionSections": 0,
+        "titleChars": 34,
+        "descriptionChars": 70,
+        "internalLinks": 0,
+        "inboundFromContent": 0
+      }
+    },
+    "business-automation": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/business-automation",
+        "status": {
+          "draft": 6,
+          "approved": 15
+        },
+        "words": 520,
+        "questionSections": 7,
+        "titleChars": 46,
+        "descriptionChars": 127,
+        "internalLinks": 1,
+        "inboundFromContent": 2
+      },
+      "ar": {
+        "path": "/sa/ar/business-automation",
+        "status": {
+          "draft": 21
+        },
+        "words": 434,
+        "questionSections": 7,
+        "titleChars": 64,
+        "descriptionChars": 118,
+        "internalLinks": 1,
+        "inboundFromContent": 2
+      }
+    },
+    "contact": {
+      "utility": true,
+      "en": {
+        "path": "/sa/en/contact",
+        "status": {
+          "approved": 33,
+          "draft": 5
+        },
+        "words": 143,
+        "questionSections": 0,
+        "titleChars": 33,
+        "descriptionChars": 140,
+        "internalLinks": 0,
+        "inboundFromContent": 14
+      },
+      "ar": {
+        "path": "/sa/ar/contact",
+        "status": {
+          "draft": 38
+        },
+        "words": 133,
+        "questionSections": 0,
+        "titleChars": 30,
+        "descriptionChars": 144,
+        "internalLinks": 0,
+        "inboundFromContent": 14
+      }
+    },
+    "creative-branding": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/creative-branding",
+        "status": {
+          "draft": 25
+        },
+        "words": 551,
+        "questionSections": 9,
+        "titleChars": 50,
+        "descriptionChars": 135,
+        "internalLinks": 7,
+        "inboundFromContent": 3
+      },
+      "ar": {
+        "path": "/sa/ar/creative-branding",
+        "status": {
+          "draft": 25
+        },
+        "words": 426,
+        "questionSections": 9,
+        "titleChars": 52,
+        "descriptionChars": 105,
+        "internalLinks": 7,
+        "inboundFromContent": 3
+      }
+    },
+    "ecommerce-websites": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/ecommerce-websites",
+        "status": {
+          "draft": 25
+        },
+        "words": 550,
+        "questionSections": 9,
+        "titleChars": 45,
+        "descriptionChars": 148,
+        "internalLinks": 5,
+        "inboundFromContent": 1
+      },
+      "ar": {
+        "path": "/sa/ar/ecommerce-websites",
+        "status": {
+          "draft": 25
+        },
+        "words": 416,
+        "questionSections": 9,
+        "titleChars": 41,
+        "descriptionChars": 118,
+        "internalLinks": 5,
+        "inboundFromContent": 1
+      }
+    },
+    "free-audit": {
+      "utility": true,
+      "en": {
+        "path": "/sa/en/free-audit",
+        "status": {
+          "approved": 40,
+          "draft": 4
+        },
+        "words": 215,
+        "questionSections": 0,
+        "titleChars": 45,
+        "descriptionChars": 154,
+        "internalLinks": 0,
+        "inboundFromContent": 17
+      },
+      "ar": {
+        "path": "/sa/ar/free-audit",
+        "status": {
+          "draft": 44
+        },
+        "words": 184,
+        "questionSections": 0,
+        "titleChars": 41,
+        "descriptionChars": 105,
+        "internalLinks": 0,
+        "inboundFromContent": 17
+      }
+    },
+    "google-ads": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/google-ads",
+        "status": {
+          "draft": 25
+        },
+        "words": 544,
+        "questionSections": 9,
+        "titleChars": 42,
+        "descriptionChars": 152,
+        "internalLinks": 4,
+        "inboundFromContent": 5
+      },
+      "ar": {
+        "path": "/sa/ar/google-ads",
+        "status": {
+          "draft": 25
+        },
+        "words": 408,
+        "questionSections": 9,
+        "titleChars": 38,
+        "descriptionChars": 137,
+        "internalLinks": 4,
+        "inboundFromContent": 5
+      }
+    },
+    "graphic-design": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/graphic-design",
+        "status": {
+          "draft": 6,
+          "approved": 17
+        },
+        "words": 597,
+        "questionSections": 8,
+        "titleChars": 54,
+        "descriptionChars": 133,
+        "internalLinks": 1,
+        "inboundFromContent": 6
+      },
+      "ar": {
+        "path": "/sa/ar/graphic-design",
+        "status": {
+          "draft": 23
+        },
+        "words": 442,
+        "questionSections": 8,
+        "titleChars": 73,
+        "descriptionChars": 124,
+        "internalLinks": 1,
+        "inboundFromContent": 6
+      }
+    },
+    "hub": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en",
+        "status": {
+          "draft": 55,
+          "approved": 2
+        },
+        "words": 1189,
+        "questionSections": 5,
+        "titleChars": 61,
+        "descriptionChars": 156,
+        "internalLinks": 0,
+        "inboundFromContent": 1
+      },
+      "ar": {
+        "path": "/sa/ar",
+        "status": {
+          "draft": 57
+        },
+        "words": 992,
+        "questionSections": 5,
+        "titleChars": 59,
+        "descriptionChars": 149,
+        "internalLinks": 0,
+        "inboundFromContent": 1
+      }
+    },
+    "industrial-websites": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/industrial-websites",
+        "status": {
+          "draft": 25
+        },
+        "words": 540,
+        "questionSections": 9,
+        "titleChars": 45,
+        "descriptionChars": 151,
+        "internalLinks": 4,
+        "inboundFromContent": 2
+      },
+      "ar": {
+        "path": "/sa/ar/industrial-websites",
+        "status": {
+          "draft": 25
+        },
+        "words": 407,
+        "questionSections": 9,
+        "titleChars": 38,
+        "descriptionChars": 120,
+        "internalLinks": 4,
+        "inboundFromContent": 2
+      }
+    },
+    "landing-pages": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/landing-pages",
+        "status": {
+          "draft": 25
+        },
+        "words": 556,
+        "questionSections": 9,
+        "titleChars": 40,
+        "descriptionChars": 147,
+        "internalLinks": 6,
+        "inboundFromContent": 5
+      },
+      "ar": {
+        "path": "/sa/ar/landing-pages",
+        "status": {
+          "draft": 25
+        },
+        "words": 406,
+        "questionSections": 9,
+        "titleChars": 38,
+        "descriptionChars": 124,
+        "internalLinks": 6,
+        "inboundFromContent": 5
+      }
+    },
+    "local-seo": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/local-seo",
+        "status": {
+          "draft": 25
+        },
+        "words": 550,
+        "questionSections": 9,
+        "titleChars": 40,
+        "descriptionChars": 151,
+        "internalLinks": 3,
+        "inboundFromContent": 1
+      },
+      "ar": {
+        "path": "/sa/ar/local-seo",
+        "status": {
+          "draft": 25
+        },
+        "words": 438,
+        "questionSections": 9,
+        "titleChars": 32,
+        "descriptionChars": 136,
+        "internalLinks": 3,
+        "inboundFromContent": 1
+      }
+    },
+    "logo-and-branding": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/logo-and-branding",
+        "status": {
+          "draft": 25
+        },
+        "words": 550,
+        "questionSections": 9,
+        "titleChars": 48,
+        "descriptionChars": 140,
+        "internalLinks": 5,
+        "inboundFromContent": 1
+      },
+      "ar": {
+        "path": "/sa/ar/logo-and-branding",
+        "status": {
+          "draft": 25
+        },
+        "words": 383,
+        "questionSections": 9,
+        "titleChars": 43,
+        "descriptionChars": 113,
+        "internalLinks": 5,
+        "inboundFromContent": 1
+      }
+    },
+    "meta-ads": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/meta-ads",
+        "status": {
+          "draft": 25
+        },
+        "words": 551,
+        "questionSections": 9,
+        "titleChars": 39,
+        "descriptionChars": 152,
+        "internalLinks": 6,
+        "inboundFromContent": 4
+      },
+      "ar": {
+        "path": "/sa/ar/meta-ads",
+        "status": {
+          "draft": 25
+        },
+        "words": 408,
+        "questionSections": 9,
+        "titleChars": 32,
+        "descriptionChars": 129,
+        "internalLinks": 6,
+        "inboundFromContent": 4
+      }
+    },
+    "performance-marketing-lead-generation": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/performance-marketing-lead-generation",
+        "status": {
+          "draft": 25
+        },
+        "words": 583,
+        "questionSections": 9,
+        "titleChars": 55,
+        "descriptionChars": 118,
+        "internalLinks": 7,
+        "inboundFromContent": 3
+      },
+      "ar": {
+        "path": "/sa/ar/performance-marketing-lead-generation",
+        "status": {
+          "draft": 25
+        },
+        "words": 439,
+        "questionSections": 9,
+        "titleChars": 52,
+        "descriptionChars": 111,
+        "internalLinks": 7,
+        "inboundFromContent": 3
+      }
+    },
+    "qr-menus": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/qr-menus",
+        "status": {
+          "draft": 25
+        },
+        "words": 564,
+        "questionSections": 9,
+        "titleChars": 50,
+        "descriptionChars": 146,
+        "internalLinks": 4,
+        "inboundFromContent": 1
+      },
+      "ar": {
+        "path": "/sa/ar/qr-menus",
+        "status": {
+          "draft": 25
+        },
+        "words": 413,
+        "questionSections": 9,
+        "titleChars": 37,
+        "descriptionChars": 126,
+        "internalLinks": 4,
+        "inboundFromContent": 1
+      }
+    },
+    "restaurant-digital-menu": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/restaurant-menu-design",
+        "status": {
+          "draft": 7,
+          "approved": 16
+        },
+        "words": 551,
+        "questionSections": 8,
+        "titleChars": 44,
+        "descriptionChars": 135,
+        "internalLinks": 3,
+        "inboundFromContent": 2
+      },
+      "ar": {
+        "path": "/sa/ar/restaurant-digital-menu",
+        "status": {
+          "draft": 23
+        },
+        "words": 405,
+        "questionSections": 8,
+        "titleChars": 46,
+        "descriptionChars": 140,
+        "internalLinks": 3,
+        "inboundFromContent": 2
+      }
+    },
+    "seo-digital-growth": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/seo-digital-growth",
+        "status": {
+          "draft": 25
+        },
+        "words": 553,
+        "questionSections": 9,
+        "titleChars": 41,
+        "descriptionChars": 132,
+        "internalLinks": 7,
+        "inboundFromContent": 6
+      },
+      "ar": {
+        "path": "/sa/ar/seo-digital-growth",
+        "status": {
+          "draft": 25
+        },
+        "words": 419,
+        "questionSections": 9,
+        "titleChars": 39,
+        "descriptionChars": 113,
+        "internalLinks": 7,
+        "inboundFromContent": 6
+      }
+    },
+    "sfda-menu-labelling": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/sfda-menu-labelling",
+        "status": {
+          "approved": 47
+        },
+        "words": 1324,
+        "questionSections": 20,
+        "titleChars": 57,
+        "descriptionChars": 140,
+        "internalLinks": 0,
+        "inboundFromContent": 2
+      },
+      "ar": {
+        "path": "/sa/ar/sfda-menu-labelling",
+        "status": {
+          "draft": 47
+        },
+        "words": 1192,
+        "questionSections": 20,
+        "titleChars": 55,
+        "descriptionChars": 147,
+        "internalLinks": 0,
+        "inboundFromContent": 2
+      }
+    },
+    "technical-seo": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/technical-seo",
+        "status": {
+          "draft": 25
+        },
+        "words": 545,
+        "questionSections": 9,
+        "titleChars": 32,
+        "descriptionChars": 150,
+        "internalLinks": 3,
+        "inboundFromContent": 2
+      },
+      "ar": {
+        "path": "/sa/ar/technical-seo",
+        "status": {
+          "draft": 25
+        },
+        "words": 407,
+        "questionSections": 9,
+        "titleChars": 32,
+        "descriptionChars": 135,
+        "internalLinks": 3,
+        "inboundFromContent": 2
+      }
+    },
+    "web-development": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/web-development",
+        "status": {
+          "draft": 6,
+          "approved": 15
+        },
+        "words": 504,
+        "questionSections": 7,
+        "titleChars": 35,
+        "descriptionChars": 131,
+        "internalLinks": 3,
+        "inboundFromContent": 7
+      },
+      "ar": {
+        "path": "/sa/ar/web-development",
+        "status": {
+          "draft": 21
+        },
+        "words": 373,
+        "questionSections": 7,
+        "titleChars": 53,
+        "descriptionChars": 100,
+        "internalLinks": 3,
+        "inboundFromContent": 7
+      }
+    },
+    "website-software-development": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/website-software-development",
+        "status": {
+          "draft": 25
+        },
+        "words": 586,
+        "questionSections": 9,
+        "titleChars": 51,
+        "descriptionChars": 152,
+        "internalLinks": 8,
+        "inboundFromContent": 6
+      },
+      "ar": {
+        "path": "/sa/ar/website-software-development",
+        "status": {
+          "draft": 25
+        },
+        "words": 437,
+        "questionSections": 9,
+        "titleChars": 44,
+        "descriptionChars": 124,
+        "internalLinks": 8,
+        "inboundFromContent": 6
+      }
+    },
+    "whatsapp-crm-lead-tracking": {
+      "utility": false,
+      "en": {
+        "path": "/sa/en/whatsapp-crm-lead-tracking",
+        "status": {
+          "draft": 25
+        },
+        "words": 563,
+        "questionSections": 9,
+        "titleChars": 45,
+        "descriptionChars": 137,
+        "internalLinks": 6,
+        "inboundFromContent": 3
+      },
+      "ar": {
+        "path": "/sa/ar/whatsapp-crm-lead-tracking",
+        "status": {
+          "draft": 25
+        },
+        "words": 423,
+        "questionSections": 9,
+        "titleChars": 52,
+        "descriptionChars": 110,
+        "internalLinks": 6,
+        "inboundFromContent": 3
+      }
+    }
+  },
+  "external": {
+    "searchConsole": {
+      "property": null,
+      "indexedPages": null,
+      "impressions28d": null,
+      "clicks28d": null,
+      "topQueriesEnglish": null,
+      "topQueriesArabic": null,
+      "source": "Search Console (property not yet confirmed)"
+    },
+    "analytics": {
+      "measurementIdWorking": "G-R6RK57HL12 (via GTM)",
+      "brokenMeasurementId": "G-4H8T26M1B9 (Google returns 404 for it)",
+      "organicSessionsSaudi": null,
+      "enquiriesByMarket": null,
+      "source": "GA4 (needs the GTM and ID corrections in the tracker, section 20)"
+    },
+    "aiVisibility": {
+      "promptSet": "docs/saudi/ai-visibility-prompts.json",
+      "runs": 0,
+      "mentionsOfPrideHire": null,
+      "citationsOfPridehireCom": null,
+      "aiReferralSessions": null,
+      "source": "manual prompt runs or an AI-visibility tool; AI referral event exists in code, no baseline date set"
+    },
+    "backlinksAndMentions": {
+      "referringDomains": null,
+      "brandMentions": null,
+      "source": "a backlink tool"
+    },
+    "keywordVolumes": {
+      "english": null,
+      "arabic": null,
+      "source": "Google Keyword Planner or a paid tool"
+    },
+    "fieldWebVitals": {
+      "lcp": null,
+      "inp": null,
+      "cls": null,
+      "source": "CrUX or real-user monitoring after launch"
+    }
+  }
+}

@@ -52,7 +52,7 @@ export default function LeadForm({ service = '' }) {
 
   return (
     <form onSubmit={submit} noValidate className="rounded-3xl border border-line bg-white p-6 shadow-soft sm:p-8">
-      <h3 className="font-display text-xl font-semibold tracking-tight text-ink">Get your free quote</h3>
+      <h2 className="font-display text-xl font-semibold tracking-tight text-ink">Get your free quote</h2>
       <p className="mt-1.5 text-sm text-muted">Fill this in and we’ll call you back within one business day.</p>
       <div className="mt-5 space-y-4">
         <input type="text" tabIndex={-1} autoComplete="off" aria-hidden="true" value={f.website} onChange={u('website')} className="absolute -left-[9999px] h-0 w-0 opacity-0" />

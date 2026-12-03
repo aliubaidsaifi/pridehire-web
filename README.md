@@ -62,7 +62,6 @@ components/
   CTA.js             # conversion band
   Footer.js          # minimal premium footer
   SmoothScroll.js    # Lenis ↔ GSAP ticker sync
-  PageHeader.js      # shared inner-page header
 
 animations/
   scrollAnimations.js  # reusable GSAP helpers: reveal, parallax, countUp

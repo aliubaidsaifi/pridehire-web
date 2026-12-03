@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { PROCESS, SITE, LOCAL_PAGE_DEFAULTS } from '@/lib/site';
+import { PROCESS, SITE, LOCAL_PAGE_DEFAULTS, LOCAL_PAGES } from '@/lib/site';
 import FAQ from '@/components/FAQ';
 
 // Server component. Page-specific strings come from `page` (falling back to LOCAL_PAGE_DEFAULTS); `page.faqs` overrides the shared FAQ.
@@ -77,6 +77,20 @@ export default function LocalPage({ page }) {
 
       <FAQ faqs={page.faqs} />
 
+      {/* Other New Zealand pages (internal links between the five NZ pages; no links to other markets) */}
+      <section className="py-14 sm:py-16" aria-labelledby="nz-more">
+        <div className="container-px">
+          <h2 id="nz-more" className="font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">More services in Auckland</h2>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {LOCAL_PAGES.filter((p) => p.slug !== page.slug).map((p) => (
+              <li key={p.slug}>
+                <Link href={`/nz/${p.slug}`} className="block rounded-2xl border border-line bg-white p-5 font-display text-lg font-semibold text-ink transition-colors hover:border-ink/25">{p.title}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="pb-24 sm:pb-32">
         <div className="container-px">
@@ -85,7 +99,7 @@ export default function LocalPage({ page }) {
               Ready to grow your business?
             </h2>
             <div className="mt-8">
-              <Link href="/free-audit" className="btn bg-accent text-white shadow-lift hover:bg-accent-dark">Get Free Website Audit</Link>
+              <Link href="/free-audit" className="btn bg-accent-ink text-white shadow-lift hover:bg-accent-ink-dark">Get Free Website Audit</Link>
             </div>
           </div>
         </div>

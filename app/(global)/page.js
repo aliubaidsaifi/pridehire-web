@@ -1,12 +1,13 @@
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import WhyUs from "@/components/WhyUs";
-import Reviews from "@/components/Reviews";
-import PortfolioPreview from "@/components/PortfolioPreview";
+import PortfolioShowcase from "@/components/PortfolioShowcase";
+import ProcessSteps from "@/components/ProcessSteps";
+import HomeFaq from "@/components/HomeFaq";
 import BlogPreview from "@/components/BlogPreview";
 import AuditCTA from "@/components/AuditCTA";
-import TrustStats from "@/components/TrustStats";
-import ClientMarquee from "@/components/ClientMarquee";
+import ClientStrip from "@/components/ClientStrip";
+import HomeApproach from "@/components/HomeApproach";
 import { WebPageSchema } from "@/components/Schema";
 import { buildMetadata } from "@/lib/seo";
 import { SITE } from "@/lib/site";
@@ -19,12 +20,13 @@ export default function HomePage() {
     <>
       <WebPageSchema path="/" name={TITLE} description={SITE.description} />
       <Hero />
-       <TrustStats />
+      <ClientStrip />
       <Services />
+      <PortfolioShowcase variant="home" />
       <WhyUs />
-      <ClientMarquee />
-      <Reviews />
-      <PortfolioPreview />
+      <ProcessSteps />
+      <HomeApproach />
+      <HomeFaq />
       <BlogPreview />
       <AuditCTA showPhones />
     </>

@@ -8,7 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "prebuild": "node scripts/check-lastmod.js",
+    "prebuild": "node scripts/check-lastmod.js && node scripts/check-content.js --guards",
     "lastmod:seed": "node scripts/lastmod.js --seed",
     "lastmod:staged": "node scripts/lastmod.js --staged",
     "hooks:install": "git config core.hooksPath .githooks",
@@ -22,14 +22,14 @@
     "gsap": "^3.12.7",
     "lenis": "^1.1.18",
     "marked": "^18.0.6",
-    "next": "^16.2.10",
+    "next": "^16.4.6",
     "react": "19.0.0",
     "react-dom": "19.0.0"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.20",
     "eslint": "^9.18.0",
-    "eslint-config-next": "^16.2.10",
+    "eslint-config-next": "^16.4.6",
     "postcss": "^8.4.49",
     "tailwindcss": "^3.4.17"
   }

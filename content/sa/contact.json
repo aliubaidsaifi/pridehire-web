@@ -178,18 +178,31 @@
       "required": true,
       "kind": "text",
       "en": {
-        "text": "We work remotely from India, and in person through our partner in Al Khobar.",
-        "reviewStatus": "approved",
+        "text": "We work remotely from India.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:06:00.344Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "We work remotely from India, and in person through our partner in Al Khobar.",
+            "replacedAt": "2026-11-30T17:00:15.815Z",
+            "by": "content-remove-inperson",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:06:00.344Z"
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "نعمل عن بُعد من الهند، وحضوريًا عبر شريكنا في الخبر.",
+        "text": "نعمل عن بُعد من الهند.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -197,7 +210,20 @@
         "approvedAt": null,
         "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "نعمل عن بُعد من الهند، وحضوريًا عبر شريكنا في الخبر.",
+            "replacedAt": "2026-11-30T17:00:15.816Z",
+            "by": "content-remove-inperson",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "card.call": {
@@ -919,6 +945,114 @@
       },
       "ar": {
         "text": "تواصل معنا",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "service.c1": {
+      "context": "Service option in the form drop-down: Website & Software Development",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Website & Software Development",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تطوير المواقع والبرمجيات",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "service.c2": {
+      "context": "Service option in the form drop-down: SEO & Digital Growth",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "SEO & Digital Growth",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "السيو والنمو الرقمي",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "service.c3": {
+      "context": "Service option in the form drop-down: Performance Marketing & Lead Generation",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Performance Marketing & Lead Generation",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "التسويق بالأداء وتوليد العملاء المحتملين",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "service.c4": {
+      "context": "Service option in the form drop-down: Creative & Branding Solutions",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Creative & Branding Solutions",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الحلول الإبداعية والهوية البصرية",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,

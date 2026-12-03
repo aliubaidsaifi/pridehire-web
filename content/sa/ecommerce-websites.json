@@ -1,0 +1,728 @@
+{
+  "id": "ecommerce-websites",
+  "market": "sa",
+  "paths": {
+    "en": "/sa/en/ecommerce-websites",
+    "ar": "/sa/ar/ecommerce-websites"
+  },
+  "cluster": "e-commerce websites (Saudi)",
+  "notes": "NEW 2026-11-30 (owner scope: four categories). Drafted from confirmed facts only: remote delivery from India, Arabic/RTL websites, scope agreed in writing, free audit, enquiries by form and WhatsApp. No prices, timelines, results, tool names, clients or Saudi presence. Arabic is an unreviewed draft, not native-reviewed. TO CONFIRM BEFORE APPROVAL: Platforms (custom build versus Salla, Zid or others) are NOT named. Confirm what we build on before naming any. | Payment gateways and shipping integrations are NOT named. Confirm which we integrate.",
+  "ctaHref": "/sa/en/free-audit",
+  "ctaHrefs": {
+    "en": "/sa/en/free-audit",
+    "ar": "/sa/ar/free-audit"
+  },
+  "fields": {
+    "meta.title": {
+      "context": "Browser tab / search result title",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Online Store Development for Saudi Businesses",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تطوير متاجر إلكترونية للشركات في السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "meta.description": {
+      "context": "Search result description",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "We build online stores for businesses in Saudi Arabia, in English or Arabic, with clear product pages, a simple checkout and a way to manage orders.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "نبني متاجر إلكترونية للشركات في السعودية، بالعربية أو الإنجليزية، بصفحات منتجات واضحة وطلب بسيط وطريقة لإدارة الطلبات.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "h1": {
+      "context": "Main page heading",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Online store development for businesses in Saudi Arabia",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تطوير المتاجر الإلكترونية للشركات في المملكة العربية السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "answer": {
+      "context": "Answer block directly under the heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "Pride Hire builds online stores for businesses in Saudi Arabia, in English, Arabic or both. We design clear product pages, a simple path from product to order, and a way for you to manage products and orders yourself. We agree the scope in writing first.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تبني Pride Hire متاجر إلكترونية للشركات في السعودية، بالعربية أو الإنجليزية أو بهما. نصمم صفحات منتجات واضحة ومسارًا بسيطًا من المنتج إلى الطلب، وطريقة لتدير بها المنتجات والطلبات بنفسك. ونتفق معك كتابةً على النطاق أولًا.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.heading": {
+      "context": "Section 1 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What does an online store include?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ماذا يتضمن المتجر الإلكتروني؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.answer": {
+      "context": "Section 1 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "A product catalogue, product pages, a shopping cart, a checkout and a way to manage products and orders. We agree the exact features with you in writing before work starts, so you know what is included and what would be extra.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كتالوج للمنتجات وصفحات لكل منتج وسلة تسوق وصفحة للدفع وطريقة لإدارة المنتجات والطلبات. نتفق معك كتابةً على الميزات بالتحديد قبل بدء العمل، لتعرف ما هو مشمول وما قد يُعدّ إضافة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.heading": {
+      "context": "Section 2 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Can the store be in Arabic?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل يمكن أن يكون المتجر بالعربية؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.answer": {
+      "context": "Section 2 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Yes. We build stores in Arabic, in English, or in both with a language switch. Arabic stores are laid out right to left, with Arabic product names, descriptions and page titles, which also helps customers searching in Arabic. Customers can switch language at any time.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "نعم. نبني المتاجر بالعربية أو بالإنجليزية أو باللغتين مع زر للتبديل. وتُصمَّم المتاجر العربية من اليمين إلى اليسار بأسماء منتجات وأوصاف وعناوين صفحات عربية، مما يفيد العملاء الذين يبحثون بالعربية. ويستطيع العميل تبديل اللغة في أي وقت.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.heading": {
+      "context": "Section 3 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do customers pay and receive orders?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف يدفع العملاء ويستلمون طلباتهم؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.answer": {
+      "context": "Section 3 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Payment and delivery options depend on your business and the services you use. We discuss them with you during scoping and confirm in writing which ones the store will support, rather than promise options before we know your needs. This keeps the scope honest and avoids surprises later.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تعتمد خيارات الدفع والتوصيل على نشاطك والخدمات التي تستخدمها. نناقشها معك عند تحديد النطاق ونؤكد لك كتابةً ما سيدعمه المتجر، دون وعود بخيارات قبل أن نعرف احتياجاتك. وهذا يُبقي النطاق صادقًا ويتجنب المفاجآت لاحقًا.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.4.heading": {
+      "context": "Section 4 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Will the store be found on Google?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل سيظهر المتجر في نتائج جوجل؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.4.answer": {
+      "context": "Section 4 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "We build the technical basics that help search engines read your products, such as clean page structure and fast pages. Rankings cannot be promised. Our [SEO services](/sa/en/seo-digital-growth) can help the store reach more shoppers. A store also needs good product descriptions and photographs.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "نهيئ الأساسيات التقنية التي تساعد محركات البحث على قراءة منتجاتك، مثل بنية الصفحات النظيفة وسرعتها. لا يمكن الوعد بترتيب معين. وقد تساعد [خدمات السيو](/sa/ar/seo-digital-growth) في وصول المتجر إلى مزيد من المتسوقين. كما يحتاج المتجر إلى أوصاف جيدة للمنتجات وصور واضحة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.5.heading": {
+      "context": "Section 5 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Who needs an online store?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "من يحتاج إلى متجر إلكتروني؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.5.answer": {
+      "context": "Section 5 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Businesses that want to sell products directly to customers online: a shop that wants an extra sales channel, a brand that sells only online, or a business that now takes orders by message and wants a clearer way to list products and receive orders.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الأنشطة التي تريد بيع منتجاتها مباشرة للعملاء عبر الإنترنت: محل يريد قناة بيع إضافية، أو علامة تبيع عبر الإنترنت فقط، أو نشاط يستقبل الطلبات اليوم بالرسائل ويريد طريقة أوضح لعرض المنتجات واستلام الطلبات.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cta.text": {
+      "context": "Button text at the end of the page (links to /sa/free-audit)",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Get your free website audit",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "احصل على تدقيق مجاني لموقعك",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "related": {
+      "context": "Optional closing line with one internal link",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Need product photos or packaging artwork? See [graphic design](/sa/en/graphic-design).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تحتاج صور منتجات أو تصاميم للتغليف؟ تعرّف على [التصميم الجرافيكي](/sa/ar/graphic-design).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "nav.label": {
+      "context": "Navbar dropdown item",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Online stores",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "المتاجر الإلكترونية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.heading": {
+      "context": "Section 6 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What do I receive?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ماذا أتسلم؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.answer": {
+      "context": "Section 6 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "A finished online store with the features we agreed in writing, such as product pages, a cart and a checkout, in English, Arabic or both. We deliver the store as a digital service. Packing, stock and delivery of your products remain your own business.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "متجرًا إلكترونيًا منجزًا بالميزات التي اتفقنا عليها كتابةً، مثل صفحات المنتجات والسلة وصفحة الدفع، بالعربية أو الإنجليزية أو بهما. نسلم المتجر كخدمة رقمية، أما تعبئة منتجاتك ومخزونها وتوصيلها فتبقى من شأن نشاطك.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.7.heading": {
+      "context": "Section 7 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What information do you need from me?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما المعلومات التي تحتاجونها مني؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.7.answer": {
+      "context": "Section 7 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "The products you want to sell, with names, descriptions, photos and the languages you need. Tell us how you plan to take payment and deliver orders, because we confirm in writing what the store will support. Send your logo and brand colours if you have them.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "المنتجات التي تريد بيعها بأسمائها وأوصافها وصورها واللغات التي تحتاجها. أخبرنا كيف تنوي استلام المبالغ وتوصيل الطلبات، لأننا نؤكد كتابةً ما سيدعمه المتجر. وأرسل الشعار وألوان علامتك إن وُجدت.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.heading": {
+      "context": "Section 8 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do we work together?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف نعمل معًا؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.answer": {
+      "context": "Section 8 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "You contact us through the form or on WhatsApp and describe what you sell. We reply with the next step and agree the features and scope with you in writing before work starts. The store is built remotely and reviewed with you before launch.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تتواصل معنا عبر النموذج أو واتساب وتصف ما تبيعه. نرد بالخطوة التالية ونتفق معك كتابةً على الميزات والنطاق قبل بدء العمل. يُبنى المتجر عن بُعد ويُراجَع معك قبل الإطلاق.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.9.heading": {
+      "context": "Section 9 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do I start?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف أبدأ؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.9.answer": {
+      "context": "Section 9 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Tell us what you sell and who buys it through a [free website audit](/sa/en/free-audit) request or the [contact page](/sa/en/contact). See also [website and software development](/sa/en/website-software-development). We reply with the next step and agree the scope with you in writing before any work begins.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "أخبرنا بما تبيعه ومن يشتريه عبر طلب [تدقيق مجاني](/sa/ar/free-audit) أو [صفحة التواصل](/sa/ar/contact). وتعرّف أيضًا على [تطوير المواقع والبرمجيات](/sa/ar/website-software-development). سنرد عليك بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي عمل.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    }
+  }
+}

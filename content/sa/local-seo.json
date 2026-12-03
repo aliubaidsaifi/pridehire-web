@@ -1,0 +1,728 @@
+{
+  "id": "local-seo",
+  "market": "sa",
+  "paths": {
+    "en": "/sa/en/local-seo",
+    "ar": "/sa/ar/local-seo"
+  },
+  "cluster": "local SEO (Saudi)",
+  "notes": "NEW 2026-11-30 (owner scope: four categories). Drafted from confirmed facts only: remote delivery from India, Arabic/RTL websites, scope agreed in writing, free audit, enquiries by form and WhatsApp. No prices, timelines, results, tool names, clients or Saudi presence. Arabic is an unreviewed draft, not native-reviewed. TO CONFIRM BEFORE APPROVAL: Pride Hire has no Saudi premises and will not create or imply a Saudi listing for itself. This page describes local SEO only for CLIENTS with a real location or service area.",
+  "ctaHref": "/sa/en/free-audit",
+  "ctaHrefs": {
+    "en": "/sa/en/free-audit",
+    "ar": "/sa/ar/free-audit"
+  },
+  "fields": {
+    "meta.title": {
+      "context": "Browser tab / search result title",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Local SEO for Businesses in Saudi Arabia",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "السيو المحلي للشركات في السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "meta.description": {
+      "context": "Search result description",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Local SEO for Saudi businesses with a real shop, office or service area: Google Business Profile, local pages, reviews and consistent business details.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "السيو المحلي للشركات السعودية التي لها متجر أو مكتب أو منطقة خدمة حقيقية: ملف النشاط في جوجل وصفحات محلية والتقييمات وبيانات نشاط متسقة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "h1": {
+      "context": "Main page heading",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Local SEO for businesses in Saudi Arabia",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "السيو المحلي للشركات في المملكة العربية السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "answer": {
+      "context": "Answer block directly under the heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "Local SEO helps customers nearby find a business when they search on Google or Maps. For businesses in Saudi Arabia with a real shop, office or service area, we improve the Google Business Profile, local pages and consistent business details.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "يساعد السيو المحلي العملاء القريبين على العثور على نشاطك حين يبحثون في جوجل أو الخرائط. وللشركات في السعودية التي لها متجر أو مكتب أو منطقة خدمة حقيقية، نحسّن ملف النشاط في جوجل والصفحات المحلية وبيانات النشاط المتسقة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.heading": {
+      "context": "Section 1 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What is local SEO?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما السيو المحلي؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.answer": {
+      "context": "Section 1 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "It is the work that helps your business appear when people search for a service near them, for example in Google Maps. It uses your Google Business Profile, your website pages, your business details and customer reviews. Reviews from real customers matter too.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هو العمل الذي يساعد نشاطك على الظهور حين يبحث الناس عن خدمة قريبة منهم، مثل البحث في خرائط جوجل. ويعتمد على ملف نشاطك في جوجل وصفحات موقعك وبيانات نشاطك وتقييمات العملاء. وتهم كذلك تقييمات العملاء الحقيقيين.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.heading": {
+      "context": "Section 2 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Who can use local SEO?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "من يستفيد من السيو المحلي؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.answer": {
+      "context": "Section 2 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Businesses with a real location that customers can visit, or a genuine service area. Google does not allow a profile for a business that has no real location, so we tell you honestly if local SEO is not suitable for you.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الأنشطة التي لها موقع حقيقي يزوره العملاء، أو منطقة خدمة حقيقية. لا تسمح جوجل بملف لنشاط ليس له موقع حقيقي، لذلك نخبرك بصدق إذا لم يكن السيو المحلي مناسبًا لك.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.heading": {
+      "context": "Section 3 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What do you do for local SEO?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ماذا تفعلون في السيو المحلي؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.answer": {
+      "context": "Section 3 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "We review and improve your Google Business Profile, make sure your name, address and phone number are the same everywhere, build pages for the areas you serve, and set up a simple way to ask customers for reviews. Everything we publish about your business is true and verifiable.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "نراجع ملف نشاطك في جوجل ونحسّنه، ونتأكد من أن الاسم والعنوان ورقم الهاتف متطابقة في كل مكان، ونبني صفحات للمناطق التي تخدمها، ونعد طريقة بسيطة لطلب التقييمات من العملاء. وكل ما ننشره عن نشاطك صحيح ويمكن التحقق منه.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.4.heading": {
+      "context": "Section 4 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Can you create a Google Business Profile for me?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل يمكنكم إنشاء ملف نشاط في جوجل لي؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.4.answer": {
+      "context": "Section 4 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "We can help set up a profile if your business is eligible. The business must be real, and the details must be true. We do not create profiles for places that do not exist or invent reviews. Google may ask for proof before approving a profile.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "يمكننا المساعدة في إعداد الملف إذا كان نشاطك مؤهلًا. يجب أن يكون النشاط حقيقيًا والبيانات صحيحة. ولا ننشئ ملفات لأماكن غير موجودة ولا نختلق تقييمات. وقد تطلب جوجل إثباتًا قبل الموافقة على الملف.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.5.heading": {
+      "context": "Section 5 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Who needs local SEO?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "من يحتاج إلى السيو المحلي؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.5.answer": {
+      "context": "Section 5 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Businesses with a real shop, office, clinic or workshop that customers visit, or a genuine service area. Customers searching on a phone for a service near them are the audience. A business that works only online usually does not qualify for a map listing.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الأنشطة التي لها محل أو مكتب أو عيادة أو ورشة حقيقية يزورها العملاء، أو منطقة خدمة حقيقية. والجمهور هو من يبحث بهاتفه عن خدمة قريبة منه. أما النشاط الذي يعمل عبر الإنترنت فقط فلا يكون مؤهلًا عادةً لقائمة على الخريطة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cta.text": {
+      "context": "Button text at the end of the page (links to /sa/free-audit)",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Get your free website audit",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "احصل على تدقيق مجاني لموقعك",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "related": {
+      "context": "Optional closing line with one internal link",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Local pages work best on a good site. See [website development](/sa/en/web-development).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تنجح الصفحات المحلية أكثر على موقع جيد. تعرّف على [تطوير المواقع](/sa/ar/web-development).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "nav.label": {
+      "context": "Navbar dropdown item",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Local SEO",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "السيو المحلي",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.heading": {
+      "context": "Section 6 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What do I receive?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ماذا أتسلم؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.answer": {
+      "context": "Section 6 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "The work agreed in writing, such as a review of your Google Business Profile, corrections to inconsistent business details, local pages for the areas you serve, and a simple way to ask customers for reviews. We do not promise a position on the map.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "العمل المتفق عليه كتابةً، مثل مراجعة ملف نشاطك في جوجل، وتصحيح بيانات النشاط غير المتسقة، وصفحات محلية للمناطق التي تخدمها، وطريقة بسيطة لطلب التقييمات من العملاء. ولا نعد بمركز معين على الخريطة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.7.heading": {
+      "context": "Section 7 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What information do you need from me?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما المعلومات التي تحتاجونها مني؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.7.answer": {
+      "context": "Section 7 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Your business name, address, phone number and opening hours exactly as you want them shown, your service areas and your website. We need to confirm the location is real and staffed before we help with a profile. We will not create one for a place that does not exist.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "اسم نشاطك وعنوانه ورقم هاتفه وساعات عمله كما تريد عرضها، ومناطق خدمتك وموقعك الإلكتروني. نحتاج إلى التأكد من أن الموقع حقيقي وأن فيه من يستقبل العملاء قبل مساعدتك في الملف. ولن ننشئ ملفًا لمكان غير موجود.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.heading": {
+      "context": "Section 8 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do we work together?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف نعمل معًا؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.answer": {
+      "context": "Section 8 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Contact us through the form or on WhatsApp and describe your location. We tell you honestly whether local SEO is suitable, reply with the next step and agree the scope in writing before work starts. The work is done remotely.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تواصل معنا عبر النموذج أو واتساب وصف موقعك. نخبرك بصدق إن كان السيو المحلي مناسبًا لك، ونرد بالخطوة التالية ونتفق كتابةً على النطاق قبل بدء العمل. يُنفَّذ العمل عن بُعد.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.9.heading": {
+      "context": "Section 9 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do I start?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف أبدأ؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.9.answer": {
+      "context": "Section 9 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Request a [free website audit](/sa/en/free-audit) and tell us where your customers are. See also [SEO and digital growth](/sa/en/seo-digital-growth). We reply with the next step and agree the scope with you in writing before any work begins. Tell us a little about your business, your customers and what you want to achieve.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit) وأخبرنا أين يوجد عملاؤك. وتعرّف أيضًا على [السيو والنمو الرقمي](/sa/ar/seo-digital-growth). سنرد عليك بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي عمل. أخبرنا قليلًا عن نشاطك وعملائك وما تريد تحقيقه.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    }
+  }
+}

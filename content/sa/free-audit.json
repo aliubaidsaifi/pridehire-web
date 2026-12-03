@@ -1090,6 +1090,114 @@
         "sources": [],
         "history": []
       }
+    },
+    "service.c1": {
+      "context": "Service option in the form drop-down: Website & Software Development",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Website & Software Development",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تطوير المواقع والبرمجيات",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "service.c2": {
+      "context": "Service option in the form drop-down: SEO & Digital Growth",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "SEO & Digital Growth",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "السيو والنمو الرقمي",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "service.c3": {
+      "context": "Service option in the form drop-down: Performance Marketing & Lead Generation",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Performance Marketing & Lead Generation",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "التسويق بالأداء وتوليد العملاء المحتملين",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "service.c4": {
+      "context": "Service option in the form drop-down: Creative & Branding Solutions",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Creative & Branding Solutions",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الحلول الإبداعية والهوية البصرية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
     }
   }
 }

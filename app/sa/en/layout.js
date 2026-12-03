@@ -9,5 +9,5 @@ export const metadata = baseMetadata({ market: 'sa', locale: 'en' });
 export const viewport = { themeColor: '#ffffff', width: 'device-width', initialScale: 1 };
 
 export default function SaEnglishRootLayout({ children }) {
-  return <RootShell market="sa" locale="en" fontClass={inter.variable}>{children}</RootShell>;
+  return <RootShell market="sa" locale="en" fontClass={`${inter.variable} sa-brand`}>{children}</RootShell>;
 }

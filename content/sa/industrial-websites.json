@@ -1,0 +1,754 @@
+{
+  "id": "industrial-websites",
+  "market": "sa",
+  "paths": {
+    "en": "/sa/en/industrial-websites",
+    "ar": "/sa/ar/industrial-websites"
+  },
+  "cluster": "industrial and manufacturing websites (Saudi)",
+  "notes": "NEW 2026-11-30 (owner scope: four categories). Drafted from confirmed facts only: remote delivery from India, Arabic/RTL websites, scope agreed in writing, free audit, enquiries by form and WhatsApp. No prices, timelines, results, tool names, clients or Saudi presence. Arabic is an unreviewed draft, not native-reviewed. TO CONFIRM BEFORE APPROVAL: No industrial client is named or implied. Confirm Pride Hire is happy to present industrial websites as a service (the owner list includes it).",
+  "ctaHref": "/sa/en/free-audit",
+  "ctaHrefs": {
+    "en": "/sa/en/free-audit",
+    "ar": "/sa/ar/free-audit"
+  },
+  "fields": {
+    "meta.title": {
+      "context": "Browser tab / search result title",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Industrial Website Design for Saudi Companies",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تصميم مواقع صناعية للشركات في السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "meta.description": {
+      "context": "Search result description",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Industrial websites for manufacturers, construction companies and suppliers in Saudi Arabia: clear product pages, quote requests, in English or Arabic.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Websites for manufacturers, construction companies and suppliers in Saudi Arabia: clear product and service pages, quote requests, in English or Arabic.",
+            "replacedAt": "2026-11-30T19:40:48.555Z",
+            "by": "content-seo-metadata",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "مواقع صناعية للمصانع والمقاولين والموردين في السعودية: صفحات واضحة للمنتجات وطلبات عروض الأسعار، بالعربية أو الإنجليزية.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "مواقع للمصانع والمقاولين والموردين في السعودية: صفحات واضحة للمنتجات والخدمات وطلبات عروض الأسعار، بالعربية أو الإنجليزية.",
+            "replacedAt": "2026-11-30T19:40:48.555Z",
+            "by": "content-seo-metadata",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "h1": {
+      "context": "Main page heading",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Industrial website design for companies in Saudi Arabia",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تصميم المواقع الصناعية للشركات في المملكة العربية السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "answer": {
+      "context": "Answer block directly under the heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "We design websites for manufacturers, construction companies and industrial suppliers in Saudi Arabia. They present your products and capabilities clearly, give buyers the details they need, and make it easy to send a quote request, in English, Arabic or both.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "نصمم مواقع للمصانع والمقاولين والموردين الصناعيين في السعودية. تعرض مواقعنا منتجاتك وقدراتك بوضوح، وتمنح المشتري التفاصيل التي يحتاجها، وتسهّل عليه إرسال طلب عرض سعر، بالعربية أو الإنجليزية أو بهما.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.heading": {
+      "context": "Section 1 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What makes an industrial website different?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما الذي يميز الموقع الصناعي؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.answer": {
+      "context": "Section 1 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Industrial buyers compare suppliers carefully before they call. The website needs clear product and service pages, the specifications buyers look for, and a simple way to ask for a quote. Decoration matters less than being easy to understand and trust.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "يقارن المشترون الصناعيون بين الموردين بعناية قبل أن يتصلوا. لذلك يحتاج الموقع إلى صفحات واضحة للمنتجات والخدمات، والمواصفات التي يبحث عنها المشتري، وطريقة بسيطة لطلب عرض سعر. الوضوح وبناء الثقة أهم من الزخرفة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.heading": {
+      "context": "Section 2 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What does an industrial website include?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ماذا يتضمن الموقع الصناعي؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.answer": {
+      "context": "Section 2 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Typically a company page, product or service pages, a capabilities section, a contact page and a quote request form. We agree the exact pages with you in writing first, based on what your buyers need to see before they get in touch.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "عادةً صفحة تعريف بالشركة، وصفحات للمنتجات أو الخدمات، وقسم للقدرات، وصفحة تواصل، ونموذج لطلب عرض سعر. نتفق معك كتابةً على الصفحات بالتحديد، بحسب ما يحتاج المشتري إلى رؤيته قبل أن يتواصل معك.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.heading": {
+      "context": "Section 3 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Can it be in Arabic as well as English?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل يمكن أن يكون بالعربية والإنجليزية؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.answer": {
+      "context": "Section 3 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Yes. Many procurement teams in Saudi Arabia search and read in Arabic, so we can build the same site in both languages with a language switch. Arabic pages are laid out right to left and use Arabic page titles. Each language gets its own page titles and descriptions.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "نعم. كثير من فرق المشتريات في السعودية تبحث وتقرأ بالعربية، لذلك يمكننا بناء الموقع نفسه باللغتين مع زر للتبديل. وتُصمَّم الصفحات العربية من اليمين إلى اليسار بعناوين صفحات عربية. ولكل لغة عناوينها وأوصافها الخاصة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.4.heading": {
+      "context": "Section 4 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Can buyers send quote requests from the site?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل يستطيع المشترون إرسال طلبات الأسعار من الموقع؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.4.answer": {
+      "context": "Section 4 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Yes. We add a quote request form and a WhatsApp enquiry button, so a buyer can reach you in the way they prefer. We test that each enquiry arrives before the site goes live. You decide who receives the enquiries and in which language.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "نعم. نضيف نموذج طلب عرض سعر وزر استفسار عبر واتساب، ليتواصل المشتري بالطريقة التي يفضلها. ونختبر وصول كل استفسار إليك قبل إطلاق الموقع. وتحدد أنت من يستلم الاستفسارات وبأي لغة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.5.heading": {
+      "context": "Section 5 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Who needs an industrial website?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "من يحتاج إلى موقع صناعي؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.5.answer": {
+      "context": "Section 5 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Manufacturers, construction companies, suppliers and service providers that sell to other businesses and are compared with competitors before anyone calls. A clear website helps a buyer see what you supply, what you can handle and how to ask for a quote.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "المصانع وشركات المقاولات والموردون ومقدمو الخدمات الذين يبيعون لأنشطة أخرى ويُقارَنون بمنافسيهم قبل أن يتصل بهم أحد. يساعد الموقع الواضح المشتري على معرفة ما تورده وما تستطيع تنفيذه وكيف يطلب عرض سعر.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cta.text": {
+      "context": "Button text at the end of the page (links to /sa/free-audit)",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Get your free website audit",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "احصل على تدقيق مجاني لموقعك",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "related": {
+      "context": "Optional closing line with one internal link",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Need the site to bring in enquiries? See [lead generation](/sa/en/b2b-lead-generation).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تريد أن يجلب الموقع استفسارات؟ تعرّف على [توليد العملاء المحتملين](/sa/ar/b2b-lead-generation).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "nav.label": {
+      "context": "Navbar dropdown item",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Industrial websites",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "المواقع الصناعية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.heading": {
+      "context": "Section 6 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What do I receive?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ماذا أتسلم؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.answer": {
+      "context": "Section 6 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "A finished website with the pages we agreed in writing, such as company, products or services, capabilities and a quote request form. It can be built in English, Arabic or both. We deliver the website only, not printed catalogues or any physical material.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "موقعًا منجزًا بالصفحات التي اتفقنا عليها كتابةً، مثل صفحة الشركة والمنتجات أو الخدمات والقدرات ونموذج طلب عرض سعر. ويمكن بناؤه بالعربية أو الإنجليزية أو بهما. نسلم الموقع فقط، دون كتالوجات مطبوعة أو أي مواد مادية.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.7.heading": {
+      "context": "Section 7 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What information do you need from me?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما المعلومات التي تحتاجونها مني؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.7.answer": {
+      "context": "Section 7 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "A description of what you make or supply, who buys it, and the details a buyer asks before ordering. Send product or service lists, specifications, your logo and any photos you have. If something is missing, tell us and we will say what is needed.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "وصفًا لما تصنعه أو تورده ومن يشتريه والتفاصيل التي يسأل عنها المشتري قبل الطلب. أرسل قوائم المنتجات أو الخدمات والمواصفات والشعار وما لديك من صور. وإن كان شيء ناقصًا فأخبرنا وسنوضح المطلوب.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.heading": {
+      "context": "Section 8 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do we work together?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف نعمل معًا؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.answer": {
+      "context": "Section 8 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "You send us a short description through the contact form or on WhatsApp. We reply with the next step and agree the pages and the scope with you in writing before work starts. The website is built remotely and checked with you before it goes live.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ترسل لنا وصفًا قصيرًا عبر نموذج التواصل أو واتساب. نرد بالخطوة التالية ونتفق معك كتابةً على الصفحات والنطاق قبل بدء العمل. يُبنى الموقع عن بُعد ويُراجَع معك قبل نشره.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.9.heading": {
+      "context": "Section 9 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do I start?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف أبدأ؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.9.answer": {
+      "context": "Section 9 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Request a [free website audit](/sa/en/free-audit) or [contact us](/sa/en/contact) with a short description of your products and who buys them. See also our wider [website and software development](/sa/en/website-software-development) services. We reply with the next step and agree the scope with you in writing before any work begins.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit) أو [تواصل معنا](/sa/ar/contact) بوصف قصير لمنتجاتك ومن يشتريها. وتعرّف أيضًا على خدماتنا الأوسع في [تطوير المواقع والبرمجيات](/sa/ar/website-software-development). سنرد عليك بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي عمل.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    }
+  }
+}

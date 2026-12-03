@@ -1,13 +1,10 @@
 import { notFound } from 'next/navigation';
 import LpNav from '@/components/LpNav';
 import LeadForm from '@/components/LeadForm';
-import LpProjectImg from '@/components/LpProjectImg';
-import { LANDING, SERVICE_DETAILS, RESULTS, REVIEWS, SITE } from '@/lib/site';
+import { LANDING, SERVICE_DETAILS, TRUST_BADGES, SITE } from '@/lib/site';
 import { contactFor, waLink, telLink } from '@/lib/markets';
 import { FaqSchema } from '@/components/Schema';
 
-const TINTS = ['from-[#4b3df5] to-[#7c6cff]', 'from-[#0f172a] to-[#334155]', 'from-accent to-[#f5a58f]', 'from-[#1e40af] to-[#3b82f6]', 'from-[#111113] to-[#3f3f46]', 'from-[#7c3aed] to-[#c084fc]'];
-const initials = (n) => n.split(' ').map((x) => x[0]).slice(0, 2).join('').toUpperCase();
 
 export function generateStaticParams() {
   return Object.keys(LANDING).map((slug) => ({ slug }));
@@ -29,10 +26,6 @@ export default async function LandingPage({ params }) {
   const lp = LANDING[slug];
   const detail = SERVICE_DETAILS[slug];
   if (!lp) notFound();
-
-  const projects = RESULTS.filter((r) => r.category === lp.category).slice(0, 3);
-  const showProjects = projects.length ? projects : RESULTS.slice(0, 3);
-  const reviews = (REVIEWS || []).slice(0, 3);
 
   return (
     <>
@@ -56,7 +49,7 @@ export default async function LandingPage({ params }) {
               ))}
             </div>
             <div className="mt-8 flex items-center gap-4 text-sm text-muted">
-              <span className="font-display text-lg font-semibold text-ink">5.0★</span> Rated · 100+ Projects · 5+ Years
+              {TRUST_BADGES.join(' · ')}
             </div>
           </div>
           <div className="lg:sticky lg:top-24" id="quote"><LeadForm service={lp.badge} /></div>
@@ -95,55 +88,18 @@ export default async function LandingPage({ params }) {
         </div>
       </section>
 
-      <section className="border-t border-line py-12 sm:py-16">
+      {/* Replaces the former "Results we've delivered" and testimonial sections (owner decision, 2026-12-02): only confirmed facts, no names, ratings or figures. */}
+      <section className="border-t border-line bg-paper py-12 sm:py-16">
         <div className="container-px">
           <div className="max-w-2xl">
-            <span className="eyebrow">Our work</span>
-            <h2 className="mt-4 font-display text-3xl font-semibold tracking-tightest text-ink sm:text-5xl">Results we’ve delivered</h2>
-          </div>
-          <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {showProjects.map((p, i) => (
-              <div key={p.slug} className="block">
-                <div className="relative aspect-[4/5] overflow-hidden rounded-3xl">
-                  <div className={`absolute inset-0 bg-gradient-to-br ${TINTS[i % TINTS.length]}`} />
-                  <div className="absolute inset-0 grid place-items-center p-6">
-                   <LpProjectImg src={p.image} alt={p.client} />
-                  </div>
-                  <span className="absolute bottom-4 start-4 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-ink shadow-soft backdrop-blur">{p.metric} {p.label}</span>
-                </div>
-                <h3 className="mt-4 font-display text-lg font-semibold tracking-tight text-ink">{p.client}</h3>
-                <p className="mt-1 text-sm text-muted">{p.blurb}</p>
-              </div>
-            ))}
+            <span className="eyebrow">How to get started</span>
+            <h2 className="mt-4 font-display text-3xl font-semibold tracking-tightest text-ink sm:text-5xl">Tell us what you need</h2>
+            <p className="mt-5 text-pretty text-lg leading-relaxed text-muted">
+              Send your details with the form on this page, call, email or message us on WhatsApp. We reply with the next step.
+            </p>
           </div>
         </div>
       </section>
-
-      {reviews.length > 0 && (
-        <section className="border-t border-line bg-paper py-12 sm:py-16">
-          <div className="container-px">
-            <div className="max-w-2xl">
-              <span className="eyebrow">Testimonials</span>
-              <h2 className="mt-4 font-display text-3xl font-semibold tracking-tightest text-ink sm:text-5xl">What clients say</h2>
-            </div>
-            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {reviews.map((r, i) => (
-                <div key={r.name + i} className="rounded-3xl border border-line bg-white p-7">
-                  <div className="flex gap-0.5">{Array.from({ length: 5 }).map((_, s) => <svg key={s} viewBox="0 0 24 24" className="h-4 w-4 fill-accent"><path d="M12 2l2.9 6.2 6.8.8-5 4.6 1.3 6.7L12 17.8 5.9 20.3 7.2 13.6l-5-4.6 6.8-.8z" /></svg>)}</div>
-                  <p className="mt-4 text-pretty text-sm leading-relaxed text-ink">{r.comment}</p>
-                  <div className="mt-5 flex items-center gap-3">
-                    <span className="grid h-10 w-10 place-items-center rounded-full bg-ink text-xs font-semibold text-white">{initials(r.name)}</span>
-                    <div>
-                      <div className="text-sm font-semibold text-ink">{r.name}</div>
-                      <div className="text-xs text-muted">{r.business}</div>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
 
       <section className="border-t border-line py-12 sm:py-16">
         <div className="container-px grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">

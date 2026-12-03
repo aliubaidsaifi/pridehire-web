@@ -39,7 +39,7 @@ export default async function ProjectDetail({ params }) {
         <div aria-hidden className="bg-grid bg-grid-fade pointer-events-none absolute inset-x-0 top-0 h-[420px]" />
         <div className="container-px relative pb-10 text-center sm:pb-14">
           <Link href="/portfolio" className="link-underline text-sm font-semibold text-muted">← All projects</Link>
-          <span className="mt-6 block text-xs font-semibold uppercase tracking-[0.16em] text-accent">{p.tag}</span>
+          <span className="mt-6 block text-xs font-semibold uppercase tracking-[0.16em] text-accent-ink">{p.tag}</span>
           <h1 className="mx-auto mt-4 max-w-4xl text-balance font-display text-5xl font-semibold leading-[1.02] tracking-tightest text-ink sm:text-7xl">
             {p.client}
           </h1>
@@ -74,7 +74,7 @@ export default async function ProjectDetail({ params }) {
             </div>
             <div>
               <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Result</dt>
-              <dd className="mt-1.5 font-display font-semibold text-accent">{p.metric} {p.label}</dd>
+              <dd className="mt-1.5 font-display font-semibold text-accent-ink">{p.metric} {p.label}</dd>
             </div>
             <div className="col-span-2">
               <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Services</dt>

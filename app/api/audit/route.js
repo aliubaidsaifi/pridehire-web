@@ -9,6 +9,14 @@ export async function POST(request) {
   try {
     const d = await request.json();
     if (d.website) return NextResponse.json({ ok: true }); // honeypot
+    // Input limits: every field that is sent must be text within a sane length
+    for (const [k, v] of Object.entries(d || {})) {
+      if (v == null || v === '') continue;
+      if (typeof v !== 'string' || v.length > (k === 'message' ? 5000 : 500)) return NextResponse.json({ ok: false, error: 'Some details are too long or not valid text.' }, { status: 400 });
+    }
+    if (typeof d.email === 'string' && d.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) {
+      return NextResponse.json({ ok: false, error: 'That email looks invalid.' }, { status: 400 });
+    }
     if (!d.name?.trim() || !d.email?.trim()) {
       return NextResponse.json({ ok: false, error: 'Name and email are required.' }, { status: 400 });
     }

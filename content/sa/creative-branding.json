@@ -1,0 +1,832 @@
+{
+  "id": "creative-branding",
+  "market": "sa",
+  "paths": {
+    "en": "/sa/en/creative-branding",
+    "ar": "/sa/ar/creative-branding"
+  },
+  "cluster": "creative and branding hub (Saudi)",
+  "notes": "NEW 2026-11-30 (owner scope: four categories). Drafted from confirmed facts only: remote delivery from India, Arabic/RTL websites, scope agreed in writing, free audit, enquiries by form and WhatsApp. No prices, timelines, results, tool names, clients or Saudi presence. Arabic is an unreviewed draft, not native-reviewed. TO CONFIRM BEFORE APPROVAL: 3D menu design, digital menu boards and digital brochures are mentioned as DIGITAL design deliverables only. Confirm: no hardware, installation or delivery; the 3D menu format; whether brochures are PDF or web.",
+  "ctaHref": "/sa/en/free-audit",
+  "ctaHrefs": {
+    "en": "/sa/en/free-audit",
+    "ar": "/sa/ar/free-audit"
+  },
+  "fields": {
+    "meta.title": {
+      "context": "Browser tab / search result title",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Creative & Branding Solutions for Saudi Businesses",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الحلول الإبداعية والهوية البصرية للشركات في السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "meta.description": {
+      "context": "Search result description",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Graphic design, logo design, corporate branding, restaurant menu design, QR menus and digital brochures for businesses in Saudi Arabia.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تصميم جرافيك وتصميم شعارات وهوية مؤسسية وتصميم قوائم المطاعم وقوائم QR وكتيبات رقمية للشركات في السعودية.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "h1": {
+      "context": "Main page heading",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Creative and branding solutions for businesses in Saudi Arabia",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الحلول الإبداعية والهوية البصرية للشركات في المملكة العربية السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "answer": {
+      "context": "Answer block directly under the heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "Pride Hire designs the visual side of your business for Saudi Arabia: graphic design, logos, corporate branding, restaurant menus, QR menus, 3D menu design, digital menu boards and digital brochures. Everything we deliver is digital. We agree the scope in writing first.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تصمم Pride Hire الجانب البصري لنشاطك في السعودية: التصميم الجرافيكي والشعارات والهوية المؤسسية وقوائم المطاعم وقوائم QR وتصميم القوائم ثلاثية الأبعاد ولوحات القوائم الرقمية والكتيبات الرقمية. كل ما نسلمه رقمي، ونتفق معك كتابةً على النطاق أولًا.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.heading": {
+      "context": "Section 1 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What creative services do you offer?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما الخدمات الإبداعية التي تقدمونها؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.answer": {
+      "context": "Section 1 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "We offer [graphic design](/sa/en/graphic-design), [logo design and corporate branding](/sa/en/logo-and-branding), [restaurant menu design](/sa/en/restaurant-menu-design) and [QR menus](/sa/en/qr-menus). Each has its own page that explains what is included and what we need from you. You can choose one service or combine several, for example a logo with a menu and a QR code.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "We offer [graphic design](/sa/en/graphic-design), [logo design and corporate branding](/sa/en/logo-and-branding), [restaurant menu design](/sa/en/restaurant-menu-design) and [QR menus](/sa/en/qr-menus). Each has its own page that explains what is included and what we need from you. Each page explains what is included and what we need from you.",
+            "replacedAt": "2026-12-01T12:59:12.669Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "نقدم [التصميم الجرافيكي](/sa/ar/graphic-design) و[تصميم الشعارات والهوية المؤسسية](/sa/ar/logo-and-branding) و[تصميم قوائم المطاعم](/sa/ar/restaurant-digital-menu) و[قوائم QR](/sa/ar/qr-menus). لكل خدمة صفحة توضح ما تشمله وما نحتاجه منك. ويمكنك اختيار خدمة واحدة أو الجمع بين عدة خدمات، مثل شعار مع قائمة ورمز QR.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "نقدم [التصميم الجرافيكي](/sa/ar/graphic-design) و[تصميم الشعارات والهوية المؤسسية](/sa/ar/logo-and-branding) و[تصميم قوائم المطاعم](/sa/ar/restaurant-digital-menu) و[قوائم QR](/sa/ar/qr-menus). لكل خدمة صفحة توضح ما تشمله وما نحتاجه منك. تشرح كل صفحة ما تشمله الخدمة وما نحتاجه منك.",
+            "replacedAt": "2026-12-01T12:59:12.669Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.2.heading": {
+      "context": "Section 2 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Do you design digital menu boards and brochures?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل تصممون لوحات القوائم الرقمية والكتيبات؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.answer": {
+      "context": "Section 2 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Yes, as digital designs: menu boards for screens and brochures as digital files. We deliver the design files only. We do not supply screens, installation or delivery, and we confirm this in writing before work starts. We agree the file formats with you in advance.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "نعم، كتصاميم رقمية: لوحات قوائم للشاشات وكتيبات كملفات رقمية. نسلم ملفات التصميم فقط. لا نوفر الشاشات ولا التركيب ولا التوصيل، ونؤكد ذلك كتابةً قبل بدء العمل. ونتفق معك مسبقًا على صيغ الملفات.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.heading": {
+      "context": "Section 3 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Can the design be in Arabic and English?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل يمكن أن يكون التصميم بالعربية والإنجليزية؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.answer": {
+      "context": "Section 3 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Tell us which languages you need and we agree it with you in the scope before design begins. Whether a design needs an Arabic version, an English version or both is confirmed with you first, so you know exactly what you will receive.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Tell us which languages you need and we agree it in the scope. We design layouts that work for right-to-left Arabic and left-to-right English, so each version reads properly. Both versions follow the same brand, so the Arabic and English designs look like one business.",
+            "replacedAt": "2026-12-01T12:59:12.669Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "أخبرنا باللغات التي تحتاجها ونتفق عليها معك ضمن النطاق قبل بدء التصميم. ويُؤكَّد معك أولًا إن كان التصميم يحتاج إلى نسخة عربية أو إنجليزية أو الاثنتين، لتعرف تمامًا ما ستتسلمه.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "أخبرنا بما تحتاجه من لغات ونتفق عليه ضمن النطاق. نصمم تخطيطات تناسب العربية من اليمين إلى اليسار والإنجليزية من اليسار إلى اليمين، فتُقرأ كل نسخة كما ينبغي. وتتبع النسختان الهوية نفسها لتظهرا كأنهما نشاط واحد.",
+            "replacedAt": "2026-12-01T12:59:12.669Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.4.heading": {
+      "context": "Section 4 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Is everything delivered digitally?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل يُسلَّم كل شيء رقميًا؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.4.answer": {
+      "context": "Section 4 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Yes. We deliver digital files and web pages. Printing, physical stands and installation are not part of our service, and we say so clearly in the scope so there are no surprises. That keeps the scope clear for both sides from the start.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "نعم. نسلم ملفات رقمية وصفحات ويب. الطباعة والحوامل المادية والتركيب ليست جزءًا من خدمتنا، ونذكر ذلك بوضوح في النطاق حتى لا تكون هناك مفاجآت. وهذا يُبقي النطاق واضحًا للطرفين منذ البداية.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.5.heading": {
+      "context": "Section 5 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Who needs creative and branding services?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "من يحتاج إلى الخدمات الإبداعية والهوية؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.5.answer": {
+      "context": "Section 5 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Businesses whose logo, menus, social posts and documents do not look like they belong together, new businesses that need a first identity, and restaurants and cafés that want a clear digital menu. A consistent look helps customers recognise and remember you.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الأنشطة التي لا تبدو شعاراتها وقوائمها ومنشوراتها ومستنداتها كأنها تنتمي إلى بعضها، والأنشطة الجديدة التي تحتاج إلى هوية أولى، والمطاعم والمقاهي التي تريد قائمة رقمية واضحة. ويساعد المظهر المتسق العملاء على تمييزك وتذكرك.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cta.text": {
+      "context": "Button text at the end of the page (links to /sa/free-audit)",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Get your free website audit",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "احصل على تدقيق مجاني لموقعك",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "related": {
+      "context": "Optional closing line with one internal link",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Need the brand online? See [website and software development](/sa/en/website-software-development).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تريد وضع هويتك على الإنترنت؟ تعرّف على [تطوير المواقع والبرمجيات](/sa/ar/website-software-development).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "nav.label": {
+      "context": "Navbar dropdown item",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Creative & branding solutions",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الحلول الإبداعية والهوية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.heading": {
+      "context": "Section 6 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What do I receive?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ماذا أتسلم؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.answer": {
+      "context": "Section 6 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "The digital files agreed in writing for the service you chose, such as a logo, brand colours and fonts, social designs, menu designs or a QR menu. Everything is digital. We do not supply printed material, stands or screens, and the scope says so.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الملفات الرقمية المتفق عليها كتابةً للخدمة التي اخترتها، مثل شعار وألوان علامة وخطوط وتصاميم للتواصل الاجتماعي وتصاميم قوائم أو قائمة QR. كل شيء رقمي. لا نوفر مواد مطبوعة ولا حوامل ولا شاشات، وينص النطاق على ذلك.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.7.heading": {
+      "context": "Section 7 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What information do you need from me?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما المعلومات التي تحتاجونها مني؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.7.answer": {
+      "context": "Section 7 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "What your business does, who your customers are, the look you like and dislike, and any logo, photos or menu text you already have. For menus, send the dishes and prices. Tell us which languages the design needs to support.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما يقدمه نشاطك ومن هم عملاؤك والمظهر الذي تحبه والذي لا تحبه وما لديك من شعار أو صور أو نصوص القائمة. وللقوائم أرسل الأطباق والأسعار. وأخبرنا باللغات التي يجب أن يدعمها التصميم.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.heading": {
+      "context": "Section 8 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do we work together?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف نعمل معًا؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.answer": {
+      "context": "Section 8 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Contact us through the form or on WhatsApp. We reply with the next step and agree the scope in writing before design begins. The work is delivered remotely by our team in India. Tell us what you need and which languages the design must support.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Contact us through the form or on WhatsApp. We reply with the next step and agree the scope in writing before design begins. We share drafts with you for feedback and refine them. The work is delivered remotely by our team in India.",
+            "replacedAt": "2026-12-01T12:59:12.669Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "تواصل معنا عبر النموذج أو واتساب. نرد بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء التصميم. يُنفَّذ العمل عن بُعد بواسطة فريقنا في الهند. أخبرنا بما تحتاجه وباللغات التي يجب أن يدعمها التصميم.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "تواصل معنا عبر النموذج أو واتساب. نرد بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء التصميم. نعرض عليك مسودات لتبدي ملاحظاتك ثم نحسّنها. ويُنفَّذ العمل عن بُعد بواسطة فريقنا في الهند.",
+            "replacedAt": "2026-12-01T12:59:12.669Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.9.heading": {
+      "context": "Section 9 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do I start?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف أبدأ؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.9.answer": {
+      "context": "Section 9 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Send us a short description of your business and what you need through the [contact page](/sa/en/contact), or request a [free website audit](/sa/en/free-audit). We reply with the next step and agree the scope with you in writing before any work begins. Tell us which languages you need and whether you already have a logo.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Send us a short description of your business and what you need through the [contact page](/sa/en/contact), or request a [free website audit](/sa/en/free-audit). We reply with the next step. We reply with the next step and agree the scope with you in writing before any work begins.",
+            "replacedAt": "2026-12-01T12:59:12.669Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "أرسل لنا وصفًا موجزًا لنشاطك وما تحتاجه عبر [صفحة التواصل](/sa/ar/contact)، أو اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit). نرد بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي عمل. أخبرنا باللغات التي تحتاجها وهل لديك شعار بالفعل.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "أرسل لنا وصفًا موجزًا لنشاطك وما تحتاجه عبر [صفحة التواصل](/sa/ar/contact)، أو اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit). وسنرد بالخطوة التالية. سنرد عليك بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي عمل.",
+            "replacedAt": "2026-12-01T12:59:12.669Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    }
+  }
+}

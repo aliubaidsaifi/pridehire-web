@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Logo from '@/components/Logo';
 import { SITE } from '@/lib/site';
 import { PHONES, waLink } from '@/lib/markets';
+import CookieSettingsLink from '@/components/CookieSettingsLink';
 
 // Saudi footer: same structure, spacing and sizes as the India Footer (brand + CTA, Explore, Contact, Follow us, bottom bar), but
 // - every label comes from content/sa/footer.json in the page language (so Arabic pages get an Arabic footer),
@@ -15,7 +16,8 @@ const SOCIAL = [
 export default function SaFooter({ nav, strings = {} }) {
   const S = (k, d) => (strings[k] != null ? strings[k] : d);
   const year = new Date().getFullYear();
-  const links = [nav.company, nav.services, ...nav.items, nav.blog, nav.contact].filter(Boolean);
+  // Company, the four approved categories (when their hubs render; else the individual services), Blog, Contact
+  const links = [nav.company, nav.services, ...(nav.categories && nav.categories.length ? nav.categories : nav.items), nav.blog, nav.contact].filter(Boolean);
   const col = 'font-display text-xs font-semibold uppercase tracking-wider text-ink';
   const link = 'text-sm text-muted transition-colors hover:text-accent';
   return (
@@ -62,6 +64,7 @@ export default function SaFooter({ nav, strings = {} }) {
           <div className="flex gap-5">
             <Link href="/privacy" className="link-underline hover:text-ink">{S('footer.privacy', 'Privacy')}</Link>
             <Link href="/terms" className="link-underline hover:text-ink">{S('footer.terms', 'Terms')}</Link>
+            <CookieSettingsLink label={String(nav.homeHref || '').startsWith('/sa/ar') ? 'إعدادات ملفات تعريف الارتباط' : 'Cookie settings'} />
           </div>
         </div>
       </div>

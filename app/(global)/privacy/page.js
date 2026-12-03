@@ -66,7 +66,7 @@ export default function PrivacyPage() {
             {SECTIONS.map((s, i) => (
               <div key={s.h} className="border-t border-line pt-8">
                 <div className="grid gap-4 sm:grid-cols-[48px_1fr] sm:gap-8">
-                  <span className="font-display text-sm font-semibold text-accent">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="font-display text-sm font-semibold text-accent-ink">{String(i + 1).padStart(2, '0')}</span>
                   <div>
                     <h2 className="font-display text-xl font-semibold tracking-tight text-ink sm:text-2xl">{s.h}</h2>
                     {s.p.map((t) => (

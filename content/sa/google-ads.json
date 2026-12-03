@@ -1,0 +1,858 @@
+{
+  "id": "google-ads",
+  "market": "sa",
+  "paths": {
+    "en": "/sa/en/google-ads",
+    "ar": "/sa/ar/google-ads"
+  },
+  "cluster": "Google Ads (Saudi)",
+  "notes": "NEW 2026-11-30 (owner scope: four categories). Drafted from confirmed facts only: remote delivery from India, Arabic/RTL websites, scope agreed in writing, free audit, enquiries by form and WhatsApp. No prices, timelines, results, tool names, clients or Saudi presence. Arabic is an unreviewed draft, not native-reviewed. TO CONFIRM BEFORE APPROVAL: No results, benchmarks or budgets are stated. Confirm how Pride Hire is paid (separate fee) before approving the \"separate fee\" wording on the hub.",
+  "ctaHref": "/sa/en/free-audit",
+  "ctaHrefs": {
+    "en": "/sa/en/free-audit",
+    "ar": "/sa/ar/free-audit"
+  },
+  "fields": {
+    "meta.title": {
+      "context": "Browser tab / search result title",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Google Ads Management for Saudi Businesses",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "إدارة إعلانات جوجل للشركات في السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "meta.description": {
+      "context": "Search result description",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Google Ads campaigns for businesses in Saudi Arabia, in Arabic and English: keyword research, ads, landing pages and conversion tracking.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Google Ads campaigns for businesses in Saudi Arabia, in Arabic and English: keyword research, ads, landing pages, conversion tracking and clear reports.",
+            "replacedAt": "2026-12-01T16:55:23.514Z",
+            "by": "content-batch-bc-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "حملات إعلانات جوجل للشركات في السعودية بالعربية والإنجليزية: بحث عن الكلمات المفتاحية وإعلانات وصفحات هبوط وتتبع للتحويلات.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "حملات إعلانات جوجل للشركات في السعودية بالعربية والإنجليزية: بحث عن الكلمات المفتاحية وإعلانات وصفحات هبوط وتتبع للتحويلات وتقارير واضحة.",
+            "replacedAt": "2026-12-01T16:55:23.515Z",
+            "by": "content-batch-bc-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "h1": {
+      "context": "Main page heading",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Google Ads management for businesses in Saudi Arabia",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "إدارة إعلانات جوجل للشركات في المملكة العربية السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "answer": {
+      "context": "Answer block directly under the heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "Google Ads shows your business to people at the moment they search for what you sell. We plan, set up and manage Google Ads campaigns for businesses in Saudi Arabia, in Arabic and English, with conversion tracking, and we promise no specific results.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Google Ads shows your business to people at the moment they search for what you sell. We plan, set up and manage Google Ads campaigns for businesses in Saudi Arabia, in Arabic and English, with conversion tracking and clear reports, and we promise no specific results.",
+            "replacedAt": "2026-12-01T16:55:23.515Z",
+            "by": "content-batch-bc-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "تعرض إعلانات جوجل نشاطك على الناس لحظة بحثهم عما تبيعه. نخطط حملات إعلانات جوجل ونعدّها ونديرها للشركات في السعودية، بالعربية والإنجليزية، مع تتبع للتحويلات، ولا نعد بنتائج محددة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "تعرض إعلانات جوجل نشاطك على الناس لحظة بحثهم عما تبيعه. نخطط حملات إعلانات جوجل ونعدّها وندير للشركات في السعودية، بالعربية والإنجليزية، مع تتبع للتحويلات وتقارير واضحة، ولا نعد بنتائج محددة.",
+            "replacedAt": "2026-12-01T16:55:23.515Z",
+            "by": "content-batch-bc-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.1.heading": {
+      "context": "Section 1 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do Google Ads work?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف تعمل إعلانات جوجل؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.answer": {
+      "context": "Section 1 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "You choose the searches you want to appear for, write ads and set a budget. When someone searches, Google shows relevant ads, and you pay according to the campaign settings. The skill is choosing the right searches and sending people to a useful page.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تختار عمليات البحث التي تريد الظهور فيها، وتكتب الإعلانات وتحدد ميزانية. وعندما يبحث أحدهم، تعرض جوجل الإعلانات المناسبة وتدفع بحسب إعدادات الحملة. والمهارة في اختيار عمليات البحث المناسبة وتوجيه الناس إلى صفحة تخدم حاجتهم.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.heading": {
+      "context": "Section 2 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Do you run Arabic and English campaigns?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل تديرون حملات بالعربية والإنجليزية؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.answer": {
+      "context": "Section 2 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Yes. Saudi customers search in both languages, so we plan Arabic and English campaigns separately, with their own keywords and ad text. We check which language brings enquiries before shifting the budget. This lets you see which language and which words bring real enquiries.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "نعم. يبحث العملاء السعوديون باللغتين، فنخطط حملات عربية وأخرى إنجليزية كلٌّ بكلماتها ونصوص إعلاناتها. ونتحقق من اللغة التي تجلب استفسارات قبل نقل الميزانية. وهذا يتيح لك معرفة اللغة والكلمات التي تجلب استفسارات حقيقية.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.heading": {
+      "context": "Section 3 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What is included in the service?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ماذا تشمل الخدمة؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.answer": {
+      "context": "Section 3 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Keyword research, campaign set-up, ad writing, a suitable landing page and conversion tracking. We agree the exact scope in writing before work starts. The advertising budget itself is spent on Google. Each service page explains what that service covers. Ask us if anything is unclear before you commit.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Keyword research, campaign set-up, ad writing, a suitable landing page, conversion tracking and regular reports. We agree the exact scope in writing before work starts, and you pay the advertising budget directly to Google. Reports arrive on a schedule we agree with you.",
+            "replacedAt": "2026-12-01T16:55:23.515Z",
+            "by": "content-batch-bc-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "بحث عن الكلمات المفتاحية وإعداد الحملات وكتابة الإعلانات وصفحة هبوط مناسبة وتتبع التحويلات. نتفق كتابةً على النطاق بالتحديد قبل بدء العمل. وتُنفَق ميزانية الإعلانات نفسها على جوجل. واسألنا قبل أن تلتزم إن كان أي أمر غير واضح.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "بحث الكلمات المفتاحية وإعداد الحملات وكتابة الإعلانات وصفحة هبوط مناسبة وتتبع التحويلات وتقارير دورية. نتفق كتابةً على النطاق قبل بدء العمل، وتدفع ميزانية الإعلانات مباشرة إلى جوجل. وتصلك التقارير بحسب جدول نتفق عليه معك.",
+            "replacedAt": "2026-12-01T16:55:23.515Z",
+            "by": "content-batch-bc-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.4.heading": {
+      "context": "Section 4 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do you know the ads are working?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف تعرفون أن الإعلانات تعمل؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.4.answer": {
+      "context": "Section 4 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Where tracking is part of the agreed scope, each form submission and WhatsApp click is recorded against its campaign, so you can see which enquiries came in. We do not claim results that cannot be measured. If something is not working, we say so and change it.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "We set up tracking first, so each form submission and WhatsApp click is recorded against its campaign. Reports then show what was spent and what enquiries came in. We do not claim results that cannot be measured. If something is not working, we say so and change it.",
+            "replacedAt": "2026-12-01T16:55:23.515Z",
+            "by": "content-batch-bc-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "حيث يكون التتبع جزءًا من النطاق المتفق عليه، يُسجَّل كل نموذج مرسل ونقرة على واتساب مقابل حملته، لتعرف الاستفسارات التي وصلت. ولا ندّعي نتائج لا يمكن قياسها. وإذا لم ينجح شيء نقول ذلك ونغيّره.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "نعد التتبع أولًا، فيُسجَّل كل نموذج مرسل ونقرة على واتساب مقابل حملته. وتبين التقارير ما أُنفق وما وصل من استفسارات. ولا ندّعي نتائج لا يمكن قياسها. وإذا لم ينجح شيء نقول ذلك ونغيّره.",
+            "replacedAt": "2026-12-01T16:55:23.515Z",
+            "by": "content-batch-bc-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.5.heading": {
+      "context": "Section 5 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Who needs Google Ads?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "من يحتاج إلى إعلانات جوجل؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.5.answer": {
+      "context": "Section 5 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Businesses whose customers search on Google for what they sell, and that want to appear when they do: a service company, a clinic, a supplier or a shop. It also suits a new business that has no search visibility yet and wants enquiries sooner than SEO alone can bring.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الأنشطة التي يبحث عملاؤها في جوجل عما تبيعه وتريد الظهور حين يبحثون: شركة خدمات أو عيادة أو مورد أو محل. وتناسب كذلك نشاطًا جديدًا ليس له ظهور في البحث بعد ويريد استفسارات أسرع مما يحققه السيو وحده.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cta.text": {
+      "context": "Button text at the end of the page (links to /sa/free-audit)",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Get your free website audit",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "احصل على تدقيق مجاني لموقعك",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "related": {
+      "context": "Optional closing line with one internal link",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Looking for other channels too? See [Meta Ads](/sa/en/meta-ads).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تبحث عن قنوات أخرى أيضًا؟ تعرّف على [إعلانات ميتا](/sa/ar/meta-ads).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "nav.label": {
+      "context": "Navbar dropdown item",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Google Ads",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "إعلانات جوجل",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.heading": {
+      "context": "Section 6 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What do I receive?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ماذا أتسلم؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.answer": {
+      "context": "Section 6 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "The work agreed in writing, such as keyword research, campaign set-up, written ads, a suitable landing page and conversion tracking. We do not promise a number of enquiries or a cost per enquiry. The budget is paid by you directly to Google.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "العمل المتفق عليه كتابةً، مثل بحث الكلمات المفتاحية وإعداد الحملات وكتابة الإعلانات وصفحة هبوط مناسبة وتتبع التحويلات. ولا نعد بعدد معين من الاستفسارات ولا بتكلفة معينة للاستفسار. وتدفع أنت الميزانية مباشرة إلى جوجل.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.7.heading": {
+      "context": "Section 7 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What information do you need from me?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما المعلومات التي تحتاجونها مني؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.7.answer": {
+      "context": "Section 7 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "What you sell, the areas you serve, the languages your customers search in, and what a good enquiry looks like. We also need your website and, if you have one, access to your Google Ads account. We explain the access needed before we ask.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما تبيعه والمناطق التي تخدمها واللغات التي يبحث بها عملاؤك وما الذي يُعد استفسارًا جيدًا. ونحتاج كذلك إلى موقعك، وإلى الوصول إلى حساب إعلانات جوجل إن كان لديك. ونوضح الصلاحيات المطلوبة قبل أن نطلبها.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.heading": {
+      "context": "Section 8 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do we work together?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف نعمل معًا؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.answer": {
+      "context": "Section 8 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Contact us through the form or on WhatsApp. We reply with the next step and agree the scope with you in writing before any campaign starts. The work is done remotely by our team in India. Tell us your goal and the customers you want to reach.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Contact us through the form or on WhatsApp. We reply with the next step and agree the scope and our fee with you in writing before any campaign starts. We set up tracking first, then the campaign, and the work is done remotely.",
+            "replacedAt": "2026-12-01T16:55:23.515Z",
+            "by": "content-batch-bc-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "تواصل معنا عبر النموذج أو واتساب. نرد بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي حملة. يُنفَّذ العمل عن بُعد بواسطة فريقنا في الهند. أخبرنا بهدفك والعملاء الذين تريد الوصول إليهم.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "تواصل معنا عبر النموذج أو واتساب. نرد بالخطوة التالية ونتفق معك كتابةً على النطاق وأتعابنا قبل بدء أي حملة. نعدّ التتبع أولًا ثم الحملة، ويُنفَّذ العمل عن بُعد.",
+            "replacedAt": "2026-12-01T16:55:23.515Z",
+            "by": "content-batch-bc-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.9.heading": {
+      "context": "Section 9 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do I start?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف أبدأ؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.9.answer": {
+      "context": "Section 9 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Request a [free website audit](/sa/en/free-audit) or [contact us](/sa/en/contact) with your goal. For the page the ads send people to, see [landing pages](/sa/en/landing-pages). We reply with the next step and agree the scope with you in writing before any work begins.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit) أو [تواصل معنا](/sa/ar/contact) بهدفك. وللصفحة التي توجه إليها الإعلانات، راجع [صفحات الهبوط](/sa/ar/landing-pages). سنرد عليك بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي عمل.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    }
+  }
+}

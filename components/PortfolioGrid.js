@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { RESULTS, PROJECT_CATEGORIES } from '@/lib/site';
+import PortfolioShowcase from '@/components/PortfolioShowcase';
 import { gsap, ScrollTrigger, registerGsap } from '@/animations/scrollAnimations';
 
 const TINTS = [
@@ -42,7 +43,7 @@ function Card({ p, i }) {
       </div>
 
       <div className="mt-4">
-        <span className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">{p.tag}</span>
+        <span className="text-xs font-semibold uppercase tracking-[0.14em] text-accent-ink">{p.tag}</span>
         <h2 className="mt-1.5 font-display text-lg font-semibold tracking-tight text-ink transition-colors group-hover:text-accent sm:text-xl">{p.client}</h2>
         <p className="mt-1 text-sm text-muted">{p.blurb}</p>
       </div>
@@ -71,6 +72,10 @@ export default function PortfolioGrid() {
     return () => { cancelAnimationFrame(raf); ctx.revert(); };
   }, [active]);
 
+  if (RESULTS.length === 0) {
+    return <PortfolioShowcase variant="page" />;
+  }
+
   return (
     <section ref={root} className="pb-8">
       <div className="container-px">
@@ -90,7 +95,11 @@ export default function PortfolioGrid() {
           {items.map((p, i) => <Card key={p.slug} p={p} i={i} />)}
         </div>
 
-        {items.length === 0 && <p className="py-16 text-center text-muted">No projects in this category yet.</p>}
+        {items.length === 0 && (
+          <p className="py-16 text-center text-muted">
+            {RESULTS.length === 0 ? 'Verified case studies are being prepared and will be published here.' : 'No projects in this category yet.'}
+          </p>
+        )}
       </div>
     </section>
   );

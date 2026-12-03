@@ -1,9 +1,11 @@
 import Link from 'next/link';
+import CookieSettingsLink from '@/components/CookieSettingsLink';
 import Logo from '@/components/Logo';
 import { SITE, OFFICES } from '@/lib/site';
 import { waLink, ORG } from '@/lib/markets';
 import { saFooterLink } from '@/lib/sa-links';
 import { inFooterLink } from '@/lib/in-links';
+import { nzFooterLink } from '@/lib/nz-links';
 import FooterContact from '@/components/FooterContact';
 
 const SA_PATHS = { '/free-audit': '/sa/en/free-audit', '/contact': '/sa/en/contact' };
@@ -27,7 +29,7 @@ const SOCIAL = [
 
 export default function Footer({ market = 'global', locale = 'en', saNav = null }) {
   // Staged inbound links: each is null until its market gate is open, its page is approved and its routes are live (lib/sa-links.js, lib/in-links.js)
-  const marketLinks = [saFooterLink({ market, locale }), inFooterLink({ market, locale })].filter(Boolean);
+  const marketLinks = [saFooterLink({ market, locale }), inFooterLink({ market, locale }), nzFooterLink({ market, locale })].filter(Boolean);
   // Saudi footer: the audit/contact links go to the Saudi (+966 only) pages. Switch links appear only when the other market is live.
   const sa = market === 'sa';
   // On /sa the Explore column lists the Saudi pages only (never the global Services / Portfolio / Company / Blog pages).
@@ -96,6 +98,7 @@ export default function Footer({ market = 'global', locale = 'en', saNav = null 
             {marketLinks.map((l) => <Link key={l.href} href={l.href} className="link-underline hover:text-ink">{l.label}</Link>)}
             <Link href="/privacy" className="link-underline hover:text-ink">Privacy</Link>
             <Link href="/terms" className="link-underline hover:text-ink">Terms</Link>
+            <CookieSettingsLink />
           </div>
         </div>
       </div>

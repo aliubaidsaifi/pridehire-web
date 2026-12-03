@@ -25,7 +25,7 @@ function Card({ p, i }) {
       </div>
 
       <div className="mt-5">
-        <span className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">{p.category}</span>
+        <span className="text-xs font-semibold uppercase tracking-[0.16em] text-accent-ink">{p.category}</span>
         <h2 className="mt-2.5 text-balance font-display text-2xl font-semibold leading-tight tracking-tight text-ink transition-colors duration-300 group-hover:text-accent sm:text-3xl">
           {p.title}
         </h2>

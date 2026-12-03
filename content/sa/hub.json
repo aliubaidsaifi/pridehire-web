@@ -5,11 +5,13 @@
     "en": "/sa/en",
     "ar": "/sa/ar"
   },
-  "cluster": "tri-city hub (Khobar / Dammam / Dhahran)",
-  "notes": "Services on Saudi pages (owner, 2026-11-22): web development (incl. Arabic/RTL), restaurant digital menus, business automation incl. custom AI agents, graphic design (DIGITAL design only: logos, branding, 3D menu cards; NO printing; owner 2026-11-23). No digital marketing / SEO / ads, no flex printing, no staffing. No proof, no office wording, nothing on contracts/invoicing/VAT/ZATCA, no hours/time-zone/response-time/pricing claims. Arabic drafted by a non-native writer: unverified. REWRITTEN 2026-11-22: back to draft.",
+  "cluster": "Saudi Arabia (national digital-services hub)",
+  "notes": "Saudi Arabia-wide digital services only, delivered remotely by the India team, with a Saudi-based representative in Al Khobar (in-person meetings in Al Khobar only). Four equal categories: 1 Website & Software Development, 2 SEO & Digital Growth, 3 Performance Marketing & Lead Generation, 4 Creative & Branding Solutions. CONFIRMED capabilities only (owner list, 2026-11): business websites, landing pages, e-commerce, custom software, basic CRM setup, basic business automation, SEO (technical, on-page, local), AEO and AI visibility, Google Ads and Meta Ads, B2B lead generation, conversion tracking with GA4/GTM/Pixel, digital designing, logo/brand identity/guidelines, digital brochures/catalogues/presentations, digital restaurant menu design, static 3D-style menu design, QR codes linking to a client-hosted URL or PDF. NOT claimed: Saudi office/branch/legal entity or formal partnership; printing, physical products, installation or physical delivery; advanced CRM; Arabic website development; AI agents; WhatsApp automation or integration; guaranteed rankings, leads or sales; unconfirmed clients, awards or results. No proof or client counts; nothing on contracts, invoicing, VAT or ZATCA; no hours, response-time, timeline or pricing claims. The Arabic text predates the EN homepage V2 rewrite (arStale). Internal homepage links: only /sa/en/sfda-menu-labelling until the audited service pages are revised.",
+  "arStale": "EN homepage V2: the Arabic text predates the rewrite and must be corrected and re-reviewed before approval",
+  "approvalLocked": "Approvals only via scripts/content-approve-manifest.js (hub-homepage-v2 manifest)",
   "ctaHref": "/sa/en/free-audit",
   "ctaHrefs": {
-    "en": "/sa/en/free-audit",
+    "en": "/sa/en/contact",
     "ar": "/sa/ar/free-audit"
   },
   "fields": {
@@ -19,18 +21,43 @@
       "kind": "heading",
       "maxChars": 60,
       "en": {
-        "text": "Websites, Menus, Automation & Design | Khobar, Dammam",
-        "reviewStatus": "approved",
+        "text": "Pride Hire | Websites, SEO, Ads & Design for Saudi Businesses",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.491Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Websites, Menus, Automation & Design | Khobar, Dammam",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.491Z"
+            }
+          },
+          {
+            "text": "Pride Hire | Digital Growth Agency for Saudi Businesses",
+            "replacedAt": "2026-11-30T17:58:38.976Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "مواقع وقوائم رقمية وأتمتة وتصميم | الخبر والدمام",
+        "text": "Pride Hire | مواقع وسيو وإعلانات وتصميم للشركات في السعودية",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -38,7 +65,20 @@
         "approvedAt": null,
         "reviewerNote": "Length and wording of the search-result title/description: please judge whether you would click it.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "مواقع وقوائم رقمية وأتمتة وتصميم | الخبر والدمام",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "meta.description": {
@@ -47,18 +87,43 @@
       "kind": "text",
       "maxChars": 160,
       "en": {
-        "text": "Pride Hire builds websites and digital menus, automates workflows with AI agents, and does digital graphic design for businesses in Khobar, Dammam and Dhahran.",
-        "reviewStatus": "approved",
+        "text": "Pride Hire builds websites and software, improves search visibility, runs Google and Meta ads and designs brand material for businesses across Saudi Arabia.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.492Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Pride Hire builds websites and digital menus, automates workflows with AI agents, and does digital graphic design for businesses in Khobar, Dammam and Dhahran.",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.492Z"
+            }
+          },
+          {
+            "text": "Pride Hire is a digital growth agency for businesses across Saudi Arabia: websites and software, SEO, Google and Meta Ads, and creative and branding.",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "تبني Pride Hire المواقع الإلكترونية والقوائم الرقمية، وتؤتمت سير العمل بوكلاء الذكاء الاصطناعي، وتقدم التصميم الجرافيكي الرقمي للشركات في الخبر والدمام والظهران.",
+        "text": "تبني Pride Hire المواقع والبرمجيات، وتحسّن الظهور في البحث، وتدير حملات إعلانات جوجل وميتا، وتصمم المواد البصرية للشركات في المملكة العربية السعودية.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -66,7 +131,20 @@
         "approvedAt": null,
         "reviewerNote": "Length and wording of the search-result title/description: please judge whether you would click it.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "تبني Pride Hire المواقع الإلكترونية والقوائم الرقمية، وتؤتمت سير العمل بوكلاء الذكاء الاصطناعي، وتقدم التصميم الجرافيكي الرقمي للشركات في الخبر والدمام والظهران.",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "h1": {
@@ -74,18 +152,43 @@
       "required": true,
       "kind": "heading",
       "en": {
-        "text": "Websites, digital menus, automation and design for businesses in Khobar, Dammam and Dhahran",
-        "reviewStatus": "approved",
+        "text": "Websites, search, ads and design for businesses across Saudi Arabia.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.492Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Websites, digital menus, automation and design for businesses in Khobar, Dammam and Dhahran",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.492Z"
+            }
+          },
+          {
+            "text": "Pride Hire — Digital Growth Agency for Businesses Across Saudi Arabia",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "مواقع وقوائم رقمية وأتمتة وتصميم للشركات في الخبر والدمام والظهران",
+        "text": "مواقع وبحث وإعلانات وتصميم للشركات في المملكة العربية السعودية.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -93,7 +196,20 @@
         "approvedAt": null,
         "reviewerNote": "Term for \"digital menu\": the draft uses «قائمة رقمية». Unsure vs «منيو إلكتروني» / «قائمة طعام رقمية» / «منيو رقمي». Please choose what restaurant owners actually say.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "مواقع وقوائم رقمية وأتمتة وتصميم للشركات في الخبر والدمام والظهران",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "answer": {
@@ -101,18 +217,43 @@
       "required": true,
       "kind": "answer",
       "en": {
-        "text": "Pride Hire is an Indian digital agency. We build websites and digital menus for restaurants, automate business workflows with custom AI agents, and do digital graphic design for businesses in Al Khobar, Dammam, Dhahran and the wider Eastern Province. We work remotely from India, and in-person meetings are available through our partner in Al Khobar.",
-        "reviewStatus": "approved",
+        "text": "Pride Hire builds websites and software, improves search visibility, sets up Google and Meta ad campaigns, and designs brand material for businesses in Saudi Arabia. Our team works remotely from India, and everything we deliver is digital.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.492Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Pride Hire is an Indian digital agency. We build websites and digital menus for restaurants, automate business workflows with custom AI agents, and do digital graphic design for businesses in Al Khobar, Dammam, Dhahran and the wider Eastern Province. We work remotely from India, and in-person meetings are available through our partner in Al Khobar.",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.492Z"
+            }
+          },
+          {
+            "text": "Pride Hire helps businesses build their digital presence, attract customers and grow through technology, search visibility and creative solutions. We are an Indian digital agency, our team works completely remotely from India, and all of our services in Saudi Arabia are digital.",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "Pride Hire وكالة رقمية هندية. نبني المواقع الإلكترونية والقوائم الرقمية للمطاعم، ونؤتمت سير العمل بوكلاء ذكاء اصطناعي مخصصين، ونقدم التصميم الجرافيكي الرقمي للشركات في الخبر والدمام والظهران وبقية المنطقة الشرقية. نعمل عن بُعد من الهند، ويمكن ترتيب اللقاءات الحضورية عبر شريكنا في الخبر.",
+        "text": "تبني Pride Hire المواقع والبرمجيات، وتحسّن الظهور في نتائج البحث، وتعدّ حملات إعلانات جوجل وميتا، وتصمم المواد البصرية للشركات في السعودية. يعمل فريقنا عن بُعد من الهند، وكل ما نسلمه رقمي.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -120,7 +261,20 @@
         "approvedAt": null,
         "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team. Term for \"AI agent\": the draft uses «وكلاء الذكاء الاصطناعي». Unsure whether Saudi business owners say this, or «مساعدون أذكياء» / «روبوتات محادثة». Please choose.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Pride Hire وكالة رقمية هندية. نبني المواقع الإلكترونية والقوائم الرقمية للمطاعم، ونؤتمت سير العمل بوكلاء ذكاء اصطناعي مخصصين، ونقدم التصميم الجرافيكي الرقمي للشركات في الخبر والدمام والظهران وبقية المنطقة الشرقية. نعمل عن بُعد من الهند، ويمكن ترتيب اللقاءات الحضورية عبر شريكنا في الخبر.",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.1.heading": {
@@ -128,18 +282,7 @@
       "required": true,
       "kind": "heading",
       "en": {
-        "text": "What does Pride Hire do for businesses in the Eastern Province?",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.492Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "ماذا تقدم Pride Hire للشركات في المنطقة الشرقية؟",
+        "text": "Which businesses in Saudi Arabia do you work with?",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -147,7 +290,44 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "What does Pride Hire do for businesses in the Eastern Province?",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.492Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "مع أي شركات في السعودية تعملون؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "ماذا تقدم Pride Hire للشركات في المنطقة الشرقية؟",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.1.answer": {
@@ -159,12 +339,12 @@
         60
       ],
       "en": {
-        "text": "We do four things: [website development](/sa/en/web-development), [digital menus for restaurants](/sa/en/restaurant-menu-design), [business automation and AI agents](/sa/en/business-automation) and [digital graphic design](/sa/en/graphic-design). Websites include company sites and online stores, in English or Arabic. Design is digital only: we do not print. You can hire us for one service or combine them.",
-        "reviewStatus": "approved",
+        "text": "We work with businesses across Saudi Arabia, in any city, because our services are digital and provided remotely by our team in India. Tell us where you are and what you need, and we will reply with the next step and how we would work together.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.492Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -172,11 +352,35 @@
             "text": "We do four things: [website development](/sa/web-development), [digital menus for restaurants](/sa/restaurant-digital-menu), [business automation and AI agents](/sa/business-automation) and [digital graphic design](/sa/graphic-design). Websites include company sites and online stores, in English or Arabic. Design is digital only: we do not print. You can hire us for one service or combine them.",
             "replacedAt": "2026-11-26T16:44:16.632Z",
             "by": "content-relink (link-only: /sa -> /sa/en)"
+          },
+          {
+            "text": "We do four things: [website development](/sa/en/web-development), [digital menus for restaurants](/sa/en/restaurant-menu-design), [business automation and AI agents](/sa/en/business-automation) and [digital graphic design](/sa/en/graphic-design). Websites include company sites and online stores, in English or Arabic. Design is digital only: we do not print. You can hire us for one service or combine them.",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.492Z"
+            }
+          },
+          {
+            "text": "We work with businesses across Saudi Arabia, in any city, because our services are digital and provided remotely by our team in India. In-person meetings are available in Al Khobar only. Tell us where you are and what you need, and we will explain how we would work together.",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
           }
         ]
       },
       "ar": {
-        "text": "نقدم أربع خدمات: [تطوير المواقع الإلكترونية](/sa/ar/web-development)، و[القوائم الرقمية للمطاعم](/sa/ar/restaurant-digital-menu)، و[أتمتة الأعمال ووكلاء الذكاء الاصطناعي](/sa/ar/business-automation)، و[التصميم الجرافيكي الرقمي](/sa/ar/graphic-design). وتشمل المواقع مواقع الشركات والمتاجر الإلكترونية، بالعربية أو الإنجليزية. والتصميم رقمي فقط، فنحن لا نطبع. ويمكنك طلب خدمة واحدة أو الجمع بينها.",
+        "text": "نعمل مع شركات في أنحاء السعودية، في أي مدينة، لأن خدماتنا رقمية يقدمها فريقنا عن بُعد من الهند. أخبرنا أين أنت وما تحتاجه، وسنرد عليك بالخطوة التالية وكيف سنعمل معًا.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -184,7 +388,20 @@
         "approvedAt": null,
         "reviewerNote": "Term for \"digital menu\": the draft uses «قائمة رقمية». Unsure vs «منيو إلكتروني» / «قائمة طعام رقمية» / «منيو رقمي». Please choose what restaurant owners actually say. Term for \"AI agent\": the draft uses «وكلاء الذكاء الاصطناعي». Unsure whether Saudi business owners say this, or «مساعدون أذكياء» / «روبوتات محادثة». Please choose.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "نقدم أربع خدمات: [تطوير المواقع الإلكترونية](/sa/ar/web-development)، و[القوائم الرقمية للمطاعم](/sa/ar/restaurant-digital-menu)، و[أتمتة الأعمال ووكلاء الذكاء الاصطناعي](/sa/ar/business-automation)، و[التصميم الجرافيكي الرقمي](/sa/ar/graphic-design). وتشمل المواقع مواقع الشركات والمتاجر الإلكترونية، بالعربية أو الإنجليزية. والتصميم رقمي فقط، فنحن لا نطبع. ويمكنك طلب خدمة واحدة أو الجمع بينها.",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.2.heading": {
@@ -192,18 +409,7 @@
       "required": true,
       "kind": "heading",
       "en": {
-        "text": "Do you cover Dammam and Dhahran as well as Al Khobar?",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.492Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "هل تخدمون الدمام والظهران إلى جانب الخبر؟",
+        "text": "What does \"digital services only\" mean?",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -211,7 +417,44 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Do you cover Dammam and Dhahran as well as Al Khobar?",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.492Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "ماذا تعني عبارة «خدمات رقمية فقط»؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "هل تخدمون الدمام والظهران إلى جانب الخبر؟",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.2.answer": {
@@ -223,18 +466,7 @@
         60
       ],
       "en": {
-        "text": "Yes. Al Khobar, Dammam and Dhahran sit side by side in the Eastern Province, and many businesses serve customers across all three, so this one page covers them. Because we deliver remotely, your exact location does not change how we work, and we also work with businesses elsewhere in the Eastern Province.",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "نعم. تقع الخبر والدمام والظهران جنبًا إلى جنب في المنطقة الشرقية، وكثير من الشركات تخدم عملاءها في المدن الثلاث، لذلك تغطيها هذه الصفحة الواحدة. ولأننا نعمل عن بُعد، فإن موقع شركتك لا يغيّر طريقة عملنا، ونعمل أيضًا مع شركات في أنحاء المنطقة الشرقية.",
+        "text": "Pride Hire provides digital services only in Saudi Arabia. We do not provide printing, physical products, hardware, installation or physical delivery. Everything we make is a digital service or file, such as a website, a campaign setup, a design file or a QR code.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -242,7 +474,44 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Yes. Al Khobar, Dammam and Dhahran sit side by side in the Eastern Province, and many businesses serve customers across all three, so this one page covers them. Because we deliver remotely, your exact location does not change how we work, and we also work with businesses elsewhere in the Eastern Province.",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "تقدم Pride Hire خدمات رقمية فقط في السعودية. لا نقدم الطباعة ولا المنتجات المادية ولا الأجهزة ولا التركيب ولا التوصيل. كل ما ننتجه خدمة أو ملف رقمي، مثل موقع أو إعداد حملة أو ملف تصميم أو رمز QR.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "نعم. تقع الخبر والدمام والظهران جنبًا إلى جنب في المنطقة الشرقية، وكثير من الشركات تخدم عملاءها في المدن الثلاث، لذلك تغطيها هذه الصفحة الواحدة. ولأننا نعمل عن بُعد، فإن موقع شركتك لا يغيّر طريقة عملنا، ونعمل أيضًا مع شركات في أنحاء المنطقة الشرقية.",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.3.heading": {
@@ -250,18 +519,7 @@
       "required": true,
       "kind": "heading",
       "en": {
-        "text": "How do you work with a business in the Eastern Province from India?",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "كيف تعملون مع شركة في المنطقة الشرقية من الهند؟",
+        "text": "Can I combine services from different categories?",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -269,7 +527,44 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "How do you work with a business in the Eastern Province from India?",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "هل يمكنني الجمع بين خدمات من فئات مختلفة؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "كيف تعملون مع شركة في المنطقة الشرقية من الهند؟",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.3.answer": {
@@ -281,18 +576,31 @@
         60
       ],
       "en": {
-        "text": "Remotely, by phone and WhatsApp. Our team works from India, and we agree the scope, deliverables and progress updates with you in writing before work starts. If you would rather meet in person, in-person meetings are available through our partner in Al Khobar.",
-        "reviewStatus": "approved",
+        "text": "Yes. You can hire us for one service or combine them, for example a website with SEO, or a logo with brand guidelines and a presentation. Tell us what you need and we will explain how the services fit together, and which should come first.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Remotely, by phone and WhatsApp. Our team works from India, and we agree the scope, deliverables and progress updates with you in writing before work starts. If you would rather meet in person, in-person meetings are available through our partner in Al Khobar.",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند، ونتفق معك كتابةً على نطاق العمل والمخرجات وتحديثات التقدم قبل البدء. وإذا فضّلت اللقاء حضوريًا، فاللقاءات الحضورية متاحة عبر شريكنا في الخبر.",
+        "text": "نعم. يمكنك الاستعانة بنا في خدمة واحدة أو الجمع بين عدة خدمات، مثل موقع مع سيو، أو شعار مع دليل هوية وعرض تقديمي. أخبرنا بما تحتاجه وسنشرح كيف تتكامل الخدمات وأيها يأتي أولًا.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -300,7 +608,20 @@
         "approvedAt": null,
         "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند، ونتفق معك كتابةً على نطاق العمل والمخرجات وتحديثات التقدم قبل البدء. وإذا فضّلت اللقاء حضوريًا، فاللقاءات الحضورية متاحة عبر شريكنا في الخبر.",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.4.heading": {
@@ -308,18 +629,7 @@
       "required": true,
       "kind": "heading",
       "en": {
-        "text": "What does website development include?",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "ماذا يشمل تطوير المواقع الإلكترونية؟",
+        "text": "Should I start with SEO or advertising?",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -327,7 +637,44 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "What does website development include?",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "هل أبدأ بالسيو أم بالإعلانات؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "ماذا يشمل تطوير المواقع الإلكترونية؟",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.4.answer": {
@@ -339,12 +686,12 @@
         60
       ],
       "en": {
-        "text": "We design and build [business websites](/sa/en/web-development), landing pages and online stores, in English or Arabic. Arabic sites are built with proper right-to-left layout. Every site is built mobile-first and for fast loading, and structured so that search engines can read it clearly. We agree the pages, features and content with you at the start.",
-        "reviewStatus": "approved",
+        "text": "SEO works on being found in search over time, while Google Ads and Meta Ads put your business in front of people through paid campaigns. The right starting point depends on your goals. Tell us about your business and we will recommend where to begin.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -352,11 +699,23 @@
             "text": "We design and build [business websites](/sa/web-development), landing pages and online stores, in English or Arabic. Arabic sites are built with proper right-to-left layout. Every site is built mobile-first and for fast loading, and structured so that search engines can read it clearly. We agree the pages, features and content with you at the start.",
             "replacedAt": "2026-11-26T16:44:16.632Z",
             "by": "content-relink (link-only: /sa -> /sa/en)"
+          },
+          {
+            "text": "We design and build [business websites](/sa/en/web-development), landing pages and online stores, in English or Arabic. Arabic sites are built with proper right-to-left layout. Every site is built mobile-first and for fast loading, and structured so that search engines can read it clearly. We agree the pages, features and content with you at the start.",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
           }
         ]
       },
       "ar": {
-        "text": "نصمم وننفذ [مواقع الشركات](/sa/ar/web-development) وصفحات الهبوط والمتاجر الإلكترونية، بالعربية أو الإنجليزية. وتُبنى المواقع العربية بتخطيط صحيح من اليمين إلى اليسار. ويُبنى كل موقع للجوال أولًا وبسرعة تحميل عالية، ومهيّأ بحيث تقرأه محركات البحث بوضوح. ونتفق معك في البداية على الصفحات والمزايا والمحتوى.",
+        "text": "يعمل السيو على ظهورك في البحث بمرور الوقت، بينما تضع إعلانات جوجل وميتا نشاطك أمام الناس عبر حملات مدفوعة. تعتمد نقطة البداية المناسبة على أهدافك. أخبرنا عن نشاطك وسنوصي بالبدء من أين.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -364,7 +723,20 @@
         "approvedAt": null,
         "reviewerNote": "“تخطيط من اليمين إلى اليسار” — please check this phrase is natural for “right-to-left layout”.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "نصمم وننفذ [مواقع الشركات](/sa/ar/web-development) وصفحات الهبوط والمتاجر الإلكترونية، بالعربية أو الإنجليزية. وتُبنى المواقع العربية بتخطيط صحيح من اليمين إلى اليسار. ويُبنى كل موقع للجوال أولًا وبسرعة تحميل عالية، ومهيّأ بحيث تقرأه محركات البحث بوضوح. ونتفق معك في البداية على الصفحات والمزايا والمحتوى.",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.5.heading": {
@@ -372,18 +744,7 @@
       "required": true,
       "kind": "heading",
       "en": {
-        "text": "What do digital menus for restaurants include?",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "ماذا تشمل القوائم الرقمية للمطاعم؟",
+        "text": "How much do your services cost?",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -391,7 +752,44 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "What do digital menus for restaurants include?",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "كم تبلغ تكلفة خدماتكم؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "ماذا تشمل القوائم الرقمية للمطاعم؟",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.5.answer": {
@@ -403,12 +801,12 @@
         60
       ],
       "en": {
-        "text": "We build digital menus for restaurants. SFDA has rules on calorie labelling for menus, and we have written a plain-language guide to them, taken only from SFDA’s own documents: the [SFDA menu labelling guide](/sa/en/sfda-menu-labelling). We agree the scope of your menu with you in writing before work starts.",
-        "reviewStatus": "approved",
+        "text": "We do not publish fixed prices. Every project is different, so we review what you need and prepare a custom quote. You can request a custom quote or a free consultation through the contact form, or message us on WhatsApp. Tell us about your business.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -416,11 +814,23 @@
             "text": "We build digital menus for restaurants. SFDA has rules on calorie labelling for menus, and we have written a plain-language guide to them, taken only from SFDA’s own documents: the [SFDA menu labelling guide](/sa/sfda-menu-labelling). We agree the scope of your menu with you in writing before work starts.",
             "replacedAt": "2026-11-26T16:44:16.632Z",
             "by": "content-relink (link-only: /sa -> /sa/en)"
+          },
+          {
+            "text": "We build digital menus for restaurants. SFDA has rules on calorie labelling for menus, and we have written a plain-language guide to them, taken only from SFDA’s own documents: the [SFDA menu labelling guide](/sa/en/sfda-menu-labelling). We agree the scope of your menu with you in writing before work starts.",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
           }
         ]
       },
       "ar": {
-        "text": "نبني قوائم رقمية للمطاعم. وللهيئة العامة للغذاء والدواء قواعد بشأن عرض السعرات الحرارية في القوائم، وقد أعددنا دليلًا مبسطًا لها مأخوذًا من وثائق الهيئة وحدها: [دليل وسم القوائم وفق الهيئة](/sa/ar/sfda-menu-labelling). ونتفق معك كتابةً على نطاق قائمتك قبل بدء العمل.",
+        "text": "لا ننشر أسعارًا ثابتة. كل مشروع مختلف، لذلك نراجع ما تحتاجه ونعد عرض سعر مخصصًا. يمكنك طلب عرض سعر أو استشارة مجانية عبر نموذج التواصل، أو مراسلتنا على واتساب. أخبرنا عن نشاطك.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -428,26 +838,28 @@
         "approvedAt": null,
         "reviewerNote": "Term for \"digital menu\": the draft uses «قائمة رقمية». Unsure vs «منيو إلكتروني» / «قائمة طعام رقمية» / «منيو رقمي». Please choose what restaurant owners actually say. Check «وسم القوائم» for “menu labelling” matches the term used in the SFDA guide page.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "نبني قوائم رقمية للمطاعم. وللهيئة العامة للغذاء والدواء قواعد بشأن عرض السعرات الحرارية في القوائم، وقد أعددنا دليلًا مبسطًا لها مأخوذًا من وثائق الهيئة وحدها: [دليل وسم القوائم وفق الهيئة](/sa/ar/sfda-menu-labelling). ونتفق معك كتابةً على نطاق قائمتك قبل بدء العمل.",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.6.heading": {
       "context": "Section 6 heading (a question)",
-      "required": true,
+      "required": false,
       "kind": "heading",
       "en": {
-        "text": "What do business automation and AI agents include?",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "ماذا تشمل أتمتة الأعمال ووكلاء الذكاء الاصطناعي؟",
+        "text": null,
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -455,24 +867,61 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "What do business automation and AI agents include?",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": null,
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "ماذا تشمل أتمتة الأعمال ووكلاء الذكاء الاصطناعي؟",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3 (retired)",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.6.answer": {
       "context": "Section 6 answer, directly under its heading (self-contained, 40-60 words)",
-      "required": true,
+      "required": false,
       "kind": "answer",
       "words": [
         40,
         60
       ],
       "en": {
-        "text": "We build [business automation and custom AI agents](/sa/en/business-automation). Automation connects the tools you already use, so routine work such as replying to enquiries, following up leads and handling WhatsApp messages happens without someone doing it by hand. An AI agent can answer customer questions within rules we agree with you. We agree what to build before we build it.",
-        "reviewStatus": "approved",
+        "text": null,
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -480,11 +929,23 @@
             "text": "We build [business automation and custom AI agents](/sa/business-automation). Automation connects the tools you already use, so routine work such as replying to enquiries, following up leads and handling WhatsApp messages happens without someone doing it by hand. An AI agent can answer customer questions within rules we agree with you. We agree what to build before we build it.",
             "replacedAt": "2026-11-26T16:44:16.632Z",
             "by": "content-relink (link-only: /sa -> /sa/en)"
+          },
+          {
+            "text": "We build [business automation and custom AI agents](/sa/en/business-automation). Automation connects the tools you already use, so routine work such as replying to enquiries, following up leads and handling WhatsApp messages happens without someone doing it by hand. An AI agent can answer customer questions within rules we agree with you. We agree what to build before we build it.",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
           }
         ]
       },
       "ar": {
-        "text": "نبني [أتمتة الأعمال ووكلاء الذكاء الاصطناعي المخصصين](/sa/ar/business-automation). تربط الأتمتة الأدوات التي تستخدمها بالفعل، فتتم الأعمال الروتينية، مثل الرد على الاستفسارات ومتابعة العملاء المحتملين والتعامل مع رسائل واتساب، دون تدخل يدوي. ويمكن لوكيل الذكاء الاصطناعي الإجابة عن أسئلة العملاء ضمن قواعد نتفق عليها معك. ونتفق على ما سنبنيه قبل أن نبنيه.",
+        "text": null,
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -492,26 +953,28 @@
         "approvedAt": null,
         "reviewerNote": "Term for \"business automation\": the draft uses «أتمتة الأعمال». Please confirm it is what Saudi business owners say, rather than «الأتمتة» alone or «ربط الأنظمة». Term for \"AI agent\": the draft uses «وكلاء الذكاء الاصطناعي». Unsure whether Saudi business owners say this, or «مساعدون أذكياء» / «روبوتات محادثة». Please choose.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "نبني [أتمتة الأعمال ووكلاء الذكاء الاصطناعي المخصصين](/sa/ar/business-automation). تربط الأتمتة الأدوات التي تستخدمها بالفعل، فتتم الأعمال الروتينية، مثل الرد على الاستفسارات ومتابعة العملاء المحتملين والتعامل مع رسائل واتساب، دون تدخل يدوي. ويمكن لوكيل الذكاء الاصطناعي الإجابة عن أسئلة العملاء ضمن قواعد نتفق عليها معك. ونتفق على ما سنبنيه قبل أن نبنيه.",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3 (retired)",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.7.heading": {
       "context": "Section 7 heading (a question)",
-      "required": true,
+      "required": false,
       "kind": "heading",
       "en": {
-        "text": "What graphic design work do you do?",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "ما أعمال التصميم الجرافيكي التي تقدمونها؟",
+        "text": null,
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -519,24 +982,61 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "What graphic design work do you do?",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": null,
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "ما أعمال التصميم الجرافيكي التي تقدمونها؟",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3 (retired)",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.7.answer": {
       "context": "Section 7 answer, directly under its heading (self-contained, 40-60 words)",
-      "required": true,
+      "required": false,
       "kind": "answer",
       "words": [
         40,
         60
       ],
       "en": {
-        "text": "We design [logos and full brand identities](/sa/en/graphic-design), and the materials that go with them: social media graphics, advertising graphics for online use and 3D menu cards for restaurants. Our service is digital design only, and we deliver digital files. We do not print, so any printing is arranged separately with a printer of your choice. Design can stand alone or be done alongside your website.",
-        "reviewStatus": "approved",
+        "text": null,
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -544,11 +1044,23 @@
             "text": "We design [logos and full brand identities](/sa/graphic-design), and the materials that go with them: social media graphics, advertising graphics for online use and 3D menu cards for restaurants. Our service is digital design only, and we deliver digital files. We do not print, so any printing is arranged separately with a printer of your choice. Design can stand alone or be done alongside your website.",
             "replacedAt": "2026-11-26T16:44:16.632Z",
             "by": "content-relink (link-only: /sa -> /sa/en)"
+          },
+          {
+            "text": "We design [logos and full brand identities](/sa/en/graphic-design), and the materials that go with them: social media graphics, advertising graphics for online use and 3D menu cards for restaurants. Our service is digital design only, and we deliver digital files. We do not print, so any printing is arranged separately with a printer of your choice. Design can stand alone or be done alongside your website.",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
           }
         ]
       },
       "ar": {
-        "text": "نصمم [الشعارات والهويات البصرية الكاملة](/sa/ar/graphic-design) وما يرتبط بها: تصاميم وسائل التواصل الاجتماعي والتصاميم الإعلانية وقوائم الطعام ثلاثية الأبعاد للمطاعم. خدمتنا تصميمٌ رقمي فقط ونسلّم ملفات رقمية، ونحن لا نطبع، وتُرتَّب أي طباعة بشكل منفصل لدى المطبعة التي تختارها. ويمكن أن يكون التصميم خدمة مستقلة أو يُنفَّذ مع موقعك الإلكتروني.",
+        "text": null,
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -556,26 +1068,28 @@
         "approvedAt": null,
         "reviewerNote": "Term for \"graphic design\": the draft uses «التصميم الجرافيكي». Unsure whether «تصميم الهوية والمطبوعات» or another phrase is more natural. We do NOT print: the draft says so. Please check the wording is clear and not blunt. Wording for \"advertising graphics\": the draft uses «التصاميم الإعلانية». Please confirm.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "نصمم [الشعارات والهويات البصرية الكاملة](/sa/ar/graphic-design) وما يرتبط بها: تصاميم وسائل التواصل الاجتماعي والتصاميم الإعلانية وقوائم الطعام ثلاثية الأبعاد للمطاعم. خدمتنا تصميمٌ رقمي فقط ونسلّم ملفات رقمية، ونحن لا نطبع، وتُرتَّب أي طباعة بشكل منفصل لدى المطبعة التي تختارها. ويمكن أن يكون التصميم خدمة مستقلة أو يُنفَّذ مع موقعك الإلكتروني.",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3 (retired)",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.8.heading": {
       "context": "Section 8 heading (a question)",
-      "required": true,
+      "required": false,
       "kind": "heading",
       "en": {
-        "text": "How do I get started?",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "كيف أبدأ؟",
+        "text": null,
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -583,24 +1097,61 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "How do I get started?",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": null,
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "كيف أبدأ؟",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3 (retired)",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.8.answer": {
       "context": "Section 8 answer, directly under its heading (self-contained, 40-60 words)",
-      "required": true,
+      "required": false,
       "kind": "answer",
       "words": [
         40,
         60
       ],
       "en": {
-        "text": "Request a [free website audit](/sa/en/free-audit), or [send us a message](/sa/en/contact). Tell us about your business, what you want to achieve and any deadline you have in mind. We review your situation and reply with a recommendation and a proposed scope, so you can decide what makes sense without any obligation.",
-        "reviewStatus": "approved",
+        "text": null,
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -608,11 +1159,23 @@
             "text": "Request a [free website audit](/sa/free-audit), or [send us a message](/sa/contact). Tell us about your business, what you want to achieve and any deadline you have in mind. We review your situation and reply with a recommendation and a proposed scope, so you can decide what makes sense without any obligation.",
             "replacedAt": "2026-11-26T16:44:16.632Z",
             "by": "content-relink (link-only: /sa -> /sa/en)"
+          },
+          {
+            "text": "Request a [free website audit](/sa/en/free-audit), or [send us a message](/sa/en/contact). Tell us about your business, what you want to achieve and any deadline you have in mind. We review your situation and reply with a recommendation and a proposed scope, so you can decide what makes sense without any obligation.",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
           }
         ]
       },
       "ar": {
-        "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit)، أو [راسلنا](/sa/ar/contact). أخبرنا عن نشاطك وما تريد تحقيقه وأي موعد نهائي لديك. سنراجع وضعك ونرد عليك بتوصية ونطاق عمل مقترح، لتقرر ما يناسبك دون أي التزام.",
+        "text": null,
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -620,7 +1183,20 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit)، أو [راسلنا](/sa/ar/contact). أخبرنا عن نشاطك وما تريد تحقيقه وأي موعد نهائي لديك. سنراجع وضعك ونرد عليك بتوصية ونطاق عمل مقترح، لتقرر ما يناسبك دون أي التزام.",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3 (retired)",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "cta.text": {
@@ -628,18 +1204,7 @@
       "required": true,
       "kind": "text",
       "en": {
-        "text": "Get your free website audit",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "احصل على تدقيق مجاني لموقعك",
+        "text": "Request a Custom Quote",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -647,7 +1212,44 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Get your free website audit",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "اطلب عرض سعر مخصصًا",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "احصل على تدقيق مجاني لموقعك",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "related": {
@@ -655,24 +1257,7 @@
       "required": false,
       "kind": "text",
       "en": {
-        "text": "Curious how AI assistants find and cite businesses? Read about [AI visibility](/sa/en/ai-visibility).",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.493Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": [
-          {
-            "text": "Curious how AI assistants find and cite businesses? Read about [AI visibility](/sa/ai-visibility).",
-            "replacedAt": "2026-11-26T16:44:16.632Z",
-            "by": "content-relink (link-only: /sa -> /sa/en)"
-          }
-        ]
-      },
-      "ar": {
-        "text": "هل تتساءل كيف تجد مساعدات الذكاء الاصطناعي الشركات وتستشهد بها؟ اقرأ عن [الظهور في الذكاء الاصطناعي](/sa/ar/ai-visibility).",
+        "text": null,
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -680,7 +1265,49 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Curious how AI assistants find and cite businesses? Read about [AI visibility](/sa/ai-visibility).",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          },
+          {
+            "text": "Curious how AI assistants find and cite businesses? Read about [AI visibility](/sa/en/ai-visibility).",
+            "replacedAt": "2026-11-30T06:40:14.400Z",
+            "by": "content-homepage-v2",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.493Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": null,
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "هل تتساءل كيف تجد مساعدات الذكاء الاصطناعي الشركات وتستشهد بها؟ اقرأ عن [الظهور في الذكاء الاصطناعي](/sa/ar/ai-visibility).",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3 (retired)",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "footer.label": {
@@ -727,6 +1354,1259 @@
       },
       "ar": {
         "text": "الخدمات",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "hero.support": {
+      "context": "Hero supporting statement",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": null,
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Digital services only. Our team works completely remotely from India, with a Saudi-based representative in Al Khobar.",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3 (retired)",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": null,
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "hero.chips": {
+      "context": "Hero trust chips (one per line)",
+      "required": true,
+      "kind": "list",
+      "en": {
+        "text": "Digital services only\nRemote team in India\nEnglish and Arabic",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Digital services only\nRemote team in India\nSaudi-based representative in Al Khobar",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "خدمات رقمية فقط\nفريق يعمل عن بُعد من الهند\nالعربية والإنجليزية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cta.secondary.text": {
+      "context": "Secondary CTA label",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Request a Free Consultation",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "اطلب استشارة مجانية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cta.whatsapp.text": {
+      "context": "WhatsApp link label",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Message us on WhatsApp",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "راسلنا على واتساب",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "categories.title": {
+      "context": "Category overview heading",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Four ways we help your business grow",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "أربع طرق نساعد بها نشاطك على النمو",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "categories.intro": {
+      "context": "Category overview intro",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Choose one service or combine them.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "اختر خدمة واحدة أو اجمع بين عدة خدمات.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.1.title": {
+      "context": "Category 01 title",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Website & Software Development",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تطوير المواقع والبرمجيات",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.1.positioning": {
+      "context": "Category 01 positioning",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Website development and digital business systems that help companies establish and improve their online operations.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تطوير المواقع وأنظمة الأعمال الرقمية التي تساعد الشركات على بناء حضورها وعملياتها عبر الإنترنت وتحسينها.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.1.items": {
+      "context": "Category 01 items (Name | description)",
+      "required": true,
+      "kind": "list",
+      "en": {
+        "text": "Business websites | Company websites that present your business online.\nLanding pages | Focused pages built around a single offer or campaign.\nE-commerce websites | Online stores for listing and selling products.\nCustom software | Software built around a specific business process.\nBasic business automation | Support with automating straightforward, repetitive business tasks.\nBasic CRM setup | Setup of a basic CRM to organise customer information.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "مواقع الشركات | مواقع تعرّف بنشاطك على الإنترنت.\nصفحات الهبوط | صفحات مركّزة تُبنى حول عرض واحد أو حملة واحدة.\nالمتاجر الإلكترونية | متاجر على الإنترنت لعرض المنتجات وبيعها.\nالبرمجيات المخصصة | برمجيات تُبنى حول عملية محددة في نشاطك.\nأتمتة الأعمال الأساسية | مساعدة في أتمتة المهام البسيطة المتكررة.\nإعداد نظام عملاء مبسّط | إعداد نظام مبسّط لتنظيم بيانات العملاء.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.1.links": {
+      "context": "Category 01 links: none for now (linked pages carry unresolved claims)",
+      "required": false,
+      "kind": "list",
+      "en": {
+        "text": "All website and software services | /sa/en/website-software-development",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "جميع خدمات المواقع والبرمجيات | /sa/ar/website-software-development",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.2.title": {
+      "context": "Category 02 title",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "SEO & Digital Growth",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "السيو والنمو الرقمي",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.2.positioning": {
+      "context": "Category 02 positioning",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Helping Saudi businesses improve search visibility, organic discovery and digital presence.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "مساعدة الشركات السعودية على تحسين الظهور في البحث والوصول العضوي وحضورها الرقمي.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.2.items": {
+      "context": "Category 02 items (Name | description)",
+      "required": true,
+      "kind": "list",
+      "en": {
+        "text": "SEO services | A structured approach to being found in search.\nTechnical SEO | Helping search engines crawl, index and read your site.\nOn-page SEO | Titles, headings and content organised around what each page offers.\nLocal SEO | Visibility in local search, where your business is eligible.\nAEO | Content structured so that answer engines can find and quote it.\nAI visibility | Helping AI assistants reach and understand your pages.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "خدمات السيو | نهج منظم لتسهل رؤيتك في نتائج البحث.\nالسيو التقني | مساعدة محركات البحث على زحف موقعك وأرشفته وقراءته.\nسيو الصفحات | عناوين ومحتوى منظم حول ما تقدمه كل صفحة.\nالسيو المحلي | ظهور في البحث المحلي حيث يكون نشاطك مؤهلًا لذلك.\nتحسين الإجابات (AEO) | محتوى منظم ليجده محرك الإجابات ويقتبس منه.\nالظهور في الذكاء الاصطناعي | مساعدة مساعدات الذكاء الاصطناعي على الوصول إلى صفحاتك وفهمها.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.2.links": {
+      "context": "Category 02 links: none for now (linked pages carry unresolved claims)",
+      "required": false,
+      "kind": "list",
+      "en": {
+        "text": "All SEO and digital growth services | /sa/en/seo-digital-growth",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "جميع خدمات السيو والنمو الرقمي | /sa/ar/seo-digital-growth",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.3.title": {
+      "context": "Category 03 title",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Performance Marketing & Lead Generation",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "التسويق بالأداء وتوليد العملاء المحتملين",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.3.positioning": {
+      "context": "Category 03 positioning",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Helping businesses attract relevant prospects and improve marketing performance.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "مساعدة الشركات على جذب عملاء مهتمين وتحسين أداء تسويقها.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.3.items": {
+      "context": "Category 03 items (Name | description)",
+      "required": true,
+      "kind": "list",
+      "en": {
+        "text": "Google Ads | Campaigns on Google to reach people searching for what you offer.\nMeta Ads | Facebook and Instagram campaigns to reach your audience.\nB2B lead generation | Lead-generation support for businesses selling to other businesses.\nConversion tracking | Measurement set up to show which actions follow an ad click.\nGA4, GTM and Pixel setup | Google Analytics 4, Google Tag Manager and ad pixels set up for your site.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "إعلانات جوجل | حملات على جوجل للوصول إلى من يبحثون عمّا تقدمه.\nإعلانات ميتا | حملات على فيسبوك وإنستغرام للوصول إلى جمهورك.\nتوليد العملاء للشركات | دعم في جلب عملاء محتملين للأنشطة التي تبيع لأنشطة أخرى.\nتتبع التحويلات | قياس يبين الإجراءات التي تلي النقر على الإعلان.\nإعداد GA4 وGTM والبكسل | إعداد تحليلات جوجل 4 ومدير وسوم جوجل وبكسلات الإعلانات لموقعك.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.3.links": {
+      "context": "Category 03 links: none (no existing Saudi page for this category)",
+      "required": false,
+      "kind": "list",
+      "en": {
+        "text": "All performance marketing services | /sa/en/performance-marketing-lead-generation",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "جميع خدمات التسويق بالأداء | /sa/ar/performance-marketing-lead-generation",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.4.title": {
+      "context": "Category 04 title",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Creative & Branding Solutions",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الحلول الإبداعية والهوية البصرية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.4.positioning": {
+      "context": "Category 04 positioning",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Digital design and branding solutions that help businesses present a consistent identity across digital channels.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تصميم رقمي وحلول هوية تساعد الشركات على تقديم هوية متسقة عبر القنوات الرقمية.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.4.items": {
+      "context": "Category 04 items (Name | description)",
+      "required": true,
+      "kind": "list",
+      "en": {
+        "text": "Digital designing | Digital designs created as files for use on screens.\nLogo, brand identity and guidelines | A logo, the colours and typography that go with it, and a guide to using them.\nDigital brochures, catalogues and presentations | Brochures, catalogues and corporate presentations designed as digital files.\nRestaurant menu design — digital design only | Menu layouts designed as digital files.\nStatic 3D-style menu design | Still 3D-style visuals for menus. Not interactive 3D.\nQR code generation | QR codes that link to a menu URL or PDF that you host.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "التصميم الرقمي | تصاميم رقمية تُسلَّم كملفات للاستخدام على الشاشات.\nالشعار والهوية والدليل | شعار والألوان والخطوط المرافقة له ودليل لاستخدامها.\nالبروشورات والكتالوجات والعروض | بروشورات وكتالوجات وعروض تقديمية للشركات مصممة كملفات رقمية.\nتصميم قوائم المطاعم — رقمي فقط | تخطيطات قوائم تُسلَّم كملفات رقمية.\nقوائم بمظهر ثلاثي الأبعاد ثابت | صور ثابتة بمظهر ثلاثي الأبعاد للقوائم، وليست تفاعلية.\nإنشاء رموز QR | رموز QR تقود إلى رابط قائمتك أو ملف PDF تستضيفه أنت.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cat.4.links": {
+      "context": "Category 04 links (Label | path)",
+      "required": true,
+      "kind": "list",
+      "en": {
+        "text": "All creative and branding services | /sa/en/creative-branding\nSFDA menu labelling guide | /sa/en/sfda-menu-labelling",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "SFDA menu labelling guide | /sa/en/sfda-menu-labelling",
+            "replacedAt": "2026-11-30T17:58:38.977Z",
+            "by": "content-homepage-v3",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "جميع خدمات الإبداع والهوية | /sa/ar/creative-branding\nدليل بيانات قوائم الطعام | /sa/ar/sfda-menu-labelling",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "trust.title": {
+      "context": "Trust section heading",
+      "required": false,
+      "kind": "heading",
+      "en": {
+        "text": null,
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "How we work with businesses across Saudi Arabia",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3 (retired)",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": null,
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "trust.items": {
+      "context": "Trust points (Heading | text)",
+      "required": false,
+      "kind": "list",
+      "en": {
+        "text": null,
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Digital services only | Pride Hire provides digital services only in Saudi Arabia. We do not provide printing, physical products, hardware, installation or physical delivery.\nA remote team in India | Pride Hire is an Indian digital agency. Our team works completely remotely from India and serves businesses across Saudi Arabia.\nA Saudi-based representative in Al Khobar | We have a Saudi-based representative in Al Khobar. In-person meetings are available in Al Khobar only.",
+            "replacedAt": "2026-11-30T17:58:38.978Z",
+            "by": "content-homepage-v3 (retired)",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": null,
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "trust.link": {
+      "context": "Trust section link: none for now (About page carries unresolved claims)",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": null,
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": null,
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "faq.title": {
+      "context": "FAQ section heading",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Frequently asked questions",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الأسئلة الشائعة",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "closing.title": {
+      "context": "Closing band heading",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Tell us what you need.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "أخبرنا بما تحتاجه.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "hero.label": {
+      "context": "Small label above the headline",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Digital agency for Saudi businesses",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "وكالة رقمية للشركات السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "hero.tiles": {
+      "context": "Captions on the three hero images, one per line",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Websites & software\nSearch visibility\nBrand & design",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "المواقع والبرمجيات\nالظهور في البحث\nالهوية والتصميم",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "what.label": {
+      "context": "Label above the What we do heading",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "What we do",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما نقدمه",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "what.title": {
+      "context": "What we do: heading",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "One team for the digital side of your business.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "فريق واحد للجانب الرقمي من نشاطك.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "what.body": {
+      "context": "What we do: paragraph",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Coordinating a web developer, an SEO specialist, an ad account and a designer separately takes time. Pride Hire covers all four from one remote team, so you can start with the one thing you need most and add the rest when it makes sense. Everything we deliver is digital.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تنسيق العمل بين مطور مواقع ومختص سيو وحساب إعلانات ومصمم، كلٌّ على حدة، يستغرق وقتًا. تغطي Pride Hire هذه الجوانب الأربعة من فريق واحد يعمل عن بُعد، فتبدأ بما تحتاجه أكثر وتضيف الباقي حين يناسبك. وكل ما نسلمه رقمي.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "what.problems": {
+      "context": "Four short situations, one per line (each links to the matching category)",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "You need a website, or the one you have does not explain what you do.\nPeople searching for what you offer cannot find you.\nYou want paid ads to reach the right people, and to see what happens after the click.\nYour logo, menus and presentations do not look like one business.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تحتاج إلى موقع، أو أن موقعك الحالي لا يشرح ما تقدمه.\nمن يبحثون عمّا تقدمه لا يجدونك.\nتريد أن تصل إعلاناتك المدفوعة إلى الأشخاص المناسبين، وأن ترى ما يحدث بعد النقرة.\nشعارك وقوائمك وعروضك التقديمية لا تبدو كأنها لنشاط واحد.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "usecases.label": {
+      "context": "Use cases: label",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Use cases",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "أمثلة على الاستخدام",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "usecases.title": {
+      "context": "Use cases: heading",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Where our services fit",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "أين تناسب خدماتنا نشاطك",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "usecases.intro": {
+      "context": "Use cases: intro line",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "A few examples of how businesses can combine what we offer.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "أمثلة قليلة على كيف يمكن للشركات الجمع بين ما نقدمه.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "usecases.items": {
+      "context": "Use cases, one per line: \"Title | text | tag; tag; tag\"",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Restaurants and cafés | Digital menu design, QR codes that link to your menu, and a brand identity to match. | Restaurant menu design; Static 3D-style menus; QR code generation; Logo & identity\nProfessional firms | A clear website, visibility in local search, and presentation material that looks like it belongs with them. | Business websites; Local SEO; Brochures & presentations\nStartups and new businesses | A landing page, a logo with brand guidelines, and ads to reach your first customers. | Landing pages; Logo, identity & guidelines; Google Ads & Meta Ads\nGrowing companies | Search visibility, paid ads, conversion tracking and a basic CRM to keep customer details in one place. | SEO services; Google Ads; GA4, GTM & Pixel; Basic CRM setup",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "المطاعم والمقاهي | تصميم قوائم رقمية، ورموز QR تقود إلى قائمتك، وهوية بصرية تنسجم معها. | تصميم قوائم المطاعم؛ قوائم ثلاثية الأبعاد ثابتة؛ إنشاء رموز QR؛ الشعار والهوية\nالشركات المهنية | موقع واضح، وظهور في البحث المحلي، ومواد عرض تليق بها. | مواقع الشركات؛ السيو المحلي؛ البروشورات والعروض\nالشركات الناشئة والجديدة | صفحة هبوط، وشعار مع دليل هوية، وإعلانات للوصول إلى أول عملائك. | صفحات الهبوط؛ الشعار والهوية والدليل؛ إعلانات جوجل وميتا\nالشركات النامية | ظهور في البحث، وإعلانات مدفوعة، وتتبع للتحويلات، ونظام عملاء مبسّط يجمع بياناتهم في مكان واحد. | خدمات السيو؛ إعلانات جوجل؛ GA4 وGTM والبكسل؛ إعداد نظام عملاء مبسّط",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "why.label": {
+      "context": "Why Pride Hire: label",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Why Pride Hire",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "لماذا Pride Hire",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "why.title": {
+      "context": "Why Pride Hire: heading",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "A clear way of working.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "طريقة عمل واضحة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "why.lead": {
+      "context": "Why Pride Hire: one line under the heading",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "We keep the scope, the language and the reporting simple.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "نُبقي النطاق واللغة والتقارير بسيطة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "why.items": {
+      "context": "Four reasons, one per line: \"Heading | text\"",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "One team, four services | Websites, search, ads and design are handled by one team, so nothing falls between suppliers.\nDigital services only | We deliver websites, campaigns and design files. We do not provide printing, hardware, installation or delivery.\nArabic and English | We build websites and pages in Arabic, English or both, laid out correctly for each language.\nScope agreed in writing | We agree the scope with you in writing before work starts, and report in plain language.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "فريق واحد، أربع خدمات | المواقع والبحث والإعلانات والتصميم يتولاها فريق واحد، فلا يضيع شيء بين الموردين.\nخدمات رقمية فقط | نسلّم مواقع وحملات وملفات تصميم، ولا نوفر الطباعة ولا الأجهزة ولا التركيب ولا التوصيل.\nالعربية والإنجليزية | نبني المواقع والصفحات بالعربية أو الإنجليزية أو بهما، بتخطيط صحيح لكل لغة.\nنطاق مكتوب ومتفق عليه | نتفق معك كتابةً على النطاق قبل بدء العمل، ونقدم تقاريرنا بلغة واضحة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "faq.label": {
+      "context": "FAQ: label",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Questions",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "أسئلة",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "faq.side": {
+      "context": "FAQ: line beside the questions",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Answers to the questions we hear most. If yours is not here, send us a message.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "إجابات عن الأسئلة التي نتلقاها أكثر. وإن لم تجد سؤالك هنا، فراسلنا.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "closing.sub": {
+      "context": "Closing block: line under the heading",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Request a custom quote or a free consultation, or message us on WhatsApp.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "اطلب عرض سعر مخصصًا أو استشارة مجانية، أو راسلنا على واتساب.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,

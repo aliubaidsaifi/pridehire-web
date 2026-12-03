@@ -5,6 +5,7 @@ import { SITE, SERVICES } from '@/lib/site';
 import { contactFor, waLink, telLink } from '@/lib/markets';
 import { track } from '@/lib/track';
 import { currentMarket } from '@/lib/lead-market';
+import '../app/sa-home.css';
 
 const inputCls = 'w-full rounded-xl border border-line bg-paper px-4 py-3 text-[0.95rem] text-ink placeholder:text-ink/40 outline-none transition focus:border-accent focus:ring-4 focus:ring-accent/10';
 
@@ -16,10 +17,10 @@ const ICONS = {
 
 // Saudi page: the service list matches the Saudi service set. VALUES stay English (they are what we receive by email); labels come from the content page.
 const SA_OPTIONS = [
-  { value: 'Website development', key: 'service.web' },
-  { value: 'Digital menu for a restaurant', key: 'service.menus' },
-  { value: 'Business automation and AI agents', key: 'service.automation' },
-  { value: 'Graphic design', key: 'service.design' },
+  { value: 'Website & Software Development', key: 'service.c1' },
+  { value: 'SEO & Digital Growth', key: 'service.c2' },
+  { value: 'Performance Marketing & Lead Generation', key: 'service.c3' },
+  { value: 'Creative & Branding Solutions', key: 'service.c4' },
 ];
 
 function cardsFor(market, S) {
@@ -35,7 +36,7 @@ function cardsFor(market, S) {
 function Field({ label, req, children }) {
   return (
     <label className="block">
-      <span className="mb-2 block text-sm font-medium text-ink">{label}{req && <span className="text-accent"> *</span>}</span>
+      <span className="mb-2 block text-sm font-medium text-ink">{label}{req && <span className="text-accent-ink"> *</span>}</span>
       {children}
     </label>
   );
@@ -72,6 +73,16 @@ export default function ContactPage({ market = 'global', strings = null }) {
 
   return (
     <>
+      {sa ? (
+        <div className="ph3">
+          <section className="hero svc-hero"><div className="wrap">
+            <span className="label sa-enter"><span className="dm"><svg viewBox="0 0 24 24" aria-hidden><path d="M12 1.5L22.5 12 12 22.5 1.5 12z" /></svg></span>{S('eyebrow')}</span>
+            <h1 className="h1 sa-enter" style={{ '--d': '60ms', maxWidth: '20ch' }}>{S('h1.pre')} {S('h1.accent')}</h1>
+            <p className="lead sa-enter" style={{ '--d': '120ms', maxWidth: '40rem' }}>{S('intro')}</p>
+            {S('remote') && <p className="lead sa-enter" style={{ '--d': '160ms', maxWidth: '40rem', fontSize: '0.9375rem', marginTop: 10 }}>{S('remote')}</p>}
+          </div></section>
+        </div>
+      ) : (
       <section className="relative overflow-hidden pt-28 sm:pt-36">
         <div aria-hidden className="bg-grid bg-grid-fade pointer-events-none absolute inset-x-0 top-0 h-[360px]" />
         <div className="container-px relative pb-8 text-center sm:pb-12">
@@ -85,8 +96,9 @@ export default function ContactPage({ market = 'global', strings = null }) {
           {strings && S('remote') && <p className="mx-auto mt-3 max-w-xl text-pretty text-center text-sm leading-relaxed text-muted">{S('remote')}</p>}
         </div>
       </section>
+      )}
 
-      <section className="pb-14 sm:pb-20">
+      <section className={`${sa ? 'pt-10 ' : ''}pb-14 sm:pb-20`}>
         <div className="container-px">
           <div className="mx-auto grid max-w-5xl items-start gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-8">
             {/* Contact options */}

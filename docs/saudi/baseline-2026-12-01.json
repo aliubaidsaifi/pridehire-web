@@ -1,0 +1,325 @@
+{
+  "note": "Measured baseline, 2026-12-01. LAB data only (Lighthouse 12.6.1, mobile profile, simulated throttling, Edge, production-mode build of the working tree served locally on a slow-disk Windows machine, with a temporary preview copy of the content). No Search Console, CrUX, ranking, traffic or AI-assistant visibility data exists yet: those fields are intentionally null and need external access.",
+  "targets": {
+    "lcp_ms": 2500,
+    "inp_ms": 200,
+    "cls": 0.1
+  },
+  "targetsAchieved": false,
+  "lighthouseMobile": {
+    "before": {
+      "/": {
+        "performance": 47,
+        "accessibility": 92,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 6985,
+        "cls": 0,
+        "tbt_ms": 1469,
+        "fcp_ms": 2152
+      },
+      "/about": {
+        "performance": 49,
+        "accessibility": 95,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 6232,
+        "cls": 0,
+        "tbt_ms": 2027,
+        "fcp_ms": 1653
+      },
+      "/services/seo": {
+        "performance": 62,
+        "accessibility": 95,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 4153,
+        "cls": 0,
+        "tbt_ms": 1119,
+        "fcp_ms": 1630
+      },
+      "/sa/en": {
+        "performance": 49,
+        "accessibility": 99,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 6428,
+        "cls": 0,
+        "tbt_ms": 1777,
+        "fcp_ms": 1774
+      },
+      "/sa/ar": {
+        "performance": 45,
+        "accessibility": 99,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp_ms": 7877,
+        "cls": 0,
+        "tbt_ms": 3152,
+        "fcp_ms": 1799
+      },
+      "/sa/en/google-ads": {
+        "performance": 52,
+        "accessibility": 99,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 5702,
+        "cls": 0,
+        "tbt_ms": 1541,
+        "fcp_ms": 1747
+      },
+      "/sa/ar/google-ads": {
+        "performance": 53,
+        "accessibility": 99,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp_ms": 7556,
+        "cls": 0,
+        "tbt_ms": 985,
+        "fcp_ms": 1706
+      },
+      "/sa/en/contact": {
+        "performance": 73,
+        "accessibility": 99,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 4105,
+        "cls": 0,
+        "tbt_ms": 535,
+        "fcp_ms": 1568
+      }
+    },
+    "after": {
+      "/": {
+        "performance": 58,
+        "accessibility": 92,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 5333,
+        "cls": 0,
+        "tbt_ms": 907,
+        "fcp_ms": 916
+      },
+      "/about": {
+        "performance": 63,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 5052,
+        "cls": 0,
+        "tbt_ms": 777,
+        "fcp_ms": 775
+      },
+      "/services/seo": {
+        "performance": 69,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 4118,
+        "cls": 0,
+        "tbt_ms": 704,
+        "fcp_ms": 1017
+      },
+      "/sa/en": {
+        "performance": 68,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 5348,
+        "cls": 0,
+        "tbt_ms": 470,
+        "fcp_ms": 1067
+      },
+      "/sa/ar": {
+        "performance": 72,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp_ms": 5295,
+        "cls": 0,
+        "tbt_ms": 364,
+        "fcp_ms": 1213
+      },
+      "/sa/en/google-ads": {
+        "performance": 80,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 4642,
+        "cls": 0,
+        "tbt_ms": 195,
+        "fcp_ms": 1133
+      },
+      "/sa/ar/google-ads": {
+        "performance": 72,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp_ms": 4620,
+        "cls": 0,
+        "tbt_ms": 444,
+        "fcp_ms": 1099
+      },
+      "/sa/en/contact": {
+        "performance": 73,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 4434,
+        "cls": 0,
+        "tbt_ms": 474,
+        "fcp_ms": 1015
+      }
+    },
+    "afterPhase2": {
+      "/": {
+        "performance": 81,
+        "accessibility": 92,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 3826,
+        "cls": 0,
+        "tbt_ms": 275,
+        "fcp_ms": 1191
+      },
+      "/about": {
+        "performance": 81,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 3599,
+        "cls": 0.001,
+        "tbt_ms": 378,
+        "fcp_ms": 865
+      },
+      "/services/seo": {
+        "performance": 85,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 3021,
+        "cls": 0.058,
+        "tbt_ms": 381,
+        "fcp_ms": 931
+      },
+      "/sa/en": {
+        "performance": 81,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 3638,
+        "cls": 0,
+        "tbt_ms": 375,
+        "fcp_ms": 1068
+      },
+      "/sa/ar": {
+        "performance": 77,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp_ms": 5074,
+        "cls": 0,
+        "tbt_ms": 166,
+        "fcp_ms": 2126
+      },
+      "/sa/en/google-ads": {
+        "performance": 83,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 3176,
+        "cls": 0,
+        "tbt_ms": 415,
+        "fcp_ms": 1069
+      },
+      "/sa/ar/google-ads": {
+        "performance": 79,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp_ms": 4683,
+        "cls": 0,
+        "tbt_ms": 179,
+        "fcp_ms": 2137
+      },
+      "/sa/en/contact": {
+        "performance": 90,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp_ms": 2853,
+        "cls": 0,
+        "tbt_ms": 269,
+        "fcp_ms": 916
+      }
+    }
+  },
+  "siteFacts": {
+    "saudiContentPages": 27,
+    "saudiRoutes": 54,
+    "newServicePagesAndHubs": 16,
+    "englishWordsPerNewPage": {
+      "min": 493,
+      "avg": 506,
+      "max": 531
+    },
+    "arabicWordsPerNewPage": {
+      "min": 344,
+      "avg": 375,
+      "max": 396
+    },
+    "sitemapUrlsRealContent": 24,
+    "sitemapUrlsPreviewArabicLive": 73,
+    "hreflangPairsOnSaudiRoutesInPreview": 54,
+    "ogImage": "public/og-image.png 1200x630",
+    "structuredData": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "Service",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "reviewOrRatingMarkup": false,
+    "fontPreloadsPerPage": {
+      "before": 9,
+      "after_english_global_nz": 1,
+      "after_arabic": "2 Plex Arabic + 1 Inter"
+    }
+  },
+  "needsExternalAccess": {
+    "searchConsole": {
+      "impressions": null,
+      "clicks": null,
+      "avgPosition": null,
+      "indexedPages": null,
+      "note": "needs the Search Console property"
+    },
+    "analytics": {
+      "organicSessionsSaudi": null,
+      "enquiriesByMarket": null,
+      "note": "needs GA4 access; events carry a market attribute"
+    },
+    "aiVisibility": {
+      "assistantMentions": null,
+      "aiReferralSessions": null,
+      "note": "AI referral event code exists; baseline date not set; assistant mention checks need manual prompts or a tool"
+    },
+    "keywordVolumes": {
+      "english": null,
+      "arabic": null,
+      "note": "needs Keyword Planner or a paid tool"
+    },
+    "backlinksAndMentions": {
+      "referringDomains": null,
+      "brandMentions": null,
+      "note": "needs a backlink tool"
+    },
+    "fieldWebVitals": {
+      "lcp": null,
+      "inp": null,
+      "cls": null,
+      "note": "needs CrUX or real-user monitoring after launch"
+    }
+  }
+}

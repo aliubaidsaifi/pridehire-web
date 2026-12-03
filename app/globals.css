@@ -6,16 +6,23 @@
   --background: #ffffff;
   --foreground: #0a0a0b;
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  /* Accent colour as RGB triplets (consumed by tailwind's accent colours). These defaults are the existing coral: India/global are unchanged. */
+  --accent: 238 106 82;
+  --accent-dark: 228 87 60;
+  --accent-soft: 253 238 234;
+  /* Accessible variant for small text and button fills on light backgrounds (white-on-it 4.9:1, on #f6f6f6 4.6:1). The brand coral above is unchanged and still used for large display text, icons and fills with dark text. */
+  --accent-ink: 197 69 45;
+  --accent-ink-dark: 173 59 38;
 }
 
 @layer base {
   html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; scroll-behavior: auto; }
   body { background-color: var(--background); color: var(--foreground); font-feature-settings: 'ss01', 'cv01'; }
-  /* Justified body text across the site. Centered text (hero lines, CTA blocks), headings, buttons, nav and footer keep their own alignment. */
-  main p:not(.text-center):not([class*="text-center"]),
+  /* Justified body text across the site (add class ph-left to short card copy, where justification opens gaps between words). Centered text (hero lines, CTA blocks), headings, buttons, nav and footer keep their own alignment. */
+  main p:not(.text-center):not([class*="text-center"]):not(.ph-left),
   main .prose-ph li { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
-  ::selection { background-color: rgba(238,106,82,0.16); color: #0a0a0b; }
-:focus-visible { outline: 2px solid #EE6A52; outline-offset: 3px; border-radius: 4px; } 
+  ::selection { background-color: rgb(var(--accent) / 0.16); color: #0a0a0b; }
+:focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 3px; border-radius: 4px; }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
       animation-duration: 0.01ms !important;
@@ -39,7 +46,7 @@
   }
   .btn:hover { transform: translateY(-2px) scale(1.02); }
   .btn:active { transform: translateY(0) scale(0.98); }
-.btn-primary { @apply btn bg-accent text-white shadow-lift hover:bg-accent-dark; }
+.btn-primary { @apply btn bg-accent-ink text-white shadow-lift hover:bg-accent-ink-dark; }
   .btn-ghost { @apply btn border border-line bg-white text-ink hover:border-ink/25; }
 
   .card { @apply rounded-3xl border border-line bg-white shadow-soft; }
@@ -113,3 +120,44 @@
 /* Arabic (RTL): letter-spacing breaks the joining of Arabic letters, so it is reset; justified text keeps the kashida-free inter-word mode. */
 [dir='rtl'] *, [dir='rtl'] *::before, [dir='rtl'] *::after { letter-spacing: 0 !important; }
 [dir='rtl'] body { font-feature-settings: normal; }
+
+/* ===== Saudi brand + homepage V2 (additive; nothing here applies outside /sa) ===== */
+/* Saudi root layouts put .sa-brand on <html>: accessible coral (white text 4.6:1; hover 5.7:1) in place of the default coral. The logo coral #EA7268 is
+   for decoration only (tailwind: brand-coral). Teal/blue/purple are tailwind brand-* tokens, used sparingly. */
+.sa-brand { --accent: 206 70 57; --accent-dark: 184 58 48; --accent-soft: 253 238 236; --accent-ink: 206 70 57; --accent-ink-dark: 184 58 48; } /* Saudi accent already passes: ink = accent, so the Saudi pages do not change */
+
+/* Homepage entrance: runs on load with no JavaScript. Opacity + 24px rise only (no layout shift). */
+@keyframes sa-rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+.sa-home .sa-enter { animation: sa-rise 0.8s var(--ease-out-expo) both; animation-delay: var(--sa-delay, 0s); }
+@media (prefers-reduced-motion: reduce) { .sa-home .sa-enter { animation: none; } }
+
+/* One button size for every homepage CTA. */
+.sa-home .btn { min-height: 52px; padding-inline: 1.75rem; font-size: 0.9375rem; }
+
+/* Native <details> FAQ: no browser marker. */
+.sa-home details > summary { list-style: none; }
+.sa-home details > summary::-webkit-details-marker { display: none; }
+
+/* Faint grid inside the category icon tiles. */
+.sa-tile-grid {
+  background-image: linear-gradient(to right, rgba(23,23,27,0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(23,23,27,0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Homepage reveal duration (the shared .reveal-up default is 0.7s). */
+.sa-home .reveal-up { transition-duration: 0.8s; }
+
+/* Skip-to-content link: hidden until it receives keyboard focus, then shown at the top of the page (works in LTR and RTL). */
+.skip-link{position:absolute;inset-inline-start:12px;top:-100px;z-index:100;background:#fff;color:#111;border:2px solid rgb(var(--accent));border-radius:8px;padding:10px 16px;font-weight:600;font-size:14px;text-decoration:none}
+.skip-link:focus{top:12px}
+main:focus{outline:none}
+
+/* ---- Shared layout tokens for the India / global / NZ pages (section rhythm, display type, premium cards). The Saudi pages keep their own scoped system in sa-home.css,
+   which uses the same radii, content width (78rem) and the accessible coral. ---- */
+.ph-section { @apply py-16 sm:py-24; }
+.ph-section-alt { @apply border-y border-line bg-paper py-16 sm:py-24; }
+.ph-head { @apply max-w-2xl; }
+.ph-head h2 { @apply mt-4 text-balance font-display text-3xl font-semibold leading-tight tracking-tightest text-ink sm:text-5xl; }
+.ph-head p.ph-sub { @apply mt-4 max-w-xl text-pretty text-lg leading-relaxed text-muted; }
+.ph-numeral { font-variant-numeric: tabular-nums; -webkit-text-stroke: 1.5px rgb(var(--accent-ink) / 0.55); color: transparent; }
+.ph-tile { position: relative; overflow: hidden; border-radius: 1.75rem; isolation: isolate; }

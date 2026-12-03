@@ -6,12 +6,6 @@ import { buildMetadata } from '@/lib/seo';
 
 export const metadata = buildMetadata({ title: 'Company', description: 'Pride Hire is a small, honest digital team helping businesses grow with high-converting websites, SEO and Google Ads.', path: '/about' });
 
-const STATS = [
-  { value: '40+', label: 'projects delivered' },
-  { value: '98%', label: 'client retention' },
-  { value: '24h', label: 'audit turnaround' },
-];
-
 export default function CompanyPage() {
   return (
     <>
@@ -52,7 +46,7 @@ export default function CompanyPage() {
           <h2 className="max-w-4xl text-balance font-display text-4xl font-semibold leading-[1.05] tracking-tightest text-ink sm:text-6xl">
             Simply put, we tell you the <span className="text-accent">truth.</span>
           </h2>
-          <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_0.8fr] lg:gap-16">
+          <div className="mt-10 max-w-3xl">
             <div className="space-y-5 text-pretty text-lg leading-relaxed text-muted">
               <p>
                 We&apos;re a small, senior team who love what we do. Every project matters to us — because when
@@ -63,14 +57,6 @@ export default function CompanyPage() {
                 No fake promises, no lock-in contracts, no jargon to hide behind. Just honest advice, quality
                 work, and results you can measure. That&apos;s the whole deal.
               </p>
-            </div>
-            <div className="grid grid-cols-3 gap-6 self-end sm:gap-8">
-              {STATS.map((s) => (
-                <div key={s.label}>
-                  <div className="font-display text-4xl font-semibold tracking-tightest text-ink sm:text-5xl">{s.value}</div>
-                  <div className="mt-2 text-xs text-muted sm:text-sm">{s.label}</div>
-                </div>
-              ))}
             </div>
           </div>
         </div>
@@ -125,7 +111,7 @@ export default function CompanyPage() {
           <div className="mt-16 divide-y divide-line border-y border-line">
             {WHY.map((w, i) => (
               <div key={w.title} className="grid gap-4 py-8 sm:grid-cols-[64px_1fr_1.2fr] sm:items-start sm:gap-8 sm:py-10">
-                <span className="font-display text-sm font-semibold text-accent">{String(i + 1).padStart(2, '0')}</span>
+                <span className="font-display text-sm font-semibold text-accent-ink">{String(i + 1).padStart(2, '0')}</span>
                 <h3 className="font-display text-xl font-semibold text-ink sm:text-2xl">{w.title}</h3>
                 <p className="text-pretty leading-relaxed text-muted">{w.body}</p>
               </div>

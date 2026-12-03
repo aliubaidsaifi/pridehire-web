@@ -14,6 +14,12 @@ export async function POST(request) {
 
     if (website) return NextResponse.json({ ok: true }); // honeypot
 
+    // Input limits: every field must be text and within a sane length (stops oversized or non-text payloads reaching the email service)
+    const LIMITS = { name: 200, email: 254, company: 200, projectType: 200, budget: 200, message: 5000 };
+    for (const [k, v] of Object.entries({ name, email, company, projectType, budget, message })) {
+      if (typeof v !== 'string' || v.length > LIMITS[k]) return NextResponse.json({ ok: false, error: 'Some details are too long or not valid text.' }, { status: 400 });
+    }
+
     if (!name.trim() || !email.trim() || !message.trim()) {
       return NextResponse.json({ ok: false, error: 'Please include your name, email and a message.' }, { status: 400 });
     }

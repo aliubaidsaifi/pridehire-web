@@ -1,0 +1,910 @@
+{
+  "id": "performance-marketing-lead-generation",
+  "market": "sa",
+  "paths": {
+    "en": "/sa/en/performance-marketing-lead-generation",
+    "ar": "/sa/ar/performance-marketing-lead-generation"
+  },
+  "cluster": "performance marketing and lead generation hub (Saudi)",
+  "notes": "NEW 2026-11-30 (owner scope: four categories). Drafted from confirmed facts only: remote delivery from India, Arabic/RTL websites, scope agreed in writing, free audit, enquiries by form and WhatsApp. No prices, timelines, results, tool names, clients or Saudi presence. Arabic is an unreviewed draft, not native-reviewed.",
+  "ctaHref": "/sa/en/free-audit",
+  "ctaHrefs": {
+    "en": "/sa/en/free-audit",
+    "ar": "/sa/ar/free-audit"
+  },
+  "fields": {
+    "meta.title": {
+      "context": "Browser tab / search result title",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Performance Marketing & Lead Generation in Saudi Arabia",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "التسويق بالأداء وتوليد العملاء المحتملين في السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "meta.description": {
+      "context": "Search result description",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Google Ads, Meta Ads, B2B lead generation and lead tracking for businesses in Saudi Arabia, with no inflated promises.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Google Ads, Meta Ads, B2B lead generation and lead tracking for businesses in Saudi Arabia, with clear reporting and no inflated promises.",
+            "replacedAt": "2026-12-01T13:01:30.824Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "إعلانات جوجل وإعلانات ميتا وتوليد العملاء المحتملين للشركات وتتبع الاستفسارات في السعودية، دون وعود مبالغ فيها.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "إعلانات جوجل وإعلانات ميتا وتوليد العملاء المحتملين للشركات وتتبع الاستفسارات في السعودية، مع تقارير واضحة ودون وعود مبالغ فيها.",
+            "replacedAt": "2026-12-01T13:01:30.824Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "h1": {
+      "context": "Main page heading",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Performance marketing and lead generation for businesses in Saudi Arabia",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "التسويق بالأداء وتوليد العملاء المحتملين للشركات في المملكة العربية السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "answer": {
+      "context": "Answer block directly under the heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "Pride Hire runs paid campaigns and sets up lead tracking for businesses in Saudi Arabia. We cover Google Ads, Meta Ads, B2B lead generation, and the WhatsApp, CRM and tracking set-up that shows which campaign brings each enquiry. We promise no results.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Pride Hire runs paid campaigns and sets up lead tracking for businesses in Saudi Arabia. We cover Google Ads, Meta Ads, B2B lead generation, and the WhatsApp, CRM and tracking set-up that shows which campaign brings each enquiry. We report honestly and promise no results.",
+            "replacedAt": "2026-12-01T12:59:12.667Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "تدير Pride Hire الحملات الإعلانية المدفوعة وتعد تتبع العملاء المحتملين للشركات في السعودية. نغطي إعلانات جوجل وإعلانات ميتا وتوليد العملاء المحتملين للشركات، وإعداد واتساب والعملاء والتتبع الذي يبين أي حملة جلبت كل استفسار. لا نعد بنتائج.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "تدير Pride Hire الحملات الإعلانية المدفوعة وتعد تتبع العملاء المحتملين للشركات في السعودية. نغطي إعلانات جوجل وإعلانات ميتا وتوليد العملاء المحتملين للشركات، وإعداد واتساب والعملاء والتتبع الذي يبين أي حملة جلبت كل استفسار. نقدم تقارير صادقة ولا نعد بنتائج.",
+            "replacedAt": "2026-12-01T12:59:12.668Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.1.heading": {
+      "context": "Section 1 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What do you offer?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ماذا تقدمون؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.answer": {
+      "context": "Section 1 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "We offer [Google Ads](/sa/en/google-ads), [Meta Ads](/sa/en/meta-ads), [B2B lead generation](/sa/en/b2b-lead-generation), and [WhatsApp, CRM and lead tracking](/sa/en/whatsapp-crm-lead-tracking). Each service has its own page explaining what is included and what we need from you. You can start with the one closest to your goal and add the others later, when it makes sense for your business.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "We offer [Google Ads](/sa/en/google-ads), [Meta Ads](/sa/en/meta-ads), [B2B lead generation](/sa/en/b2b-lead-generation), and [WhatsApp, CRM and lead tracking](/sa/en/whatsapp-crm-lead-tracking). Each service has its own page, with what is included and how we report. Each service has its own page explaining what is included, how we report and what we need from you.",
+            "replacedAt": "2026-12-01T12:59:12.668Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "نقدم [إعلانات جوجل](/sa/ar/google-ads) و[إعلانات ميتا](/sa/ar/meta-ads) و[توليد العملاء المحتملين للشركات](/sa/ar/b2b-lead-generation) و[واتساب والعملاء وتتبع الاستفسارات](/sa/ar/whatsapp-crm-lead-tracking). لكل خدمة صفحة توضح ما تشمله وما نحتاجه منك. ويمكنك البدء بالأقرب إلى هدفك وإضافة الباقي لاحقًا حين يناسب نشاطك.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "نقدم [إعلانات جوجل](/sa/ar/google-ads) و[إعلانات ميتا](/sa/ar/meta-ads) و[توليد العملاء المحتملين للشركات](/sa/ar/b2b-lead-generation) و[واتساب والعملاء وتتبع الاستفسارات](/sa/ar/whatsapp-crm-lead-tracking). لكل خدمة صفحة توضح ما تشمله وكيف نقدم التقارير. لكل خدمة صفحة توضح ما تشمله وكيف نقدم التقارير وما نحتاجه منك.",
+            "replacedAt": "2026-12-01T12:59:12.668Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.2.heading": {
+      "context": "Section 2 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Which channel should I start with?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "بأي قناة أبدأ؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.answer": {
+      "context": "Section 2 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Google Ads reaches people already searching for what you sell. Meta Ads reaches people while they browse and suits visual products and awareness. B2B lead generation targets other businesses. We recommend one after learning about your customers. Many businesses use more than one over time.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تصل إعلانات جوجل إلى من يبحثون فعلًا عما تبيعه. وتصل إعلانات ميتا إلى الناس أثناء التصفح وتناسب المنتجات المرئية والتعريف بالنشاط. ويستهدف توليد العملاء للشركات أنشطة أخرى. نوصي بقناة بعد أن نتعرف على عملائك. وتستخدم أنشطة كثيرة أكثر من قناة مع الوقت.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.heading": {
+      "context": "Section 3 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Do I pay you or the platform for the ads?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل أدفع لكم أم للمنصة ثمن الإعلانات؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.answer": {
+      "context": "Section 3 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "The advertising budget is spent on the advertising platform, such as Google or Meta. How our own work is charged is agreed with you in writing before anything starts, so there are no surprises. Ask us before you commit if anything about the cost is unclear.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "You pay the advertising budget directly to the platform, such as Google or Meta. Our fee for managing the work is separate and agreed in writing in advance, so you can always see where the money goes. Our fee is never hidden inside the advertising budget.",
+            "replacedAt": "2026-12-01T12:59:12.668Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "تُنفَق ميزانية الإعلانات على منصة الإعلان نفسها، مثل جوجل أو ميتا. أما كيفية احتساب أتعاب عملنا فنتفق عليها معك كتابةً قبل بدء أي شيء، فلا مفاجآت. واسألنا قبل أن تلتزم إن كان أي أمر في التكلفة غير واضح.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "تدفع ميزانية الإعلانات مباشرة إلى المنصة، مثل جوجل أو ميتا. أما أتعابنا لإدارة العمل فمنفصلة ويُتفق عليها كتابةً مسبقًا، لتعرف دائمًا أين يذهب المال. ولا تُخفى أتعابنا داخل ميزانية الإعلانات.",
+            "replacedAt": "2026-12-01T12:59:12.668Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.4.heading": {
+      "context": "Section 4 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Can you promise a number of leads?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل تعدون بعدد معين من العملاء المحتملين؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.4.answer": {
+      "context": "Section 4 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "No. Results depend on your offer, your market and your website, so we do not promise a number of leads or a cost per lead. Where tracking is part of the agreed scope, it shows which source each enquiry came from, so you can see what is working.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "No. Results depend on your offer, your market and your website, so we do not promise a number of leads or a cost per lead. We set up tracking first, so every enquiry can be traced to its source. Tracking is the foundation of every report we give you.",
+            "replacedAt": "2026-12-01T12:59:12.668Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "لا. تعتمد النتائج على عرضك وسوقك وموقعك، لذلك لا نعد بعدد من الاستفسارات ولا بتكلفة معينة لكل استفسار. وحيث يكون التتبع جزءًا من النطاق المتفق عليه، فإنه يبين مصدر كل استفسار، لترى ما الذي ينجح.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "لا. تعتمد النتائج على عرضك وسوقك وموقعك، لذلك لا نعد بعدد من الاستفسارات ولا بتكلفة معينة لكل استفسار. نبدأ بإعداد التتبع، فيمكن إرجاع كل استفسار إلى مصدره. والتتبع هو أساس كل تقرير نقدمه لك.",
+            "replacedAt": "2026-12-01T12:59:12.668Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.5.heading": {
+      "context": "Section 5 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Who needs performance marketing and lead generation?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "من يحتاج إلى التسويق بالأداء وتوليد العملاء المحتملين؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.5.answer": {
+      "context": "Section 5 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Businesses that want more enquiries from people who are ready to ask: a company starting its first campaign, one whose ads bring clicks but few enquiries, or one that cannot tell which marketing actually brings customers. It also helps businesses that want to compare channels.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الأنشطة التي تريد استفسارات أكثر ممن هم مستعدون للسؤال: شركة تبدأ أول حملاتها، أو شركة تجلب إعلاناتها نقرات لكن استفسارات قليلة، أو شركة لا تعرف أي تسويق يجلب عملاء فعلًا.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cta.text": {
+      "context": "Button text at the end of the page (links to /sa/free-audit)",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Get your free website audit",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "احصل على تدقيق مجاني لموقعك",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "related": {
+      "context": "Optional closing line with one internal link",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Ads work best on a good page. See [landing pages](/sa/en/landing-pages).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تنجح الإعلانات أكثر على صفحة جيدة. تعرّف على [صفحات الهبوط](/sa/ar/landing-pages).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "nav.label": {
+      "context": "Navbar dropdown item",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Performance marketing & lead generation",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "التسويق بالأداء وتوليد العملاء",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.heading": {
+      "context": "Section 6 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What do I receive?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ماذا أتسلم؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.answer": {
+      "context": "Section 6 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "The work we agree with you in writing for the service you chose. The written scope lists exactly what is included, so you know what you are getting before anything starts. Each service page explains what that service covers. The advertising budget itself is spent on the advertising platform.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "The work agreed in writing for the service you chose, such as campaign set-up, ad text and designs, an enquiry page, and tracking that shows where enquiries come from. The advertising budget is paid by you directly to the platform.",
+            "replacedAt": "2026-12-01T12:59:12.668Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "العمل الذي نتفق معه معك كتابةً للخدمة التي اخترتها. ويبين النطاق المكتوب ما هو مشمول بالتحديد، فتعرف ما ستحصل عليه قبل بدء أي شيء. وتشرح كل صفحة خدمة ما تغطيه. وتُنفَق ميزانية الإعلانات نفسها على منصة الإعلان.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "العمل المتفق عليه كتابةً للخدمة التي اخترتها، مثل إعداد الحملات ونصوص الإعلانات وتصاميمها وصفحة استفسار وتتبع يبين مصدر الاستفسارات. وتدفع أنت ميزانية الإعلانات مباشرة إلى المنصة.",
+            "replacedAt": "2026-12-01T12:59:12.668Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.7.heading": {
+      "context": "Section 7 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What information do you need from me?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما المعلومات التي تحتاجونها مني؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.7.answer": {
+      "context": "Section 7 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "What you sell, who your best customers are, where they are, and what counts as a good enquiry for you. We also need access to your website, and to your ad accounts if you already have them. We explain what access is needed before asking.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما تبيعه ومن هم أفضل عملائك وأين يوجدون وما الذي يُعد استفسارًا جيدًا لك. ونحتاج كذلك إلى الوصول إلى موقعك وإلى حساباتك الإعلانية إن كانت لديك. ونوضح الصلاحيات المطلوبة قبل أن نطلبها.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.heading": {
+      "context": "Section 8 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do we work together?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف نعمل معًا؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.answer": {
+      "context": "Section 8 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "You contact us through the form or on WhatsApp with your goal. We reply with the next step and agree the scope with you in writing before any campaign starts. The work is delivered remotely by our team in India. Tell us who your customers are and what counts as a good enquiry for you.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "You contact us through the form or on WhatsApp with your goal. We reply with the next step and agree the scope and our fee with you in writing before any campaign starts. The work is delivered remotely by our team in India.",
+            "replacedAt": "2026-12-01T12:59:12.668Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "تتواصل معنا عبر النموذج أو واتساب بهدفك. نرد بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي حملة. يُنفَّذ العمل عن بُعد بواسطة فريقنا في الهند. أخبرنا من هم عملاؤك وما الذي يُعد استفسارًا جيدًا لك.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "تتواصل معنا عبر النموذج أو واتساب بهدفك. نرد بالخطوة التالية ونتفق معك كتابةً على النطاق وأتعابنا قبل بدء أي حملة. يُنفَّذ العمل عن بُعد بواسطة فريقنا في الهند.",
+            "replacedAt": "2026-12-01T12:59:12.668Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.9.heading": {
+      "context": "Section 9 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do I start?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف أبدأ؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.9.answer": {
+      "context": "Section 9 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Request a [free website audit](/sa/en/free-audit) or [contact us](/sa/en/contact) with your goal and the customers you want. We reply with the next step and agree the scope in writing first. Tell us a little about your business, your customers and what you want to achieve.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit) أو [تواصل معنا](/sa/ar/contact) بهدفك والعملاء الذين تريدهم. سنرد بالخطوة التالية ونتفق معك كتابةً على النطاق أولًا. أخبرنا قليلًا عن نشاطك وعملائك وما تريد تحقيقه.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    }
+  }
+}

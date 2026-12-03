@@ -54,7 +54,7 @@ export default async function ServiceDetail({ params }) {
               <li aria-current="page" className="text-ink">{s.title}</li>
             </ol>
           </nav>
-          <span className="mt-6 block font-display text-xs font-semibold uppercase tracking-[0.16em] text-accent">{s.title}</span>
+          <span className="mt-6 block font-display text-xs font-semibold uppercase tracking-[0.16em] text-accent-ink">{s.title}</span>
           <h1 className="mx-auto mt-4 max-w-4xl text-balance font-display text-4xl font-semibold leading-[1.03] tracking-tightest text-ink sm:text-6xl lg:text-[4.6rem]">
             {d.heroTitle}
           </h1>
@@ -92,7 +92,7 @@ export default async function ServiceDetail({ params }) {
           <div className="mt-14 divide-y divide-line border-y border-line">
             {d.criteria.map((c, i) => (
               <div key={c.title} className="grid gap-3 py-8 sm:grid-cols-[64px_1fr_1.3fr] sm:items-start sm:gap-8 sm:py-10">
-                <span className="font-display text-sm font-semibold text-accent">{String(i + 1).padStart(2, '0')}</span>
+                <span className="font-display text-sm font-semibold text-accent-ink">{String(i + 1).padStart(2, '0')}</span>
                 <h3 className="font-display text-xl font-semibold text-ink sm:text-2xl">{c.title}</h3>
                 <p className="text-pretty leading-relaxed text-muted">{c.body}</p>
               </div>
@@ -108,7 +108,7 @@ export default async function ServiceDetail({ params }) {
           <div className="mt-12 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
             {d.stages.map((stage, i) => (
               <div key={stage} className="group flex items-baseline gap-5 border-t border-line pt-6">
-                <span className="font-display text-2xl font-semibold tracking-tight text-line transition-colors duration-300 group-hover:text-accent">{String(i + 1).padStart(2, '0')}</span>
+                <span className="font-display text-2xl font-semibold tracking-tight text-muted transition-colors duration-300 group-hover:text-accent-ink">{String(i + 1).padStart(2, '0')}</span>
                 <span className="font-display text-lg font-semibold text-ink">{stage}</span>
               </div>
             ))}

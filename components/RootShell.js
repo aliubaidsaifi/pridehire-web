@@ -10,22 +10,25 @@ import AiReferrerTracking from '@/components/AiReferrerTracking';
 import MarketBeacon from '@/components/MarketBeacon';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import { getLocale } from '@/lib/markets';
+import { NAV, SERVICES, SITE } from '@/lib/site';
 import { saNav, saFooterStrings } from '@/lib/sa-nav';
 
 /**
  * The <html> document shared by every root layout. lang and dir come from lib/markets.js, so a locale's
  * language/direction is configured in one place. `fontClass` is the next/font variable class for that locale.
  */
-export default function RootShell({ market = 'global', locale = 'en', fontClass = '', children }) {
+export default function RootShell({ market = 'global', locale = 'en', fontClass = '', headExtra = null, children }) {
   const loc = getLocale(market, locale);
   const nav = market === 'sa' ? saNav(locale) : null; // Saudi service set + /sa links (null elsewhere)
   const footerStrings = market === 'sa' ? saFooterStrings(locale) : null; // Saudi footer + cookie banner labels, in the page language
   return (
     <html lang={loc.lang} dir={loc.dir} className={fontClass} style={{ '--font-display': 'var(--font-body)' }}>
       <head>
+        {headExtra}
         <GTMScript />
       </head>
       <body className="min-h-screen bg-canvas font-sans text-ink antialiased">
+        <a href="#main" className="skip-link">{locale === 'ar' ? 'انتقل إلى المحتوى الرئيسي' : 'Skip to main content'}</a>
         <GoogleAnalytics />
         <GTMNoScript />
         <PageTracking />
@@ -33,9 +36,9 @@ export default function RootShell({ market = 'global', locale = 'en', fontClass 
         <MarketBeacon market={market} />
         <SmoothScroll>
           <OrganizationSchema />
-          <WebsiteSchema inLanguage={market === 'sa' && locale === 'ar' ? 'ar-SA' : 'en'} />
-          <Navbar market={market} saNav={nav} />
-          <main>{children}</main>
+          <WebsiteSchema inLanguage={market === 'sa' ? loc.lang : 'en'} />
+          <Navbar market={market} saNav={nav} nav={NAV} services={SERVICES.map((s) => ({ slug: s.slug, title: s.title, outcome: s.outcome }))} ctaLabel={SITE.cta.primary} />
+          <main id="main" tabIndex={-1}>{children}</main>
           {nav ? <SaFooter nav={nav} strings={footerStrings} /> : <Footer market={market} locale={locale} saNav={nav} />}
           <CookieConsent strings={footerStrings} />
         </SmoothScroll>

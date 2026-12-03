@@ -60,7 +60,7 @@ Schema describes what the site actually does today, never what it will do. If un
 - `components/AiReferrerTracking.js` + `lib/ai-referrer.js` push one `AiReferral` event per session landing (dataLayer -> GTM/GA) for chatgpt.com, perplexity.ai, gemini.google.com, copilot.microsoft.com, claude.ai (and chat.openai.com, utm_source=chatgpt.com).
 - [ ] In GTM/GA: create a trigger on event `AiReferral` and register `ai_source`, `ai_detect`, `landing_path`, `tracking_version` as custom dimensions. **The baseline starts the day that is live — write that date here: ____**
 - Limits: assistants/apps that send no referrer are invisible to this; it counts visits, not mentions.
-- Saudi scope is web development (incl. Arabic/RTL), business automation, graphic design ONLY; no marketing/SEO/ads, no flex printing.
+- ~~Saudi scope is web development (incl. Arabic/RTL), business automation, graphic design ONLY; no marketing/SEO/ads, no flex printing.~~ **WITHDRAWN 2026-11-30 (owner decision).** The Saudi scope is the four approved categories: Website & Software Development, SEO & Digital Growth, Performance Marketing & Lead Generation, Creative & Branding Solutions. Both languages launch together. Flex printing stays OFF all Saudi pages. The live tracker is `docs/saudi/MASTER-TRACKER.md`; keyword research is `docs/saudi/KEYWORD-MAP.md`.
 
 ## India NAP / directories (flag: footer vs directories)
 - **Decision (owner):** publish the full address on IndiaMART, JustDial and other directories. Canonical NAP, byte-identical everywhere:

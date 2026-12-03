@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import Logo from '@/components/Logo';
-import { NAV, SERVICES, SITE } from '@/lib/site';
+import { track } from '@/lib/track';
 
 function Chevron({ className = '' }) {
   return (
@@ -49,14 +49,16 @@ function LangSwitch({ sw, className = '', onClick }) {
 const SA_PATHS = { '/free-audit': '/sa/en/free-audit', '/contact': '/sa/en/contact' };
 
 // saNav (Saudi pages only, from lib/sa-nav.js): the Saudi service set, linking only to /sa pages. The global site uses NAV + SERVICES.
-export default function Navbar({ market = 'global', saNav = null }) {
+// nav / services / ctaLabel come from the server (RootShell) as props, so the large lib/site.js data module is not shipped inside this client component's bundle.
+export default function Navbar({ market = 'global', saNav = null, nav: NAV = [], services: SERVICES = [], ctaLabel = '' }) {
   const sa = market === 'sa' && !!saNav;
   const to = (href) => (market === 'sa' && SA_PATHS[href]) || href;
+  // Saudi dropdown = the four approved categories when their hubs can render, otherwise the individual Saudi services.
+  const dropItems = sa ? (saNav.categories && saNav.categories.length ? saNav.categories : saNav.items) : SERVICES.map((s) => ({ href: `/services/${s.slug}`, label: s.title, desc: s.outcome }));
   const navItems = sa
-    ? [saNav.company, saNav.services && { label: saNav.services.label, href: saNav.services.href, hasDropdown: saNav.items.length > 0 }, saNav.blog, saNav.contact].filter(Boolean) // same order as the India nav: Company, Services, Blog, Contact (no Portfolio: no Saudi work to show)
+    ? [saNav.company, saNav.services && { label: saNav.services.label, href: saNav.services.href, hasDropdown: dropItems.length > 0 }, saNav.blog, saNav.contact].filter(Boolean) // same order as the India nav: Company, Services, Blog, Contact (no Portfolio: no Saudi work to show)
     : NAV;
-  const dropItems = sa ? saNav.items : SERVICES.map((s) => ({ href: `/services/${s.slug}`, label: s.title, desc: s.outcome }));
-  const cta = sa ? saNav.cta : { label: SITE.cta.primary, href: to('/free-audit') };
+  const cta = sa ? saNav.cta : { label: ctaLabel, href: to('/free-audit') };
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
@@ -93,7 +95,7 @@ export default function Navbar({ market = 'global', saNav = null }) {
 
           <div className="hidden items-center gap-3 lg:flex">
             {sa && saNav.switch && <LangSwitch sw={saNav.switch} />}
-            {cta && <Link href={cta.href} className="btn-primary">{cta.label}</Link>}
+            {cta && <Link href={cta.href} className="btn-primary" onClick={sa ? () => { try { track('QuoteClick', { location: 'header' }); } catch { /* ignore */ } } : undefined}>{cta.label}</Link>}
           </div>
 
           <button type="button" onClick={() => setOpen((v) => !v)} className="grid h-10 w-10 place-items-center rounded-xl border border-line bg-white lg:hidden" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open}>

@@ -77,6 +77,22 @@ export function ServiceSchema({ name, description, slug }) {
   });
 }
 
+/** Service node for a Saudi service page: only what the page itself says (name, description, who provides it, where, the page URL). No ratings, prices or results. */
+export function SaServiceSchema({ path, name, description, locale = 'en-SA' }) {
+  const served = servedCountries();
+  return ld(dropNulls({
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${absoluteUrl(path)}#service`,
+    name,
+    description,
+    provider: { '@id': `${BASE}/#organization` },
+    areaServed: served.length ? served : undefined,
+    url: absoluteUrl(path),
+    availableChannel: { '@type': 'ServiceChannel', serviceUrl: absoluteUrl(path), availableLanguage: String(locale).startsWith('ar') ? 'ar' : 'en' },
+  }));
+}
+
 /** WebPage node carrying a real dateModified (from lib/content-dates.js, never the build time). */
 export function WebPageSchema({ path, name, description, type = 'WebPage', locale = 'en', lastReviewed }) {
   const modified = getLastModified(path);

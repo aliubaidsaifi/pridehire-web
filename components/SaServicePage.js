@@ -1,109 +1,112 @@
 import Link from 'next/link';
+import '../app/sa-home.css';
 import RichText from '@/components/RichText';
-import SaCta from '@/components/SaCta';
-import { WebPageSchema } from '@/components/Schema';
-import { Arrow, SA_IMAGES } from '@/components/SaParts';
+import { BreadcrumbSchema, FaqSchema, SaServiceSchema, WebPageSchema } from '@/components/Schema';
+import { waLink } from '@/lib/markets';
+import { CtaLink, WaLink } from '@/components/SaTracked';
+import { SA_UI } from '@/lib/sa-ui';
 
-// Saudi service page. Same markup, font sizes and spacing as the India /services/<slug> page: breadcrumb, eyebrow, big H1, overview
-// (heading left, text + chips + CTAs right), numbered rows on a paper band, "next service" link, closing CTA (SaCta = AuditCTA).
-// Nothing here adds copy: every string comes from the page's own content/sa/<page>.json or from other Saudi pages' reviewed labels in `nav`.
-export default function SaServicePage({ view, locale = 'en', draft = false, nav, label: labelProp = null, iconId = null }) {
+// Saudi service page and category hub, "Premium Creative Technology Agency" look (same tokens and classes as the homepage, scoped under .ph3).
+// Every claim-bearing string comes from the page's own content/sa/<page>.json (and other Saudi pages' labels via `nav`). The only strings written here
+// are neutral interface labels (breadcrumb "Home", "On this page", card headings): they carry no claim and are listed in the master tracker for the Arabic review.
+// One component serves English and Arabic; direction comes from <html dir>. Sections are visible question-and-answer blocks, so FAQ markup is valid.
+const UI = SA_UI;
+const COLORS = { 1: ['var(--blue-deco)', 'var(--blue)'], 2: ['var(--teal-deco)', 'var(--teal)'], 3: ['var(--coral-deco)', 'var(--coral)'], 4: ['var(--purple-deco)', 'var(--purple)'] };
+const Diamond = ({ color }) => <span className="dm" style={color ? { '--c': color } : undefined}><svg viewBox="0 0 24 24" aria-hidden><path d="M12 1.5L22.5 12 12 22.5 1.5 12z" /></svg></span>;
+const HERO_IMG = { 1: '/services/website-development-sm.webp', 2: '/services/seo-sm.webp', 3: '/services/google-ads.webp', 4: '/services/graphic-design-sm.webp' }; // existing site images, decorative
+const Arr = () => <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
+
+export default function SaServicePage({ view, locale = 'en-SA', nav, label: labelProp = null, iconId = null }) {
   const ar = String(locale).startsWith('ar');
-  const nf = new Intl.NumberFormat(ar ? 'ar-SA' : 'en', { minimumIntegerDigits: 2 });
-  const items = nav.items || [];
-  const idx = items.findIndex((i) => i.href === view.path);
-  const me = idx >= 0 ? items[idx] : null;
-  const next = items.length > 1 && idx >= 0 ? items[(idx + 1) % items.length] : null;
-  const label = labelProp || (me ? me.label : null);
-  const img = SA_IMAGES[iconId || (me && me.id)];
-  const [first, ...rest] = view.sections;
+  const t = ar ? UI.ar : UI.en;
+  const nf = new Intl.NumberFormat(ar ? 'ar-SA' : 'en', { minimumIntegerDigits: 2, useGrouping: false });
+  const cats = nav.categories || [];
+  const cat = cats.find((c) => c.href === view.path || c.children.some((k) => k.href === view.path)) || null;
+  const isHub = !!cat && cat.href === view.path;
+  const me = cat ? cat.children.find((k) => k.href === view.path) : (nav.items || []).find((i) => i.href === view.path) || null;
+  const label = labelProp || (isHub ? cat.label : me ? me.label : null);
+  const [deco, ink] = cat ? COLORS[cat.n] : COLORS[3];
+  const siblings = cat ? cat.children.filter((k) => k.href !== view.path) : [];
+  const cards = isHub ? cat.children : siblings;
+  const quote = nav.cta;
+  const wa = waLink('sa');
+  const faqs = view.sections.map((s) => ({ q: s.heading, a: s.answer }));
+  const crumbs = [{ name: t.home, path: nav.homeHref }, ...(cat && !isHub ? [{ name: cat.label, path: cat.href }] : []), ...(label ? [{ name: label, path: view.path }] : [])];
+
   return (
-    <>
+    <div className="ph3" lang={ar ? 'ar-SA' : 'en-SA'}>
       <WebPageSchema path={view.path} name={view.h1} description={view.description} locale={locale} />
+      {!isHub && label && iconId !== 'about' && <SaServiceSchema path={view.path} name={label} description={view.description} locale={locale} />}
+      <BreadcrumbSchema items={crumbs} />
+      <FaqSchema faqs={faqs} />
 
-      <section className="relative overflow-hidden pt-28 sm:pt-36">
-        <div aria-hidden className="bg-grid bg-grid-fade pointer-events-none absolute inset-x-0 top-0 h-[440px]" />
-        <div className="container-px relative pb-8 text-center sm:pb-14">
-          {nav.services && label && (
-            <nav aria-label={nav.services.label} className="text-sm font-semibold text-muted">
-              <ol className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1">
-                <li><Link href={nav.services.href} className="link-underline hover:text-ink">{nav.services.label}</Link></li>
-                <li aria-hidden className="text-muted/50">/</li>
-                <li aria-current="page" className="text-ink">{label}</li>
-              </ol>
-            </nav>
-          )}
-          {label && <span className="mt-6 block font-display text-xs font-semibold uppercase tracking-[0.16em] text-accent">{label}</span>}
-          <h1 className={`mx-auto mt-4 max-w-4xl text-balance font-display text-4xl font-semibold text-ink sm:text-5xl lg:text-6xl ${ar ? 'leading-[1.3]' : 'leading-[1.03] tracking-tightest'}`}>{view.h1}</h1>
-          <p className="mx-auto mt-6 max-w-3xl text-pretty text-center text-lg leading-relaxed text-muted sm:text-xl"><RichText text={view.answer} /></p>
+      <section className="hero svc-hero"><div className="wrap">
+        <nav aria-label="Breadcrumb" className="crumbs sa-enter">
+          <ol>{crumbs.map((c, i) => <li key={c.path}>{i < crumbs.length - 1 ? <Link href={c.path}>{c.name}</Link> : <span aria-current="page">{c.name}</span>}</li>)}</ol>
+        </nav>
+        {cat && <span className="label sa-enter" style={{ marginTop: 18, color: ink }}><Diamond color={deco} />{cat.label}</span>}
+        <h1 className="h1 sa-enter" style={{ '--d': '60ms', maxWidth: '22ch' }}>{view.h1}</h1>
+        <p className="lead sa-enter" style={{ '--d': '120ms', maxWidth: '44rem' }}><RichText text={view.answer} linkClassName="ulink" /></p>
+        <div className="cta-row sa-enter" style={{ '--d': '180ms' }}>
+          {quote && <CtaLink className="btn btn-primary" href={quote.href} location="service">{quote.label}</CtaLink>}
+          <CtaLink className="btn btn-ghost" href={view.cta.href} location="service">{view.cta.text}</CtaLink>
+          <WaLink href={wa} label={t.wa} location="service" />
         </div>
-      </section>
+        {cat && HERO_IMG[cat.n] && <figure className="hero-visual sa-enter" style={{ '--d': '200ms', '--c': deco }} aria-hidden><img src={HERO_IMG[cat.n]} alt="" width="760" height="570" loading="lazy" decoding="async" /></figure>}
+      </div></section>
 
-      {img && (
-        <div className="container-px">
-          <div className="relative aspect-[16/9] overflow-hidden rounded-3xl border border-line bg-paper shadow-lift sm:aspect-[16/7]">
-            <img src={img} alt="" className="absolute inset-0 h-full w-full object-cover object-center" />
-          </div>
+      <section className="sec"><div className="wrap svc">
+        <aside className="toc" aria-label={t.onPage}>
+          <p className="toc-h">{t.onPage}</p>
+          <ol>{view.sections.map((s, i) => <li key={s.heading}><a href={`#q-${i + 1}`}><span>{nf.format(i + 1)}</span>{s.heading}</a></li>)}</ol>
+        </aside>
+        <div className="qas">
+          {view.sections.map((s, i) => (
+            <section key={s.heading} id={`q-${i + 1}`} className="qa">
+              <span className="k" style={{ color: ink }}>{nf.format(i + 1)}</span>
+              <h2 className="h3">{s.heading}</h2>
+              <p><RichText text={s.answer} linkClassName="ulink" /></p>
+            </section>
+          ))}
+          {view.related && <p className="qa-related"><RichText text={view.related} linkClassName="ulink" /></p>}
         </div>
+      </div></section>
+
+      {cat && Array.isArray(t.steps) && (
+        <section className="sec paper" aria-labelledby="how-title"><div className="wrap">
+          <div className="sh"><h2 className="h2" id="how-title">{t.how}</h2></div>
+          <ol className="steps">
+            {t.steps.map(([h, d], i) => (
+              <li key={h}><span className="k" style={{ color: ink }} aria-hidden>{nf.format(i + 1)}</span><h3 className="h3">{h}</h3><p className="ph-left">{d}</p></li>
+            ))}
+          </ol>
+        </div></section>
       )}
 
-      {first && (
-        <section className="py-12 sm:py-16">
-          <div id="q-1" className="container-px grid scroll-mt-28 gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
-            <div>
-              {label && <span className="eyebrow">{label}</span>}
-              <h2 className={`mt-4 font-display text-3xl font-semibold text-ink sm:text-5xl ${ar ? 'leading-[1.3]' : 'tracking-tightest'}`}>{first.heading}</h2>
-            </div>
-            <div className="space-y-5 text-pretty text-lg leading-relaxed text-muted">
-              <p><RichText text={first.answer} /></p>
-              {rest.length > 0 && (
-                <div className="flex flex-wrap gap-2.5 pt-2">
-                  {rest.map((s, i) => (
-                    <a key={s.heading} href={`#q-${i + 2}`} className="rounded-full border border-line bg-paper px-4 py-2 text-sm font-medium text-ink transition-colors hover:border-accent hover:text-accent-dark">{s.heading}</a>
-                  ))}
-                </div>
-              )}
-              <div className="flex flex-wrap gap-3 pt-4">
-                <Link href={view.cta.href} className="btn-primary">{view.cta.text}</Link>
-                {nav.cta && <Link href={nav.cta.href} className="btn-ghost">{nav.cta.label}</Link>}
-              </div>
-            </div>
+      {cards.length > 0 && (
+        <section className="sec paper"><div className="wrap">
+          <div className="sh"><h2 className="h2">{isHub ? t.inCategory : t.moreIn}</h2></div>
+          <div className="panels">
+            {cards.map((k) => (
+              <Link key={k.href} href={k.href} className="panel mini" style={{ '--c': deco }}>
+                <div className="ph"><Diamond color={deco} /></div>
+                <h3 className="h3">{k.label}</h3>
+                {k.desc && <p className="pos">{k.desc}</p>}
+                <span className="tlink">{t.read}<Arr /></span>
+              </Link>
+            ))}
           </div>
-        </section>
+        </div></section>
       )}
 
-      {rest.length > 0 && (
-        <section className="border-y border-line bg-paper py-14 sm:py-20">
-          <div className="container-px">
-            <div className="divide-y divide-line border-y border-line">
-              {rest.map((s, i) => (
-                <div key={s.heading} id={`q-${i + 2}`} className="grid scroll-mt-28 gap-3 py-8 sm:grid-cols-[64px_1fr_1.3fr] sm:items-start sm:gap-8 sm:py-10">
-                  <span className="font-display text-sm font-semibold text-accent">{nf.format(i + 1)}</span>
-                  <h2 className="font-display text-xl font-semibold text-ink sm:text-2xl">{s.heading}</h2>
-                  <p className="text-pretty leading-relaxed text-muted"><RichText text={s.answer} /></p>
-                </div>
-              ))}
-            </div>
-            {view.related && <p className="mt-8 max-w-3xl text-pretty text-lg leading-relaxed text-muted"><RichText text={view.related} /></p>}
-          </div>
-        </section>
-      )}
-
-      {next && (
-        <section className="border-t border-line py-16">
-          <div className="container-px">
-            <Link href={next.href} className="group flex items-center justify-between gap-4">
-              <span aria-hidden className="h-px flex-1 bg-line" />
-              <span className="flex items-center gap-3 font-display text-xl font-semibold tracking-tight text-ink transition-colors group-hover:text-accent sm:text-3xl">
-                {next.label}
-                <Arrow className="h-6 w-6 transition-transform duration-500 ease-expo ltr:group-hover:translate-x-1 rtl:group-hover:-translate-x-1" />
-              </span>
-            </Link>
-          </div>
-        </section>
-      )}
-
-      <SaCta label={label} cta={view.cta} audit={nav.cta} ar={ar} />
-    </>
+      <section className="fin dark"><div className="wrap">
+        <div><h2 className="h2">{label || view.h1}</h2></div>
+        <div className="cta-row">
+          {quote && <CtaLink className="btn btn-light" href={quote.href} location="service">{quote.label}</CtaLink>}
+          <CtaLink className="btn btn-line" href={view.cta.href} location="service">{view.cta.text}</CtaLink>
+          <WaLink href={wa} label={t.wa} location="service" />
+        </div>
+      </div></section>
+    </div>
   );
 }

@@ -44,7 +44,7 @@ function Card({ p }) {
 
       <div className="flex items-center justify-between gap-3 p-5 transition-opacity duration-300 group-hover:opacity-0">
         <div className="min-w-0">
-          <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-accent">{p.tag}</span>
+          <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-accent-ink">{p.tag}</span>
           <h3 className="mt-1 truncate font-display text-lg font-semibold tracking-tight text-ink">{p.client}</h3>
         </div>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-5 w-5 shrink-0 text-muted transition-transform duration-500 ease-expo ltr:group-hover:translate-x-1 rtl:group-hover:-translate-x-1 rtl:-scale-x-100"><path d="M5 12h14M13 6l6 6-6 6" strokeLinecap="round" strokeLinejoin="round" /></svg>
@@ -69,6 +69,8 @@ export default function PortfolioPreview() {
     const safety = setTimeout(() => gsap.to(cards, { opacity: 1, y: 0, duration: 0.4, overwrite: true }), 2400);
     return () => { cancelAnimationFrame(raf); clearTimeout(safety); ctx.revert(); };
   }, []);
+
+  if (!RESULTS.length) return null; // no verified, owner-approved projects yet: render nothing (hooks above have already run)
 
   return (
     <section ref={root} className="py-12 sm:py-20">

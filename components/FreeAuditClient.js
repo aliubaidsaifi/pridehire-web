@@ -3,16 +3,17 @@
 import { useState } from 'react';
 import { SITE, SERVICES } from '@/lib/site';
 import { currentMarket } from '@/lib/lead-market';
+import '../app/sa-home.css';
 
 const inputCls = 'w-full rounded-xl border border-line bg-paper px-4 py-3 text-[0.95rem] text-ink placeholder:text-ink/40 outline-none transition focus:border-ink focus:ring-4 focus:ring-ink/5';
 const BUDGETS = ['Under $1k', '$1k–$3k', '$3k–$8k', '$8k+', 'Not sure yet'];
 // Saudi page: same structure, Saudi service set, no budget question (no approved SAR bands), +966 placeholder. VALUES stay English (they are
 // what we receive by email); labels come from the content page (content/sa/free-audit.json).
 const SA_OPTIONS = [
-  { value: 'Website development', key: 'service.web' },
-  { value: 'Digital menu for a restaurant', key: 'service.menus' },
-  { value: 'Business automation and AI agents', key: 'service.automation' },
-  { value: 'Graphic design', key: 'service.design' },
+  { value: 'Website & Software Development', key: 'service.c1' },
+  { value: 'SEO & Digital Growth', key: 'service.c2' },
+  { value: 'Performance Marketing & Lead Generation', key: 'service.c3' },
+  { value: 'Creative & Branding Solutions', key: 'service.c4' },
 ];
 const START = ['ASAP', 'This month', 'In 1–3 months', 'Just exploring'];
 const HAS_SITE = [{ value: 'Yes', key: 'form.yes' }, { value: 'No (I need one built)', key: 'form.no' }];
@@ -57,13 +58,14 @@ export default function FreeAuditPage({ market = 'global', strings = null }) {
   }
 
   return (
+    <div className={sa ? 'ph3' : undefined}>
     <section className="relative overflow-hidden bg-soft-radial pt-32 pb-24 sm:pt-40">
       <div aria-hidden className="bg-grid bg-grid-fade pointer-events-none absolute inset-x-0 top-0 h-[380px]" />
       <div className="container-px relative grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
         <div>
-          <span className="eyebrow">{S('eyebrow', 'Free · No obligation')}</span>
-          <h1 className="mt-4 font-display text-4xl font-semibold tracking-tightest text-ink sm:text-5xl">{strings ? S('h1') : <>Get your free website &amp; SEO audit</>}</h1>
-          <p className="mt-5 max-w-md text-pretty text-muted sm:text-lg">{strings ? S('intro') : <>Tell us about your business. We&apos;ll review your site, Google presence and competitors, then send an honest report within 24 hours.</>}</p>
+          <span className={sa ? 'label' : 'eyebrow'}>{S('eyebrow', 'Free · No obligation')}</span>
+          <h1 className={sa ? 'h1' : 'mt-4 font-display text-4xl font-semibold tracking-tightest text-ink sm:text-5xl'} style={sa ? { marginTop: 14 } : undefined}>{strings ? S('h1') : <>Get your free website &amp; SEO audit</>}</h1>
+          <p className={sa ? 'lead' : 'mt-5 max-w-md text-pretty text-muted sm:text-lg'} style={sa ? { marginTop: 16, maxWidth: '30rem' } : undefined}>{strings ? S('intro') : <>Tell us about your business. We&apos;ll review your site, Google presence and competitors, then send an honest report within 24 hours.</>}</p>
           <ul className="mt-10 space-y-4 text-sm">
             {(strings ? [S('bullet.1'), S('bullet.2')] : ['Delivered within 24 hours', 'Honest — even if you don’t need us', 'No sales pressure, no lock-in']).map((t) => (
               <li key={t} className="flex items-center gap-3">
@@ -128,6 +130,7 @@ export default function FreeAuditPage({ market = 'global', strings = null }) {
         </div>
       </div>
     </section>
+    </div>
   );
 }
 

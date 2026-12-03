@@ -19,18 +19,43 @@
       "kind": "heading",
       "maxChars": 60,
       "en": {
-        "text": "Digital Graphic Design | Logos & Brand Identity | Khobar",
-        "reviewStatus": "approved",
+        "text": "Graphic Design | Logos & Brand Identity | Saudi Arabia",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:06:00.224Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Digital Graphic Design | Logos & Brand Identity | Khobar",
+            "replacedAt": "2026-11-30T19:09:48.517Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:06:00.224Z"
+            }
+          },
+          {
+            "text": "Digital Graphic Design | Logos & Brand Identity | Saudi Arabia",
+            "replacedAt": "2026-11-30T19:40:48.558Z",
+            "by": "content-seo-metadata",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "التصميم الجرافيكي الرقمي | شعارات وهويات بصرية | الخبر",
+        "text": "التصميم الجرافيكي الرقمي | شعارات وهويات بصرية | المملكة العربية السعودية",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -38,7 +63,20 @@
         "approvedAt": null,
         "reviewerNote": "Term for \"digital design\": the draft uses «التصميم الرقمي» / «التصميم الجرافيكي». Please confirm which reads more natural to a Saudi business owner. We do NOT print and deliver digital files only: please check the wording is clear and not blunt. «قوائم الطعام ثلاثية الأبعاد» for \"3D menu cards\": please confirm, or suggest «منيو ثلاثي الأبعاد».",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "التصميم الجرافيكي الرقمي | شعارات وهويات بصرية | الخبر",
+            "replacedAt": "2026-11-30T19:09:48.517Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "meta.description": {
@@ -47,18 +85,43 @@
       "kind": "text",
       "maxChars": 160,
       "en": {
-        "text": "Pride Hire designs logos, brand identities, social media graphics and 3D menu cards for businesses in Khobar, Dammam and Dhahran. Digital design only.",
-        "reviewStatus": "approved",
+        "text": "Graphic design for businesses in Saudi Arabia: logos, brand identities, social media graphics and 3D menu cards. Digital design only.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:06:00.225Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Pride Hire designs logos, brand identities, social media graphics and 3D menu cards for businesses in Khobar, Dammam and Dhahran. Digital design only.",
+            "replacedAt": "2026-11-30T19:09:48.517Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:06:00.225Z"
+            }
+          },
+          {
+            "text": "Pride Hire designs logos, brand identities, social media graphics and 3D menu cards for businesses in Saudi Arabia. Digital design only.",
+            "replacedAt": "2026-11-30T19:40:48.559Z",
+            "by": "content-seo-metadata",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "تصمم Pride Hire الشعارات والهويات البصرية وتصاميم وسائل التواصل وقوائم الطعام ثلاثية الأبعاد للشركات في الخبر والدمام والظهران. تصميم رقمي فقط.",
+        "text": "التصميم الجرافيكي للشركات في السعودية: شعارات وهويات بصرية وتصاميم وسائل التواصل وقوائم طعام ثلاثية الأبعاد. تصميم رقمي فقط.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -66,7 +129,32 @@
         "approvedAt": null,
         "reviewerNote": "Term for \"digital design\": the draft uses «التصميم الرقمي» / «التصميم الجرافيكي». Please confirm which reads more natural to a Saudi business owner. We do NOT print and deliver digital files only: please check the wording is clear and not blunt. «قوائم الطعام ثلاثية الأبعاد» for \"3D menu cards\": please confirm, or suggest «منيو ثلاثي الأبعاد».",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "تصمم Pride Hire الشعارات والهويات البصرية وتصاميم وسائل التواصل وقوائم الطعام ثلاثية الأبعاد للشركات في الخبر والدمام والظهران. تصميم رقمي فقط.",
+            "replacedAt": "2026-11-30T19:09:48.517Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          },
+          {
+            "text": "تصمم Pride Hire الشعارات والهويات البصرية وتصاميم وسائل التواصل وقوائم الطعام ثلاثية الأبعاد للشركات في المملكة العربية السعودية. تصميم رقمي فقط.",
+            "replacedAt": "2026-11-30T19:40:48.559Z",
+            "by": "content-seo-metadata",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "h1": {
@@ -74,18 +162,31 @@
       "required": true,
       "kind": "heading",
       "en": {
-        "text": "Digital graphic design for businesses in Khobar, Dammam and Dhahran: logos, brand identity and 3D menu cards",
-        "reviewStatus": "approved",
+        "text": "Digital graphic design for businesses in Saudi Arabia: logos, brand identity and 3D menu cards",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:06:00.225Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Digital graphic design for businesses in Khobar, Dammam and Dhahran: logos, brand identity and 3D menu cards",
+            "replacedAt": "2026-11-30T19:09:48.518Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:06:00.225Z"
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "التصميم الجرافيكي الرقمي للشركات في الخبر والدمام والظهران: شعارات وهويات بصرية وقوائم طعام ثلاثية الأبعاد",
+        "text": "التصميم الجرافيكي الرقمي للشركات في المملكة العربية السعودية: شعارات وهويات بصرية وقوائم طعام ثلاثية الأبعاد",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -93,7 +194,20 @@
         "approvedAt": null,
         "reviewerNote": "Term for \"digital design\": the draft uses «التصميم الرقمي» / «التصميم الجرافيكي». Please confirm which reads more natural to a Saudi business owner. We do NOT print and deliver digital files only: please check the wording is clear and not blunt. «قوائم الطعام ثلاثية الأبعاد» for \"3D menu cards\": please confirm, or suggest «منيو ثلاثي الأبعاد».",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "التصميم الجرافيكي الرقمي للشركات في الخبر والدمام والظهران: شعارات وهويات بصرية وقوائم طعام ثلاثية الأبعاد",
+            "replacedAt": "2026-11-30T19:09:48.518Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "answer": {
@@ -101,18 +215,31 @@
       "required": true,
       "kind": "answer",
       "en": {
-        "text": "Pride Hire designs logos and full brand identities for businesses in Al Khobar, Dammam and Dhahran, along with social media graphics, advertising graphics for online use and 3D menu cards for restaurants. Our design is digital only: you receive digital files, and we do not print. Design can be a standalone job, or done alongside your website. We agree the scope with you in writing before work starts.",
-        "reviewStatus": "approved",
+        "text": "Pride Hire designs logos and full brand identities for businesses in Saudi Arabia, along with social media graphics, advertising graphics for online use and 3D menu cards for restaurants. Our design is digital only: you receive digital files, and we do not print. Design can be a standalone job, or done alongside your website. We agree the scope with you in writing before work starts.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:06:00.225Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Pride Hire designs logos and full brand identities for businesses in Al Khobar, Dammam and Dhahran, along with social media graphics, advertising graphics for online use and 3D menu cards for restaurants. Our design is digital only: you receive digital files, and we do not print. Design can be a standalone job, or done alongside your website. We agree the scope with you in writing before work starts.",
+            "replacedAt": "2026-11-30T19:09:48.518Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:06:00.225Z"
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "تصمم Pride Hire الشعارات والهويات البصرية الكاملة للشركات في الخبر والدمام والظهران، إلى جانب تصاميم وسائل التواصل الاجتماعي والتصاميم الإعلانية للاستخدام عبر الإنترنت وقوائم الطعام ثلاثية الأبعاد للمطاعم. تصميمنا رقمي فقط: تستلم ملفات رقمية، ونحن لا نطبع. ويمكن أن يكون التصميم عملًا مستقلًا أو يُنفَّذ مع موقعك الإلكتروني. ونتفق معك كتابةً على نطاق العمل قبل البدء.",
+        "text": "تصمم Pride Hire الشعارات والهويات البصرية الكاملة للشركات في المملكة العربية السعودية، إلى جانب تصاميم وسائل التواصل الاجتماعي والتصاميم الإعلانية للاستخدام عبر الإنترنت وقوائم الطعام ثلاثية الأبعاد للمطاعم. تصميمنا رقمي فقط: تستلم ملفات رقمية، ونحن لا نطبع. ويمكن أن يكون التصميم عملًا مستقلًا أو يُنفَّذ مع موقعك الإلكتروني. ونتفق معك كتابةً على نطاق العمل قبل البدء.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -120,7 +247,20 @@
         "approvedAt": null,
         "reviewerNote": "Term for \"digital design\": the draft uses «التصميم الرقمي» / «التصميم الجرافيكي». Please confirm which reads more natural to a Saudi business owner. We do NOT print and deliver digital files only: please check the wording is clear and not blunt. «قوائم الطعام ثلاثية الأبعاد» for \"3D menu cards\": please confirm, or suggest «منيو ثلاثي الأبعاد».",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "تصمم Pride Hire الشعارات والهويات البصرية الكاملة للشركات في الخبر والدمام والظهران، إلى جانب تصاميم وسائل التواصل الاجتماعي والتصاميم الإعلانية للاستخدام عبر الإنترنت وقوائم الطعام ثلاثية الأبعاد للمطاعم. تصميمنا رقمي فقط: تستلم ملفات رقمية، ونحن لا نطبع. ويمكن أن يكون التصميم عملًا مستقلًا أو يُنفَّذ مع موقعك الإلكتروني. ونتفق معك كتابةً على نطاق العمل قبل البدء.",
+            "replacedAt": "2026-11-30T19:09:48.518Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.1.heading": {
@@ -513,18 +653,43 @@
         60
       ],
       "en": {
-        "text": "Remotely, by phone and WhatsApp. Our team works from India. If you would rather meet in person, in-person meetings are available through our partner in Al Khobar. Because the work is delivered online, it makes no difference to how we work whether you are in Al Khobar, Dammam, Dhahran or elsewhere in the Eastern Province.",
-        "reviewStatus": "approved",
+        "text": "Remotely, by phone and WhatsApp. Our team works from India. Because the work is delivered online, it makes no difference to how we work wherever you are in Saudi Arabia. We agree the scope and the deliverables with you in writing before work starts.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:06:00.225Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Remotely, by phone and WhatsApp. Our team works from India. If you would rather meet in person, in-person meetings are available through our partner in Al Khobar. Because the work is delivered online, it makes no difference to how we work whether you are in Al Khobar, Dammam, Dhahran or elsewhere in the Eastern Province.",
+            "replacedAt": "2026-11-30T17:00:15.813Z",
+            "by": "content-remove-inperson",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:06:00.225Z"
+            }
+          },
+          {
+            "text": "Remotely, by phone and WhatsApp. Our team works from India. Because the work is delivered online, it makes no difference to how we work whether you are in Al Khobar, Dammam, Dhahran or elsewhere in the Eastern Province. We agree the scope and the deliverables with you in writing before work starts.",
+            "replacedAt": "2026-11-30T19:09:48.518Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. وإذا فضّلت اللقاء حضوريًا، فاللقاءات الحضورية متاحة عبر شريكنا في الخبر. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا سواء كنت في الخبر أو الدمام أو الظهران أو في أي مكان آخر من المنطقة الشرقية.",
+        "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا أينما كنت في المملكة العربية السعودية. ونتفق معك كتابةً على النطاق والمخرجات قبل بدء العمل.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -532,7 +697,32 @@
         "approvedAt": null,
         "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. وإذا فضّلت اللقاء حضوريًا، فاللقاءات الحضورية متاحة عبر شريكنا في الخبر. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا سواء كنت في الخبر أو الدمام أو الظهران أو في أي مكان آخر من المنطقة الشرقية.",
+            "replacedAt": "2026-11-30T17:00:15.813Z",
+            "by": "content-remove-inperson",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          },
+          {
+            "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا سواء كنت في الخبر أو الدمام أو الظهران أو في أي مكان آخر من المنطقة الشرقية. ونتفق معك كتابةً على النطاق والمخرجات قبل بدء العمل.",
+            "replacedAt": "2026-11-30T19:09:48.518Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.8.heading": {
@@ -625,24 +815,7 @@
       "required": false,
       "kind": "text",
       "en": {
-        "text": "Planning a website too? See [website development for businesses in Khobar, Dammam and Dhahran](/sa/en/web-development).",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:06:00.225Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": [
-          {
-            "text": "Planning a website too? See [website development for businesses in Khobar, Dammam and Dhahran](/sa/web-development).",
-            "replacedAt": "2026-11-26T16:44:16.632Z",
-            "by": "content-relink (link-only: /sa -> /sa/en)"
-          }
-        ]
-      },
-      "ar": {
-        "text": "تخطط لموقع إلكتروني أيضًا؟ تعرّف على [تطوير المواقع الإلكترونية للشركات في الخبر والدمام والظهران](/sa/ar/web-development).",
+        "text": "Planning a website too? See [website development for businesses in Saudi Arabia](/sa/en/web-development).",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -650,7 +823,49 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Planning a website too? See [website development for businesses in Khobar, Dammam and Dhahran](/sa/web-development).",
+            "replacedAt": "2026-11-26T16:44:16.632Z",
+            "by": "content-relink (link-only: /sa -> /sa/en)"
+          },
+          {
+            "text": "Planning a website too? See [website development for businesses in Khobar, Dammam and Dhahran](/sa/en/web-development).",
+            "replacedAt": "2026-11-30T19:09:48.518Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:06:00.225Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "تخطط لموقع إلكتروني أيضًا؟ تعرّف على [تطوير المواقع الإلكترونية للشركات في المملكة العربية السعودية](/sa/ar/web-development).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "تخطط لموقع إلكتروني أيضًا؟ تعرّف على [تطوير المواقع الإلكترونية للشركات في الخبر والدمام والظهران](/sa/ar/web-development).",
+            "replacedAt": "2026-11-30T19:09:48.518Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "nav.label": {

@@ -6,7 +6,7 @@ const DATA = 'lib/site.js';
 const G = 'app/(global)';
 
 const SOURCES = {
-  '/': [`${G}/page.js`, 'components/Hero.js', 'components/Services.js', 'components/WhyUs.js', 'components/Reviews.js', 'components/PortfolioPreview.js', 'components/BlogPreview.js', 'components/AuditCTA.js', 'components/TrustStats.js', 'components/ClientMarquee.js', DATA],
+  '/': [`${G}/page.js`, 'components/Hero.js', 'components/Services.js', 'components/WhyUs.js', 'components/HomeApproach.js', 'components/ClientStrip.js', 'components/PortfolioShowcase.js', 'components/ProcessSteps.js', 'components/HomeFaq.js', 'components/BlogPreview.js', 'components/AuditCTA.js', DATA],
   '/about': [`${G}/about/page.js`, 'components/CompanyMedia.js'],
   '/services': [`${G}/services/page.js`, 'components/ServicesList.js', DATA],
   '/portfolio': [`${G}/portfolio/page.js`, 'components/PortfolioGrid.js', DATA],

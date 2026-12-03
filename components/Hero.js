@@ -9,12 +9,6 @@ function toQuery(title) {
   return title.toLowerCase().replace(/[^a-z0-9]+/g, '+').replace(/^\+|\+$/g, '');
 }
 
-const TRUST = [
-  { value: '5.0', label: 'Rating', star: true },
-  { value: '100+', label: 'Projects' },
-  { value: '5+', label: 'Years' },
-  { value: '24h', label: 'Response' },
-];
 
 export default function Hero() {
   const root = useRef(null);
@@ -37,7 +31,6 @@ export default function Hero() {
       tl.from('[data-r="eyebrow"]', { y: 18, opacity: 0, duration: 0.8 })
         .from('[data-r="line"]', { yPercent: 110, duration: 1.05, stagger: 0.09 }, '-=0.5')
         .from('[data-r="sub"]', { y: 22, opacity: 0, duration: 0.9 }, '-=0.65')
-        .from('[data-r="trust"]', { y: 16, opacity: 0, duration: 0.7, stagger: 0.06 }, '-=0.55')
         .from('[data-r="cta"]', { y: 16, opacity: 0, duration: 0.7, stagger: 0.08 }, '-=0.5')
         .from('[data-r="pill"]', { y: 12, opacity: 0, duration: 0.5, stagger: 0.04 }, '-=0.5')
         .from('[data-r="photo"]', { y: 40, opacity: 0, scale: 0.96, duration: 1.2 }, '-=1')
@@ -53,12 +46,22 @@ export default function Hero() {
       <div aria-hidden className="bg-grid bg-grid-fade pointer-events-none absolute inset-x-0 top-0 h-[640px]" />
 
       {/* subject-tied background glyph, replaces generic blur blob */}
-      <div
+      {/* Drawn as an SVG (not text) so this decoration is never the page's largest text paint, which previously made it the LCP element and tied LCP to the web-font swap. */}
+      <svg
         aria-hidden
-        className="pointer-events-none absolute -end-16 top-4 select-none font-display text-[26rem] font-semibold leading-none text-ink/[0.03]"
+        focusable="false"
+        viewBox="0 0 717 416"
+        className="pointer-events-none absolute -end-16 top-4 h-[416px] w-[717px] select-none text-ink/[0.03]"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="38"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       >
-        {'</>'}
-      </div>
+        <path d="M205 105 L85 208 L205 311" />
+        <path d="M400 70 L318 346" />
+        <path d="M512 105 L632 208 L512 311" />
+      </svg>
 
       <div className="container-px relative grid items-center gap-14 pb-16 lg:grid-cols-[1fr_1.02fr] lg:gap-12 lg:pb-24">
         <div>
@@ -81,17 +84,6 @@ export default function Hero() {
             <Link data-r="cta" href="/contact" className="btn-ghost">{SITE.cta.secondary}</Link>
           </div>
 
-          {/* trust row: editorial divider list instead of default stat-card grid */}
-          {/* <div className="mt-10 flex flex-wrap items-center divide-x divide-line">
-            {TRUST.map((t) => (
-              <div key={t.label} data-r="trust" className="flex flex-col gap-0.5 px-4 first:ps-0">
-                <span className="flex items-baseline gap-1 font-display text-xl font-semibold tracking-tight text-ink">
-                  {t.value}{t.star && <span className="text-accent">★</span>}
-                </span>
-                <span className="text-xs uppercase tracking-wide text-muted">{t.label}</span>
-              </div>
-            ))}
-          </div> */}
 
           <div className="mt-10 flex flex-wrap gap-2">
             {SERVICES.map((s) => (
@@ -126,12 +118,12 @@ export default function Hero() {
             </div>
             <div className="flex items-center justify-between px-4 py-3">
               <div>
-                <div className="text-[10px] uppercase tracking-wide text-muted">Search ranking</div>
-                <div className="font-display text-base font-semibold text-ink">#1 result</div>
+                <div className="text-[10px] uppercase tracking-wide text-muted">Search</div>
+                <div className="font-display text-base font-semibold text-ink">Local SEO</div>
               </div>
               <div className="text-end">
-                <div className="text-[10px] uppercase tracking-wide text-muted">Leads, 30d</div>
-                <div className="font-display text-base font-semibold text-accent">+42%</div>
+                <div className="text-[10px] uppercase tracking-wide text-muted">Enquiries</div>
+                <div className="font-display text-base font-semibold text-accent-ink">Call tracking</div>
               </div>
             </div>
           </div>

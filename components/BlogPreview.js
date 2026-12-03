@@ -45,7 +45,7 @@ export default function BlogPreview() {
               {/* right — about it */}
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-semibold uppercase tracking-[0.16em]">
-                  <span className="text-accent">{p.category}</span>
+                  <span className="text-accent-ink">{p.category}</span>
                   <span className="text-muted">{p.dateLabel || p.date}</span>
                   <span className="text-muted">{p.readTime}</span>
                 </div>

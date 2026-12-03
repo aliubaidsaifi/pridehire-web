@@ -1,0 +1,910 @@
+{
+  "id": "seo-digital-growth",
+  "market": "sa",
+  "paths": {
+    "en": "/sa/en/seo-digital-growth",
+    "ar": "/sa/ar/seo-digital-growth"
+  },
+  "cluster": "SEO and digital growth hub (Saudi)",
+  "notes": "NEW 2026-11-30 (owner scope: four categories). Drafted from confirmed facts only: remote delivery from India, Arabic/RTL websites, scope agreed in writing, free audit, enquiries by form and WhatsApp. No prices, timelines, results, tool names, clients or Saudi presence. Arabic is an unreviewed draft, not native-reviewed. TO CONFIRM BEFORE APPROVAL: English SEO is covered inside this hub rather than a separate page (a separate page would duplicate it). | AEO and GEO are covered by the existing /ai-visibility page (one page for both, to avoid two near-identical pages).",
+  "ctaHref": "/sa/en/free-audit",
+  "ctaHrefs": {
+    "en": "/sa/en/free-audit",
+    "ar": "/sa/ar/free-audit"
+  },
+  "fields": {
+    "meta.title": {
+      "context": "Browser tab / search result title",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "SEO & Digital Growth for Saudi Businesses",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "السيو والنمو الرقمي للشركات في السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "meta.description": {
+      "context": "Search result description",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Technical SEO, Arabic and English SEO, local SEO and AI search visibility for businesses in Saudi Arabia, with no promised rankings.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Technical SEO, Arabic and English SEO, local SEO and AI search visibility for businesses in Saudi Arabia, with honest reporting.",
+            "replacedAt": "2026-12-01T13:01:30.821Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "سيو تقني وسيو عربي وإنجليزي وسيو محلي وظهور في البحث بالذكاء الاصطناعي للشركات في السعودية، دون وعود بترتيب معين.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "سيو تقني وسيو عربي وإنجليزي وسيو محلي وظهور في البحث بالذكاء الاصطناعي للشركات في السعودية، مع تقارير صادقة.",
+            "replacedAt": "2026-12-01T13:01:30.822Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "h1": {
+      "context": "Main page heading",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "SEO and digital growth for businesses in Saudi Arabia",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "السيو والنمو الرقمي للشركات في المملكة العربية السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "answer": {
+      "context": "Answer block directly under the heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "Pride Hire helps businesses in Saudi Arabia become easier to find on Google and in AI search. We cover technical SEO, Arabic and English SEO, local SEO and AI search visibility. We never promise rankings.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Pride Hire helps businesses in Saudi Arabia become easier to find on Google and in AI search. We cover technical SEO, Arabic and English SEO, local SEO and AI search visibility. We never promise rankings, and we report only what we can measure.",
+            "replacedAt": "2026-12-01T12:59:12.665Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "تساعد Pride Hire الشركات في السعودية على أن يسهل العثور عليها في جوجل وفي البحث بالذكاء الاصطناعي. نغطي السيو التقني والسيو العربي والإنجليزي والسيو المحلي والظهور في البحث بالذكاء الاصطناعي. لا نعد بترتيب معين.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "تساعد Pride Hire الشركات في السعودية على أن يسهل العثور عليها في جوجل وفي البحث بالذكاء الاصطناعي. نغطي السيو التقني والسيو العربي والإنجليزي والسيو المحلي والظهور في البحث بالذكاء الاصطناعي. لا نعد بترتيب معين، ونعرض فقط ما نستطيع قياسه.",
+            "replacedAt": "2026-12-01T12:59:12.665Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.1.heading": {
+      "context": "Section 1 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What SEO services do you offer?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما خدمات السيو التي تقدمونها؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.answer": {
+      "context": "Section 1 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "We offer [technical SEO](/sa/en/technical-seo), [Arabic SEO](/sa/en/arabic-seo), [local SEO](/sa/en/local-seo) and [AI search visibility](/sa/en/ai-visibility). English SEO is covered on this page, so it does not need a separate service. Each service has its own page explaining what we do and what we need from you.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "We offer [technical SEO](/sa/en/technical-seo), [Arabic SEO](/sa/en/arabic-seo), [local SEO](/sa/en/local-seo) and [AI search visibility](/sa/en/ai-visibility). English SEO is part of our work on every English page, so it does not need a separate service. Each service has its own page explaining what we do and what we need from you.",
+            "replacedAt": "2026-12-01T12:59:12.665Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "نقدم [السيو التقني](/sa/ar/technical-seo) و[السيو العربي](/sa/ar/arabic-seo) و[السيو المحلي](/sa/ar/local-seo) و[الظهور في البحث بالذكاء الاصطناعي](/sa/ar/ai-visibility). والسيو الإنجليزي مشمول في هذه الصفحة، فلا يحتاج إلى خدمة مستقلة. لكل خدمة صفحة توضح ما نفعله وما نحتاجه منك.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "نقدم [السيو التقني](/sa/ar/technical-seo) و[السيو العربي](/sa/ar/arabic-seo) و[السيو المحلي](/sa/ar/local-seo) و[الظهور في البحث بالذكاء الاصطناعي](/sa/ar/ai-visibility). والسيو الإنجليزي جزء من عملنا على كل صفحة إنجليزية، فلا يحتاج إلى خدمة مستقلة. لكل خدمة صفحة توضح ما نفعله وما نحتاجه منك.",
+            "replacedAt": "2026-12-01T12:59:12.665Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.2.heading": {
+      "context": "Section 2 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Do I need both Arabic and English SEO?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل أحتاج إلى السيو العربي والإنجليزي معًا؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.answer": {
+      "context": "Section 2 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "It depends on who you want to reach. Many Saudi customers search in Arabic, others in English, and some in both. We look at the words your customers use and recommend one language or both. We do not assume the answer.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "يعتمد ذلك على من تريد الوصول إليه. كثير من العملاء السعوديين يبحثون بالعربية، وآخرون بالإنجليزية، وبعضهم بالاثنتين. ندرس الكلمات التي يستخدمها عملاؤك ونوصي بلغة واحدة أو بالاثنتين، ولا نفترض الإجابة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.heading": {
+      "context": "Section 3 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How long does SEO take to work?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كم يستغرق السيو حتى يظهر أثره؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.answer": {
+      "context": "Section 3 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "It depends on your competition, your website and your starting point, so we do not give a fixed time. Search results change gradually. Before any work starts we agree with you in writing what we will do, so you know what to expect from the work.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "It depends on your competition, your website and your starting point, so we do not give a fixed time. Search results change gradually. We agree what we will do and how we will measure progress, and we report honestly. Progress is shared in plain language.",
+            "replacedAt": "2026-12-01T12:59:12.666Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "يعتمد ذلك على المنافسة وعلى موقعك ونقطة البداية، لذلك لا نعطي مدة ثابتة. تتغير نتائج البحث تدريجيًا. وقبل بدء أي عمل نتفق معك كتابةً على ما سننفذه، لتعرف ما تتوقعه من العمل.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "يعتمد ذلك على المنافسة وعلى موقعك ونقطة البداية، لذلك لا نعطي مدة ثابتة. تتغير نتائج البحث تدريجيًا. نتفق معك على ما سننفذه وكيف سنقيس التقدم، ونقدم تقارير صادقة. ونعرض التقدم بلغة واضحة.",
+            "replacedAt": "2026-12-01T12:59:12.666Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.4.heading": {
+      "context": "Section 4 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Can you guarantee a first-page ranking?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "هل تضمنون الظهور في الصفحة الأولى؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.4.answer": {
+      "context": "Section 4 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "No. No one can honestly guarantee a ranking, because search engines decide it and competitors keep changing. We do not promise rankings. What we can do is look at your site, tell you what we see, and agree with you in writing what work we would do.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "No. No one can honestly guarantee a ranking, because search engines decide it and competitors keep changing. We guarantee clear work, clear reporting and no hidden tactics, and we explain every change we make. You will always know what was done and why.",
+            "replacedAt": "2026-12-01T12:59:12.666Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "لا. لا أحد يستطيع أن يضمن ترتيبًا بصدق، لأن محركات البحث هي التي تقرره والمنافسون يتغيرون باستمرار. نحن لا نعد بترتيب معين. ما نستطيعه هو أن نراجع موقعك ونخبرك بما نراه ونتفق معك كتابةً على العمل الذي سننفذه.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "لا. لا أحد يستطيع أن يضمن ترتيبًا بصدق، لأن محركات البحث هي التي تقرره والمنافسون يتغيرون باستمرار. نضمن لك عملًا واضحًا وتقارير واضحة ودون أساليب خفية، ونشرح كل تغيير نجريه. وستعرف دائمًا ما الذي أُنجز ولماذا.",
+            "replacedAt": "2026-12-01T12:59:12.666Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.5.heading": {
+      "context": "Section 5 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Who needs SEO and digital growth services?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "من يحتاج إلى خدمات السيو والنمو الرقمي؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.5.answer": {
+      "context": "Section 5 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Businesses whose customers search online but cannot find them: a company with a website that brings few enquiries, a new site that nobody has visited, or a business that sells in Arabic and English and wants both audiences to find the right page.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "الأنشطة التي يبحث عملاؤها على الإنترنت ولا يجدونها: شركة لها موقع يجلب استفسارات قليلة، أو موقع جديد لم يزره أحد، أو نشاط يبيع بالعربية والإنجليزية ويريد أن يجد الجمهوران الصفحة المناسبة.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cta.text": {
+      "context": "Button text at the end of the page (links to /sa/free-audit)",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Get your free website audit",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "احصل على تدقيق مجاني لموقعك",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "related": {
+      "context": "Optional closing line with one internal link",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Want ads as well as search? See [performance marketing and lead generation](/sa/en/performance-marketing-lead-generation).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تريد إعلانات إلى جانب البحث؟ تعرّف على [التسويق بالأداء وتوليد العملاء المحتملين](/sa/ar/performance-marketing-lead-generation).",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "nav.label": {
+      "context": "Navbar dropdown item",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "SEO & digital growth",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "السيو والنمو الرقمي",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.heading": {
+      "context": "Section 6 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What do I receive?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ماذا أتسلم؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.6.answer": {
+      "context": "Section 6 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "You receive the work we agree with you in writing for the service you chose, and the written scope lists exactly what is included. We do not promise a ranking. Each service page explains what that service covers, and we confirm the details with you before work starts.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "You receive the work we agreed in writing for the service you chose, such as a technical review with the findings explained, improvements to your pages, or an Arabic content plan. We do not promise a ranking, and we explain each change we make.",
+            "replacedAt": "2026-12-01T12:59:12.666Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "تتسلم العمل الذي نتفق عليه معك كتابةً للخدمة التي اخترتها، ويبين النطاق المكتوب ما هو مشمول بالتحديد. لا نعد بترتيب معين. وتشرح كل صفحة خدمة ما تغطيه، ونؤكد معك التفاصيل قبل بدء العمل.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "تتسلم العمل الذي اتفقنا عليه كتابةً للخدمة التي اخترتها، مثل مراجعة تقنية مع شرح النتائج، أو تحسينات على صفحاتك، أو خطة لمحتوى عربي. لا نعد بترتيب معين، ونشرح كل تغيير نجريه.",
+            "replacedAt": "2026-12-01T12:59:12.666Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.7.heading": {
+      "context": "Section 7 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What information do you need from me?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "ما المعلومات التي تحتاجونها مني؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.7.answer": {
+      "context": "Section 7 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Your website address, what you sell, who your customers are and which cities or languages matter most. Tell us which tools you already use to follow your website's results, if any. We confirm with you what we need before work starts.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "Your website address, what you sell, who your customers are and which cities or languages matter most. If you already use Google Search Console or Analytics, tell us. If you do not, we will explain what is needed and why.",
+            "replacedAt": "2026-12-01T12:59:12.666Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "عنوان موقعك وما تبيعه ومن هم عملاؤك وأي المدن أو اللغات أهم لك. أخبرنا بالأدوات التي تستخدمها لمتابعة نتائج موقعك، إن وُجدت. ونؤكد معك ما نحتاجه قبل بدء العمل.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "عنوان موقعك وما تبيعه ومن هم عملاؤك وأي المدن أو اللغات أهم لك. وإذا كنت تستخدم أدوات جوجل لمتابعة الموقع فأخبرنا، وإن لم تكن فسنوضح المطلوب ولماذا.",
+            "replacedAt": "2026-12-01T12:59:12.666Z",
+            "by": "content-batch-a-corrections",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
+      }
+    },
+    "sections.8.heading": {
+      "context": "Section 8 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do we work together?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف نعمل معًا؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.8.answer": {
+      "context": "Section 8 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "You request a free website audit or contact us. We look at your site, tell you what we see and reply with the next step. We agree the scope in writing before work starts, and the work is delivered remotely by our team in India.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "تطلب تدقيقًا مجانيًا لموقعك أو تتواصل معنا. نراجع موقعك ونخبرك بما نراه ونرد بالخطوة التالية. نتفق كتابةً على النطاق قبل بدء العمل، ويُنفَّذ العمل عن بُعد بواسطة فريقنا في الهند.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.9.heading": {
+      "context": "Section 9 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "How do I start?",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "كيف أبدأ؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.9.answer": {
+      "context": "Section 9 answer, directly under its heading (self-contained, 40-60 words)",
+      "required": true,
+      "kind": "answer",
+      "words": [
+        40,
+        60
+      ],
+      "en": {
+        "text": "Request a [free website audit](/sa/en/free-audit). We look at your site and tell you what we see. You can also [contact us](/sa/en/contact) with a few lines about your business and who you want to reach. We reply with the next step and agree the scope with you in writing before any work begins.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      },
+      "ar": {
+        "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit). نراجع موقعك ونخبرك بما نراه. ويمكنك أيضًا [التواصل معنا](/sa/ar/contact) بسطور قليلة عن نشاطك ومن تريد الوصول إليه. سنرد عليك بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي عمل.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    }
+  }
+}

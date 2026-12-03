@@ -19,18 +19,31 @@
       "kind": "heading",
       "maxChars": 60,
       "en": {
-        "text": "Website Development in Khobar, Dammam & Dhahran",
-        "reviewStatus": "approved",
+        "text": "Website Development in Saudi Arabia",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.847Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Website Development in Khobar, Dammam & Dhahran",
+            "replacedAt": "2026-11-30T19:09:48.522Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.847Z"
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "تطوير المواقع الإلكترونية في الخبر والدمام والظهران",
+        "text": "تطوير المواقع الإلكترونية في المملكة العربية السعودية",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -38,7 +51,20 @@
         "approvedAt": null,
         "reviewerNote": "Length and wording of the search-result title/description: please judge whether you would click it.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "تطوير المواقع الإلكترونية في الخبر والدمام والظهران",
+            "replacedAt": "2026-11-30T19:09:48.522Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "meta.description": {
@@ -47,18 +73,43 @@
       "kind": "text",
       "maxChars": 160,
       "en": {
-        "text": "Pride Hire designs and builds business websites, landing pages and online stores, in English or Arabic, for businesses in Khobar, Dammam and Dhahran.",
-        "reviewStatus": "approved",
+        "text": "Website development for businesses in Saudi Arabia: business websites, landing pages and online stores, built in English or Arabic.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.848Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Pride Hire designs and builds business websites, landing pages and online stores, in English or Arabic, for businesses in Khobar, Dammam and Dhahran.",
+            "replacedAt": "2026-11-30T19:09:48.522Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.848Z"
+            }
+          },
+          {
+            "text": "Pride Hire designs and builds business websites, landing pages and online stores, in English or Arabic, for businesses in Saudi Arabia.",
+            "replacedAt": "2026-11-30T19:40:48.561Z",
+            "by": "content-seo-metadata",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "تصمم Pride Hire وتبني مواقع الشركات وصفحات الهبوط والمتاجر الإلكترونية، بالعربية أو الإنجليزية، للشركات في الخبر والدمام والظهران.",
+        "text": "تطوير المواقع للشركات في السعودية: مواقع شركات وصفحات هبوط ومتاجر إلكترونية، بالعربية أو الإنجليزية.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -66,7 +117,32 @@
         "approvedAt": null,
         "reviewerNote": "Length and wording of the search-result title/description: please judge whether you would click it.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "تصمم Pride Hire وتبني مواقع الشركات وصفحات الهبوط والمتاجر الإلكترونية، بالعربية أو الإنجليزية، للشركات في الخبر والدمام والظهران.",
+            "replacedAt": "2026-11-30T19:09:48.522Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          },
+          {
+            "text": "تصمم Pride Hire وتبني مواقع الشركات وصفحات الهبوط والمتاجر الإلكترونية، بالعربية أو الإنجليزية، للشركات في المملكة العربية السعودية.",
+            "replacedAt": "2026-11-30T19:40:48.561Z",
+            "by": "content-seo-metadata",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "h1": {
@@ -74,18 +150,7 @@
       "required": true,
       "kind": "heading",
       "en": {
-        "text": "Website development for businesses in Khobar, Dammam and Dhahran",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.848Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "تطوير المواقع الإلكترونية للشركات في الخبر والدمام والظهران",
+        "text": "Website development for businesses in Saudi Arabia",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -93,7 +158,44 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Website development for businesses in Khobar, Dammam and Dhahran",
+            "replacedAt": "2026-11-30T19:09:48.522Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.848Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "تطوير المواقع الإلكترونية للشركات في المملكة العربية السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "تطوير المواقع الإلكترونية للشركات في الخبر والدمام والظهران",
+            "replacedAt": "2026-11-30T19:09:48.522Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "answer": {
@@ -101,18 +203,43 @@
       "required": true,
       "kind": "answer",
       "en": {
-        "text": "Pride Hire designs and builds websites for businesses in Al Khobar, Dammam and Dhahran: company sites, landing pages and online stores, in English or Arabic. We work remotely from India, with in-person meetings available through our partner in Al Khobar. We agree the scope with you in writing before work starts.",
-        "reviewStatus": "approved",
+        "text": "Pride Hire designs and builds websites for businesses in Saudi Arabia: company sites, landing pages and online stores, in English or Arabic. We work remotely from India and agree the scope with you in writing before work starts. Tell us what your business does and who your customers are.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.848Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Pride Hire designs and builds websites for businesses in Al Khobar, Dammam and Dhahran: company sites, landing pages and online stores, in English or Arabic. We work remotely from India, with in-person meetings available through our partner in Al Khobar. We agree the scope with you in writing before work starts.",
+            "replacedAt": "2026-11-30T17:00:15.816Z",
+            "by": "content-remove-inperson",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.848Z"
+            }
+          },
+          {
+            "text": "Pride Hire designs and builds websites for businesses in Al Khobar, Dammam and Dhahran: company sites, landing pages and online stores, in English or Arabic. We work remotely from India and agree the scope with you in writing before work starts. Tell us what your business does and who your customers are.",
+            "replacedAt": "2026-11-30T19:09:48.522Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "تصمم Pride Hire وتبني مواقع إلكترونية للشركات في الخبر والدمام والظهران: مواقع شركات وصفحات هبوط ومتاجر إلكترونية، بالعربية أو الإنجليزية. نعمل عن بُعد من الهند، ويمكن ترتيب اللقاءات الحضورية عبر شريكنا في الخبر. ونتفق معك كتابةً على نطاق العمل قبل البدء.",
+        "text": "تصمم Pride Hire وتبني مواقع إلكترونية للشركات في المملكة العربية السعودية: مواقع شركات وصفحات هبوط ومتاجر إلكترونية، بالعربية أو الإنجليزية. نعمل عن بُعد من الهند ونتفق معك كتابةً على نطاق العمل قبل البدء. أخبرنا بما يقدمه نشاطك ومن هم عملاؤك.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -120,7 +247,32 @@
         "approvedAt": null,
         "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "تصمم Pride Hire وتبني مواقع إلكترونية للشركات في الخبر والدمام والظهران: مواقع شركات وصفحات هبوط ومتاجر إلكترونية، بالعربية أو الإنجليزية. نعمل عن بُعد من الهند، ويمكن ترتيب اللقاءات الحضورية عبر شريكنا في الخبر. ونتفق معك كتابةً على نطاق العمل قبل البدء.",
+            "replacedAt": "2026-11-30T17:00:15.816Z",
+            "by": "content-remove-inperson",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          },
+          {
+            "text": "تصمم Pride Hire وتبني مواقع إلكترونية للشركات في الخبر والدمام والظهران: مواقع شركات وصفحات هبوط ومتاجر إلكترونية، بالعربية أو الإنجليزية. نعمل عن بُعد من الهند ونتفق معك كتابةً على نطاق العمل قبل البدء. أخبرنا بما يقدمه نشاطك ومن هم عملاؤك.",
+            "replacedAt": "2026-11-30T19:09:48.523Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.1.heading": {
@@ -391,18 +543,43 @@
         60
       ],
       "en": {
-        "text": "Remotely, by phone and WhatsApp. Our team works from India. If you would rather meet in person, in-person meetings are available through our partner in Al Khobar. Because the work is delivered online, it makes no difference to how we work whether you are in Al Khobar, Dammam, Dhahran or elsewhere in the Eastern Province.",
-        "reviewStatus": "approved",
+        "text": "Remotely, by phone and WhatsApp. Our team works from India. Because the work is delivered online, it makes no difference to how we work wherever you are in Saudi Arabia. We agree the scope and the deliverables with you in writing before work starts.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.848Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Remotely, by phone and WhatsApp. Our team works from India. If you would rather meet in person, in-person meetings are available through our partner in Al Khobar. Because the work is delivered online, it makes no difference to how we work whether you are in Al Khobar, Dammam, Dhahran or elsewhere in the Eastern Province.",
+            "replacedAt": "2026-11-30T17:00:15.815Z",
+            "by": "content-remove-inperson",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.848Z"
+            }
+          },
+          {
+            "text": "Remotely, by phone and WhatsApp. Our team works from India. Because the work is delivered online, it makes no difference to how we work whether you are in Al Khobar, Dammam, Dhahran or elsewhere in the Eastern Province. We agree the scope and the deliverables with you in writing before work starts.",
+            "replacedAt": "2026-11-30T19:09:48.523Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. وإذا فضّلت اللقاء حضوريًا، فاللقاءات الحضورية متاحة عبر شريكنا في الخبر. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا سواء كنت في الخبر أو الدمام أو الظهران أو في أي مكان آخر من المنطقة الشرقية.",
+        "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا أينما كنت في المملكة العربية السعودية. ونتفق معك كتابةً على النطاق والمخرجات قبل بدء العمل.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -410,7 +587,32 @@
         "approvedAt": null,
         "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. وإذا فضّلت اللقاء حضوريًا، فاللقاءات الحضورية متاحة عبر شريكنا في الخبر. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا سواء كنت في الخبر أو الدمام أو الظهران أو في أي مكان آخر من المنطقة الشرقية.",
+            "replacedAt": "2026-11-30T17:00:15.815Z",
+            "by": "content-remove-inperson",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          },
+          {
+            "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا سواء كنت في الخبر أو الدمام أو الظهران أو في أي مكان آخر من المنطقة الشرقية. ونتفق معك كتابةً على النطاق والمخرجات قبل بدء العمل.",
+            "replacedAt": "2026-11-30T19:09:48.523Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.6.heading": {
@@ -567,12 +769,12 @@
       "required": false,
       "kind": "text",
       "en": {
-        "text": "Need a logo or brand identity as well? See [graphic design for businesses in Khobar, Dammam and Dhahran](/sa/en/graphic-design).",
-        "reviewStatus": "approved",
+        "text": "Need a logo or brand identity as well? See [graphic design for businesses in Saudi Arabia](/sa/en/graphic-design).",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.848Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -580,11 +782,23 @@
             "text": "Need a logo or brand identity as well? See [graphic design for businesses in Khobar, Dammam and Dhahran](/sa/graphic-design).",
             "replacedAt": "2026-11-26T16:44:16.632Z",
             "by": "content-relink (link-only: /sa -> /sa/en)"
+          },
+          {
+            "text": "Need a logo or brand identity as well? See [graphic design for businesses in Khobar, Dammam and Dhahran](/sa/en/graphic-design).",
+            "replacedAt": "2026-11-30T19:09:48.523Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.848Z"
+            }
           }
         ]
       },
       "ar": {
-        "text": "تحتاج إلى شعار أو هوية بصرية أيضًا؟ تعرّف على [التصميم الجرافيكي للشركات في الخبر والدمام والظهران](/sa/ar/graphic-design).",
+        "text": "تحتاج إلى شعار أو هوية بصرية أيضًا؟ تعرّف على [التصميم الجرافيكي للشركات في المملكة العربية السعودية](/sa/ar/graphic-design).",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -592,7 +806,20 @@
         "approvedAt": null,
         "reviewerNote": "Term for \"graphic design\": the draft uses «التصميم الجرافيكي». Unsure whether «تصميم الهوية والمطبوعات» or another phrase is more natural. We do NOT print: the draft says so. Please check the wording is clear and not blunt.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "تحتاج إلى شعار أو هوية بصرية أيضًا؟ تعرّف على [التصميم الجرافيكي للشركات في الخبر والدمام والظهران](/sa/ar/graphic-design).",
+            "replacedAt": "2026-11-30T19:09:48.523Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "nav.label": {

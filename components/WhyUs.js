@@ -84,14 +84,14 @@ export default function WhyUs() {
       <style jsx>{`
         .why-row .why-title { transform: translateX(0); }
         :global([dir='rtl']) .why-row.is-active .why-title { transform: translateX(-10px); }
-        .why-row.is-active .why-index { color: #EE6A52; }
+        .why-row.is-active .why-index { color: #C5452D; }
         .why-row.is-active .why-title { transform: translateX(10px); }
-        .why-row:not(.is-active) .why-title { color: #9a9aa2; }
-        .why-row:not(.is-active) .why-body { opacity: 0.55; }
+        .why-row:not(.is-active) .why-title { color: #8a8a92; }
+        .why-row:not(.is-active) .why-body { opacity: 1; }
         @media (hover: hover) {
           .why-row:hover .why-title { transform: translateX(10px); }
           :global([dir='rtl']) .why-row:hover .why-title { transform: translateX(-10px); }
-          .why-row:hover .why-index { color: #EE6A52; }
+          .why-row:hover .why-index { color: #C5452D; }
         }
         @media (prefers-reduced-motion: reduce) {
           .why-row .why-title, .why-row .why-index, .why-row .why-body { transition: none; transform: none; color: inherit; opacity: 1; }

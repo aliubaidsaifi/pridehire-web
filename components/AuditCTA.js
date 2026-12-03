@@ -18,11 +18,11 @@ export default function AuditCTA({ showPhones = false }) {
               Get a free, honest audit of your website and Google presence — delivered within 24 hours.
             </p>
             <div className="mt-9">
-              <Link href="/free-audit" className="btn bg-accent text-white shadow-lift hover:bg-accent-dark">
+              <Link href="/free-audit" className="btn bg-accent-ink text-white shadow-lift hover:bg-accent-ink-dark">
                 Get Free Website Audit
               </Link>
             </div>
-            <p className="mt-7 text-center text-xs text-white/40">Free · No obligation · No lock-in</p>
+            <p className="mt-7 text-center text-xs text-white/60">Free · No obligation · No lock-in</p>
             {showPhones && (
               <div className="mt-8 flex flex-col items-center justify-center gap-3 text-sm text-white/60 sm:flex-row sm:gap-10">
                 <p>India &amp; international: <a href={`tel:${PHONES.IN.e164}`} className="font-medium text-white underline decoration-white/30 underline-offset-4 hover:decoration-white">{PHONES.IN.display}</a></p>

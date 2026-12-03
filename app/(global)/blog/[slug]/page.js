@@ -56,7 +56,7 @@ export default async function BlogPost({ params }) {
           <div className="mx-auto max-w-3xl">
             <Link href="/blog" className="link-underline text-sm font-semibold text-muted">← All articles</Link>
             <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-semibold uppercase tracking-[0.14em]">
-              <span className="text-accent">{post.meta.category}</span>
+              <span className="text-accent-ink">{post.meta.category}</span>
               <span className="text-muted">{post.meta.dateLabel || post.meta.date}</span>
               <span className="text-muted">{post.meta.readTime}</span>
             </div>
@@ -103,7 +103,7 @@ export default async function BlogPost({ params }) {
                         className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-expo group-hover:scale-105" />
                     )}
                   </div>
-                  <span className="mt-4 block text-xs font-semibold uppercase tracking-[0.14em] text-accent">{p.category}</span>
+                  <span className="mt-4 block text-xs font-semibold uppercase tracking-[0.14em] text-accent-ink">{p.category}</span>
                   <h3 className="mt-2 font-display text-lg font-semibold tracking-tight text-ink transition-colors group-hover:text-accent">{p.title}</h3>
                   <p className="mt-2 text-xs text-muted">{p.dateLabel || p.date} · {p.readTime}</p>
                 </Link>

@@ -1,0 +1,25 @@
+// Primary keyword target per Saudi page (from docs/saudi/KEYWORD-MAP.md). Used by scripts/audit-seo-metadata.js to check that each page's title, H1 and
+// description actually carry the page's own term, in English and in Arabic, and that every term maps to exactly one page. Search VOLUMES are not measured.
+module.exports = {
+  'website-software-development': { en: ['website development', 'software'], ar: ['تطوير المواقع', 'البرمجيات'] },
+  'web-development': { en: ['website development'], ar: ['تطوير المواقع'] },
+  'industrial-websites': { en: ['industrial'], ar: ['صناعية'] },
+  'ecommerce-websites': { en: ['online store'], ar: ['متاجر'] },
+  'landing-pages': { en: ['landing page'], ar: ['هبوط'] },
+  'business-automation': { en: ['automation'], ar: ['أتمتة'] },
+  'seo-digital-growth': { en: ['SEO'], ar: ['سيو'] },
+  'technical-seo': { en: ['technical SEO'], ar: ['السيو التقني'] },
+  'arabic-seo': { en: ['Arabic SEO'], ar: ['السيو العربي'] },
+  'local-seo': { en: ['local SEO'], ar: ['السيو المحلي'] },
+  'ai-visibility': { en: ['AI'], ar: ['الذكاء الاصطناعي'] },
+  'performance-marketing-lead-generation': { en: ['lead generation'], ar: ['توليد العملاء'] },
+  'google-ads': { en: ['Google Ads'], ar: ['إعلانات جوجل'] },
+  'meta-ads': { en: ['Meta Ads'], ar: ['إعلانات ميتا'] },
+  'b2b-lead-generation': { en: ['B2B lead generation'], ar: ['توليد العملاء المحتملين'] },
+  'whatsapp-crm-lead-tracking': { en: ['WhatsApp'], ar: ['واتساب'] },
+  'creative-branding': { en: ['branding'], ar: ['هوية'] },
+  'graphic-design': { en: ['graphic design'], ar: ['التصميم الجرافيكي'] },
+  'logo-and-branding': { en: ['logo'], ar: ['الشعارات'] },
+  'restaurant-digital-menu': { en: ['menu'], ar: ['قوائم'] },
+  'qr-menus': { en: ['QR menu'], ar: ['قوائم QR'] },
+};

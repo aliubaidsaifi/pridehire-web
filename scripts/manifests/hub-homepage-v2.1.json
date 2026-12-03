@@ -1,0 +1,257 @@
+{
+  "name": "hub-homepage-v2.1",
+  "note": "CP6 addendum. The approved CP4 baseline (scripts/manifests/hub-homepage-v2.json, 37 fields) is preserved unchanged and remains valid. This record = those 37 fields + faq.title (FAQ section heading, placed before closing.title). All fields are still DRAFT.",
+  "page": "hub",
+  "market": "sa",
+  "lang": "en",
+  "base": "1904526f721b90bee37d9d2ed234cabb962f9ffc",
+  "baseManifest": {
+    "file": "scripts/manifests/hub-homepage-v2.json",
+    "count": 37,
+    "overallSha256": "fbecbca668193f780961ae1557e96209a5477d27bafaf10f66ac7651fc120370"
+  },
+  "addedFields": [
+    "faq.title"
+  ],
+  "addedFieldMeta": {
+    "faq.title": {
+      "context": "FAQ section heading",
+      "kind": "heading",
+      "required": true
+    }
+  },
+  "count": 38,
+  "overallSha256": "3421f10f361f6f67e0ea87f93cfa99063f1167c6e04b3e8b823847adce7b40fe",
+  "hashRule": "sha256( header + (key TAB sha256(text)) lines joined by LF + final LF ); header = page, market, lang, base, count (one per line); text hash = sha256 of the UTF-8 English text",
+  "fields": [
+    {
+      "key": "meta.title",
+      "action": "REWRITE",
+      "sha256": "01bb70833b7f60268803195acbd7fe771b77ad011212b17fcc9daee049056768",
+      "text": "Pride Hire | Digital Growth Agency for Saudi Businesses"
+    },
+    {
+      "key": "meta.description",
+      "action": "REWRITE",
+      "sha256": "0d5c32464833ca398f85d249af7ea2f770c30c05fffcab5d2c44190d3b9ce661",
+      "text": "Pride Hire is a digital growth agency for businesses across Saudi Arabia: websites and software, SEO, Google and Meta Ads, and creative and branding."
+    },
+    {
+      "key": "h1",
+      "action": "REWRITE",
+      "sha256": "215bb3be3534542a2f9060e0839fed110af4b29f25079a1958657963fbb3a4c7",
+      "text": "Pride Hire — Digital Growth Agency for Businesses Across Saudi Arabia"
+    },
+    {
+      "key": "answer",
+      "action": "REWRITE",
+      "sha256": "2e33fb7eeb39d92b17c988d6e697c8767c0e7d47d1d1c0e0df1e2f98e45163ca",
+      "text": "Pride Hire helps businesses build their digital presence, attract customers and grow through technology, search visibility and creative solutions. We are an Indian digital agency, our team works completely remotely from India, and all of our services in Saudi Arabia are digital."
+    },
+    {
+      "key": "sections.1.heading",
+      "action": "REWRITE",
+      "sha256": "b2efcab16137d5e65dd7c79adebea748cc6a010b8e5e41349ffd2ff6811fa603",
+      "text": "Which businesses in Saudi Arabia do you work with?"
+    },
+    {
+      "key": "sections.1.answer",
+      "action": "REWRITE",
+      "sha256": "c7385dd9ed5158f7e378fa0f364ce1c9a6d1079d3e582d3c6fbe49ee32d3f52f",
+      "text": "We work with businesses across Saudi Arabia, in any city, because our services are digital and provided remotely by our team in India. In-person meetings are available in Al Khobar only. Tell us where you are and what you need, and we will explain how we would work together."
+    },
+    {
+      "key": "sections.2.heading",
+      "action": "REWRITE",
+      "sha256": "c7d2d90ccba1abb623470933c3913977bccea064b07f08b682a5b14a842686b4",
+      "text": "What does \"digital services only\" mean?"
+    },
+    {
+      "key": "sections.2.answer",
+      "action": "REWRITE",
+      "sha256": "285a0c1befae3440a24fd93b6073831a50af648384e3f600e594633ec57c78e1",
+      "text": "Pride Hire provides digital services only in Saudi Arabia. We do not provide printing, physical products, hardware, installation or physical delivery. Everything we make is a digital service or file, such as a website, a campaign setup, a design file or a QR code."
+    },
+    {
+      "key": "sections.3.heading",
+      "action": "REWRITE",
+      "sha256": "74c69ea027d53446304f6d67d6128e96a30ed98f82b3bfddec500a53460246e7",
+      "text": "Can I combine services from different categories?"
+    },
+    {
+      "key": "sections.3.answer",
+      "action": "REWRITE",
+      "sha256": "4278021543e392136f6fc57f66f26fb6cd4b8edd2ec224dbb5b65a5e1c367692",
+      "text": "Yes. You can hire us for one service or combine them, for example a website with SEO, or a logo with brand guidelines and a presentation. Tell us what you need and we will explain how the services fit together, and which should come first."
+    },
+    {
+      "key": "sections.4.heading",
+      "action": "REWRITE",
+      "sha256": "27497c82a8ae6fbe143c1fcb6c2b77976a7460d0807146eecb7f8702f86e28d7",
+      "text": "Should I start with SEO or advertising?"
+    },
+    {
+      "key": "sections.4.answer",
+      "action": "REWRITE",
+      "sha256": "36390c06db69c3c38eba147bc317989689914e59e5998cca8f10f182b41297b0",
+      "text": "SEO works on being found in search over time, while Google Ads and Meta Ads put your business in front of people through paid campaigns. The right starting point depends on your goals. Tell us about your business and we will recommend where to begin."
+    },
+    {
+      "key": "sections.5.heading",
+      "action": "REWRITE",
+      "sha256": "77300a4bb5ce75e7996ba75deb7616f8fb87dfe4b7343d43f3bb0f3bfe45e645",
+      "text": "How much do your services cost?"
+    },
+    {
+      "key": "sections.5.answer",
+      "action": "REWRITE",
+      "sha256": "a433bce9586deacf34fef2f991a78ee97e5c5eeef4ec57c4d2ffbb793264469a",
+      "text": "We do not publish fixed prices. Every project is different, so we review what you need and prepare a custom quote. You can request a custom quote or a free consultation through the contact form, or message us on WhatsApp. Tell us about your business."
+    },
+    {
+      "key": "cta.text",
+      "action": "REWRITE",
+      "sha256": "f7e461f5625555fcadf654706ee1dfb5005385f17d5a28394cc56ec70978ade1",
+      "text": "Request a Custom Quote"
+    },
+    {
+      "key": "hero.support",
+      "action": "NEW",
+      "sha256": "5780f974a235c4a2c51f551712dcc75bdc505a6e2bcab17b3975c68f561bdaad",
+      "text": "Digital services only. Our team works completely remotely from India, with a Saudi-based representative in Al Khobar."
+    },
+    {
+      "key": "hero.chips",
+      "action": "NEW",
+      "sha256": "79dfbb55b71ee852092e6dc657d048bd481152cc6d1b8ff85de0ab953b36b256",
+      "text": "Digital services only\nRemote team in India\nSaudi-based representative in Al Khobar"
+    },
+    {
+      "key": "cta.secondary.text",
+      "action": "NEW",
+      "sha256": "3bf7d686ac798ffd9ed38d16f79e0142c66c7a6d7e99860e6a6b80a012e32a70",
+      "text": "Request a Free Consultation"
+    },
+    {
+      "key": "cta.whatsapp.text",
+      "action": "NEW",
+      "sha256": "4094ce516d09008ec5d4e96a4bbde6d0b1aa7784dbcd26f16265ae8ee63e8175",
+      "text": "Message us on WhatsApp"
+    },
+    {
+      "key": "categories.title",
+      "action": "NEW",
+      "sha256": "ed024882f2411d8d1493c6360e6062ad401bd50e737cd1c0b33c2dccb74a37c8",
+      "text": "Four ways we help your business grow"
+    },
+    {
+      "key": "categories.intro",
+      "action": "NEW",
+      "sha256": "0076c57f22ab66bc4b7385d4914a804954e1702e0bb21c417f0ef2086500b137",
+      "text": "Choose one service or combine them."
+    },
+    {
+      "key": "cat.1.title",
+      "action": "NEW",
+      "sha256": "f10a0288e8076f09a59f2b62abe1e2873f1bc23f494752e0bae7fa86d541b2a0",
+      "text": "Website & Software Development"
+    },
+    {
+      "key": "cat.1.positioning",
+      "action": "NEW",
+      "sha256": "7a5193070ad82b3962506dc6fbfbb09f6c77bfb171e2befa8f5c754a4400c7d1",
+      "text": "Website development and digital business systems that help companies establish and improve their online operations."
+    },
+    {
+      "key": "cat.1.items",
+      "action": "NEW",
+      "sha256": "93e709a50d83f90c86f2eee4c230edc23f728e4cbcbe4b7832bf18476e4754d3",
+      "text": "Business websites | Company websites that present your business online.\nLanding pages | Focused pages built around a single offer or campaign.\nE-commerce websites | Online stores for listing and selling products.\nCustom software | Software built around a specific business process.\nBasic business automation | Support with automating straightforward, repetitive business tasks.\nBasic CRM setup | Setup of a basic CRM to organise customer information."
+    },
+    {
+      "key": "cat.2.title",
+      "action": "NEW",
+      "sha256": "85e5da2d0a764b308cecf0a9ad486f85b622671fc9b1ed7e3844207d2d7006ca",
+      "text": "SEO & Digital Growth"
+    },
+    {
+      "key": "cat.2.positioning",
+      "action": "NEW",
+      "sha256": "c70f1e2176c3b41e25048697723fd2b1cb6409190197782638a1ecfd58eb6e10",
+      "text": "Helping Saudi businesses improve search visibility, organic discovery and digital presence."
+    },
+    {
+      "key": "cat.2.items",
+      "action": "NEW",
+      "sha256": "db47ea184801708d9e80af22a8a256953ad2cf7bc25f7f3209093ad69ce07411",
+      "text": "SEO services | A structured approach to being found in search.\nTechnical SEO | Helping search engines crawl, index and read your site.\nOn-page SEO | Titles, headings and content organised around what each page offers.\nLocal SEO | Visibility in local search, where your business is eligible.\nAEO | Content structured so that answer engines can find and quote it.\nAI visibility | Helping AI assistants reach and understand your pages."
+    },
+    {
+      "key": "cat.3.title",
+      "action": "NEW",
+      "sha256": "b231fd277699b81f0f7a23543cb57ae2f1b104dac04c3cc0c1e084a142b222da",
+      "text": "Performance Marketing & Lead Generation"
+    },
+    {
+      "key": "cat.3.positioning",
+      "action": "NEW",
+      "sha256": "b6dfeb64280082ac572cd6384126186cc3c67e3abdb57072a0f2b9ab6ede8729",
+      "text": "Helping businesses attract relevant prospects and improve marketing performance."
+    },
+    {
+      "key": "cat.3.items",
+      "action": "NEW",
+      "sha256": "2764e625ab365205a81b969228a6183d0644688b7939d29ed7d954dcfc1b854d",
+      "text": "Google Ads | Campaigns on Google to reach people searching for what you offer.\nMeta Ads | Facebook and Instagram campaigns to reach your audience.\nB2B lead generation | Lead-generation support for businesses selling to other businesses.\nConversion tracking | Measurement set up to show which actions follow an ad click.\nGA4, GTM and Pixel setup | Google Analytics 4, Google Tag Manager and ad pixels set up for your site."
+    },
+    {
+      "key": "cat.4.title",
+      "action": "NEW",
+      "sha256": "aa731d290941d5598722632409333fabdbe1b217471411cb211805849d00b335",
+      "text": "Creative & Branding Solutions"
+    },
+    {
+      "key": "cat.4.positioning",
+      "action": "NEW",
+      "sha256": "7f52b7d3dc087e14d164baa04183a4713bc43227f92a669fd40727a5ba77aa41",
+      "text": "Digital design and branding solutions that help businesses present a consistent identity across digital channels."
+    },
+    {
+      "key": "cat.4.items",
+      "action": "NEW",
+      "sha256": "56afc8d8fd94824e19f89670a5ba80772a02d16c25e6b6d78d3b5c1e0eb9018e",
+      "text": "Digital designing | Digital designs created as files for use on screens.\nLogo, brand identity and guidelines | A logo, the colours and typography that go with it, and a guide to using them.\nDigital brochures, catalogues and presentations | Brochures, catalogues and corporate presentations designed as digital files.\nRestaurant menu design — digital design only | Menu layouts designed as digital files.\nStatic 3D-style menu design | Still 3D-style visuals for menus. Not interactive 3D.\nQR code generation | QR codes that link to a menu URL or PDF that you host."
+    },
+    {
+      "key": "cat.4.links",
+      "action": "NEW",
+      "sha256": "70ca0482d479e25c83bf7768a73e598b1e64854d49f72de3bb8651be3ac775b5",
+      "text": "SFDA menu labelling guide | /sa/en/sfda-menu-labelling"
+    },
+    {
+      "key": "trust.title",
+      "action": "NEW",
+      "sha256": "3ec9447a8a961f4dbbf39d87dad759778d77ea2bc7dfc2874637e3f89012fb6b",
+      "text": "How we work with businesses across Saudi Arabia"
+    },
+    {
+      "key": "trust.items",
+      "action": "NEW",
+      "sha256": "d00eb572bb033d1c3a7c35ae97e118a6bc50b52e576bf7f6cd7cc8597d895f8f",
+      "text": "Digital services only | Pride Hire provides digital services only in Saudi Arabia. We do not provide printing, physical products, hardware, installation or physical delivery.\nA remote team in India | Pride Hire is an Indian digital agency. Our team works completely remotely from India and serves businesses across Saudi Arabia.\nA Saudi-based representative in Al Khobar | We have a Saudi-based representative in Al Khobar. In-person meetings are available in Al Khobar only."
+    },
+    {
+      "key": "faq.title",
+      "action": "NEW",
+      "addedIn": "CP6",
+      "sha256": "e956a9404b467e6b372e082d28cb9d4710af764c2fa5e56a415211e12166be0e",
+      "text": "Frequently asked questions"
+    },
+    {
+      "key": "closing.title",
+      "action": "NEW",
+      "sha256": "6a09f1a9f79da319486f16a91f2d01e907c7371cdcba9d3c4cadb38d80657a4c",
+      "text": "Tell us what you need."
+    }
+  ]
+}

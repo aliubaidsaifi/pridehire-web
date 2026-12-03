@@ -19,18 +19,7 @@
       "kind": "heading",
       "maxChars": 60,
       "en": {
-        "text": "Guides for Businesses in Khobar, Dammam | Pride Hire",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.732Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "أدلة للشركات في الخبر والدمام | Pride Hire",
+        "text": "Guides for Saudi Businesses | Pride Hire",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -38,7 +27,44 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Guides for Businesses in Khobar, Dammam | Pride Hire",
+            "replacedAt": "2026-11-30T19:09:48.493Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.732Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "أدلة للشركات السعودية | Pride Hire",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "أدلة للشركات في الخبر والدمام | Pride Hire",
+            "replacedAt": "2026-11-30T19:09:48.493Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "meta.description": {
@@ -47,18 +73,7 @@
       "kind": "text",
       "maxChars": 160,
       "en": {
-        "text": "Plain-language guides from Pride Hire for businesses and restaurants in Khobar, Dammam and Dhahran.",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.733Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "أدلة مبسطة من Pride Hire للشركات والمطاعم في الخبر والدمام والظهران.",
+        "text": "Plain-language guides from Pride Hire for businesses and restaurants in Saudi Arabia.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -66,7 +81,44 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Plain-language guides from Pride Hire for businesses and restaurants in Khobar, Dammam and Dhahran.",
+            "replacedAt": "2026-11-30T19:09:48.493Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.733Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "أدلة مبسطة من Pride Hire للشركات والمطاعم في المملكة العربية السعودية.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "أدلة مبسطة من Pride Hire للشركات والمطاعم في الخبر والدمام والظهران.",
+            "replacedAt": "2026-11-30T19:09:48.493Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "h1": {
@@ -74,18 +126,7 @@
       "required": true,
       "kind": "heading",
       "en": {
-        "text": "Guides for businesses and restaurants in Khobar, Dammam and Dhahran",
-        "reviewStatus": "approved",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.733Z",
-        "reviewerNote": null,
-        "sources": [],
-        "history": []
-      },
-      "ar": {
-        "text": "أدلة للشركات والمطاعم في الخبر والدمام والظهران",
+        "text": "Guides for businesses and restaurants in Saudi Arabia",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -93,7 +134,44 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Guides for businesses and restaurants in Khobar, Dammam and Dhahran",
+            "replacedAt": "2026-11-30T19:09:48.493Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.733Z"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "text": "أدلة للشركات والمطاعم في المملكة العربية السعودية",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "text": "أدلة للشركات والمطاعم في الخبر والدمام والظهران",
+            "replacedAt": "2026-11-30T19:09:48.493Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "answer": {
@@ -101,18 +179,31 @@
       "required": true,
       "kind": "answer",
       "en": {
-        "text": "Plain-language guides from Pride Hire for businesses and restaurants in Al Khobar, Dammam and Dhahran.",
-        "reviewStatus": "approved",
+        "text": "Plain-language guides from Pride Hire for businesses and restaurants in Saudi Arabia.",
+        "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.733Z",
+        "approvedBy": null,
+        "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Plain-language guides from Pride Hire for businesses and restaurants in Al Khobar, Dammam and Dhahran.",
+            "replacedAt": "2026-11-30T19:09:48.493Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.733Z"
+            }
+          }
+        ]
       },
       "ar": {
-        "text": "أدلة مبسطة من Pride Hire للشركات والمطاعم في الخبر والدمام والظهران.",
+        "text": "أدلة مبسطة من Pride Hire للشركات والمطاعم في المملكة العربية السعودية.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -120,7 +211,20 @@
         "approvedAt": null,
         "reviewerNote": "OWNER: confirm the second sentence is true of EVERY listed guide (it is true of the SFDA guide). Remove it otherwise.",
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "أدلة مبسطة من Pride Hire للشركات والمطاعم في الخبر والدمام والظهران.",
+            "replacedAt": "2026-11-30T19:09:48.493Z",
+            "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "cta.text": {

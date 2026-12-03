@@ -1,0 +1,67 @@
+#!/usr/bin/env node
+/**
+ * Browser audit of EVERY public page route in a running build, at 1440 and 390 px (headless Edge, DevTools protocol). Read-only.
+ *   node scripts/test-browser-audit.js --url=http://localhost:3134 [--only=/lp,/nz]
+ * Routes: every URL in /sitemap.xml, plus the six paid landing pages /lp/<slug> (not in the sitemap, noindex) and a deliberately missing URL (the 404 page).
+ * Per route and width: the page loads (200; 404 for the missing URL), no console error or uncaught exception, no failed network request, no horizontal overflow,
+ * exactly one <h1> (not on the 404 page), and axe-core with the WCAG 2.0/2.1 A and AA rules reports no violation (page scrolled first so reveal animations settle;
+ * the cookie banner is left as a visitor sees it). Needs axe-core (present in node_modules as a transitive dependency).
+ * Not covered by this script: the API routes (/api/*), /robots.txt, /sitemap.xml, /llms.txt, /llms-full.txt (checked by test-release-candidate.js and test-seo-audit.js).
+ */
+const { spawn } = require('child_process');
+const fs = require('fs');
+const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http://localhost:3134').slice(6));
+const ONLY = ((process.argv.find((a) => a.startsWith('--only=')) || '').slice(7) || '').split(',').filter(Boolean);
+const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
+const LP = ['website-development', 'graphic-design', 'business-automation', 'meta-ads', 'google-ads', 'seo'];
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+(async () => {
+  const sm = await (await fetch(BASE + '/sitemap.xml')).text();
+  let routes = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace('https://www.pridehire.com', '') || '/');
+  routes = [...new Set([...routes, ...LP.map((s) => `/lp/${s}`), '/this-page-does-not-exist'])];
+  if (ONLY.length) routes = routes.filter((r) => ONLY.some((o) => r.startsWith(o)));
+  const proc = spawn(EDGE, ['--headless=new', '--disable-gpu', '--remote-debugging-port=9779', '--user-data-dir=' + process.env.TEMP + '/edge-browser-audit', 'about:blank'], { stdio: 'ignore' });
+  let targets; for (let i = 0; i < 40; i++) { try { targets = await (await fetch('http://127.0.0.1:9779/json/list')).json(); if (targets.length) break; } catch (e) {} await sleep(500); }
+  const ws = new WebSocket(targets.find((t) => t.type === 'page').webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
+  let id = 0; const pend = {}; let msgs = []; let mainStatus = 0; let mainUrl = ''; const reqUrl = {}; let known = 0; const KNOWN = /googletagmanager\.com\/gtag\/js\?id=G-4H8T26M1B9/; // known, owner-pending: the direct GA4 tag for a stream that returns 404 (tracker section 28, GA4); reported, not hidden
+  ws.onmessage = (m) => {
+    const d = JSON.parse(m.data);
+    if (d.id && pend[d.id]) { pend[d.id](d); delete pend[d.id]; return; }
+    if (d.method === 'Runtime.consoleAPICalled' && d.params.type === 'error') msgs.push('console.error: ' + d.params.args.map((a) => a.value || a.description || '').join(' ').slice(0, 140));
+    else if (d.method === 'Runtime.exceptionThrown') msgs.push('exception: ' + ((d.params.exceptionDetails.exception && d.params.exceptionDetails.exception.description) || d.params.exceptionDetails.text).slice(0, 140));
+    else if (d.method === 'Network.responseReceived') { const r = d.params.response; if (d.params.type === 'Document' && r.url === mainUrl) mainStatus = r.status; else if (r.status >= 400) msgs.push(`HTTP ${r.status} ${r.url.slice(0, 100)}`); }
+    else if (d.method === 'Network.requestWillBeSent') reqUrl[d.params.requestId] = d.params.request.url;
+    else if (d.method === 'Network.loadingFailed' && !d.params.canceled) { const u = reqUrl[d.params.requestId] || ''; if (KNOWN.test(u)) known++; else msgs.push('request failed: ' + (d.params.errorText || '') + ' ' + u.slice(0, 100)); }
+  };
+  const send = (method, params = {}) => new Promise((r) => { const i = ++id; pend[i] = r; ws.send(JSON.stringify({ id: i, method, params })); });
+  const ev = async (e) => (await send('Runtime.evaluate', { expression: e, returnByValue: true, awaitPromise: true })).result.result.value;
+  await send('Page.enable'); await send('Runtime.enable'); await send('Network.enable');
+  let problems = 0, loads = 0; const perRoute = {};
+  for (const w of [1440, 390]) {
+    await send('Emulation.setDeviceMetricsOverride', { width: w, height: 900, deviceScaleFactor: 1, mobile: w < 700 });
+    for (const u of routes) {
+      msgs = []; mainStatus = 0; mainUrl = BASE + u;
+      await send('Page.navigate', { url: BASE + u }); await sleep(2200);
+      await ev("(async()=>{for(let y=0;y<document.body.scrollHeight;y+=600){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,90))}window.scrollTo(0,0);await new Promise(r=>setTimeout(r,1200));return 1})()");
+      const is404 = u === '/this-page-does-not-exist';
+      const info = JSON.parse(await ev('JSON.stringify({sw:document.documentElement.scrollWidth,iw:window.innerWidth,h1:document.querySelectorAll("h1").length})'));
+      await ev(AXE);
+      const ax = JSON.parse(await ev("axe.run(document,{runOnly:['wcag2a','wcag2aa','wcag21aa']}).then(r=>JSON.stringify(r.violations.map(v=>v.id+' x'+v.nodes.length)))"));
+      const bad = [];
+      if (is404 ? mainStatus !== 404 : mainStatus !== 200) bad.push(`status ${mainStatus}`);
+      if (info.sw > info.iw + 1) bad.push(`horizontal overflow ${info.sw}>${info.iw}`);
+      if (!is404 && info.h1 !== 1) bad.push(`${info.h1} h1`);
+      if (ax.length) bad.push('axe: ' + ax.join(', '));
+      const cons = [...new Set(msgs.filter((x) => !(is404 && /HTTP 404/.test(x))))];
+      bad.push(...cons);
+      loads++; perRoute[u] = (perRoute[u] || 0) + 1;
+      if (bad.length) { problems++; console.log(`FAIL  ${w}px ${u}: ${bad.join(' | ')}`); }
+    }
+  }
+  ws.close(); proc.kill();
+  if (known) console.log(`
+INFO  ${known} blocked request(s) to the direct GA4 tag for the dead Measurement ID G-4H8T26M1B9 (HTTP 404 answer, blocked by the browser): known owner-pending GA4 correction, not counted as a failure`);
+  console.log(`\n${routes.length} routes x 2 widths = ${loads} page loads (${routes.filter((r) => r.startsWith('/sa/')).length} Saudi, ${routes.filter((r) => r.startsWith('/nz/')).length} NZ, ${routes.filter((r) => r.startsWith('/lp/')).length} landing, ${routes.filter((r) => !/^\/(sa|nz|lp)\//.test(r)).length} India/global/other incl. 404); ${problems ? problems + ' load(s) with problems' : 'no problems'}`);
+  process.exit(problems ? 1 : 0);
+})().catch((e) => { console.error('ERR', e); process.exit(1); });

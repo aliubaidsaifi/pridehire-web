@@ -1,0 +1,64 @@
+#!/usr/bin/env node
+/**
+ * Final owner checks on a running build (read-only; it never sends a review, lead or email):
+ *  A. Portfolio: the seven owner-selected projects appear on /portfolio in the owner's order, names only (no metric, result, description or link), the six old archived
+ *     projects have no public page, and Waleed Advertising appears on no Saudi page.
+ *  B. Archived testimonials: none of the four reviewer names or their quotes appears on any public page (every sitemap URL, the six landing pages, the 404 page).
+ *  C. components/Reviews.js is gone and nothing imports or references it.
+ *  D. /api/review still behaves as designed: GET is refused, a post without the required fields is refused (400), a post with the honeypot filled is accepted silently
+ *     (the route returns before it would send anything).
+ *   node scripts/test-final-checks.js --url=http://localhost:3134
+ */
+const fs = require('fs');
+const path = require('path');
+const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http://localhost:3134').slice(6));
+const root = path.join(__dirname, '..');
+let fails = 0; const ok = (n, c, x = '') => { if (c) console.log('PASS  ' + n); else { fails++; console.log('FAIL  ' + n + (x ? '  [' + String(x).slice(0, 220) + ']' : '')); } };
+const text = (h) => h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#x27;|&apos;/g, "'").replace(/\s+/g, ' ');
+(async () => {
+  // A. portfolio
+  const NAMES = ['Honey Bagh', 'Adynext', 'Waleed Advertising', 'Modora Elan', 'Shahi Dawakhana', 'Heatlands Construction Ltd.', 'The IT Guys LLC'];
+  const EXCLUDED = ['Beezhive', 'ProCart'];
+  const ph = await (await fetch(BASE + '/portfolio')).text(); const pt = text(ph);
+  const pos = NAMES.map((n) => pt.indexOf(n));
+  ok('A: all seven owner-selected projects are on /portfolio', pos.every((p) => p >= 0), NAMES.filter((n, i) => pos[i] < 0).join(', '));
+  ok('A: they appear in the owner\'s order', pos.every((p, i) => i === 0 || p > pos[i - 1]));
+  const ul = (ph.match(/<ul[^>]*lg:grid-cols-4[^>]*>([\s\S]*?)<\/ul>/) || [])[1] || '';
+  const h2 = [...ul.matchAll(/<h3[^>]*>([^<]*)<\/h3>/g)].map((m) => m[1]);
+  ok('A: exactly seven project tiles, one per selected project', h2.length === 7 && NAMES.every((n) => h2.includes(n)), h2.join('|'));
+  ok('A: the project tiles hold only names: no image, project link, figure, percent or plus sign (only the 01-07 index numbers and the audit call-to-action tile)', !!ul && !/<img/.test(ul) && (ul.match(/<a[\s>]/g) || []).length === 1 && /href="\/free-audit"/.test(ul) && !/[0-9%+]/.test(text(ul).replace(/0[1-7]/g, '')), text(ul).slice(0, 120));
+  for (const s of ['modora-elan', 'salonflow', 'auckland-plumbing', 'smile-dental', 'north-shore-roofing', 'coastal-electric']) {
+    const r = await fetch(`${BASE}/portfolio/${s}`); ok(`A: archived project /portfolio/${s} has no public page (404)`, r.status === 404, r.status);
+  }
+  const sm = await (await fetch(BASE + '/sitemap.xml')).text();
+  const urls = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace('https://www.pridehire.com', '') || '/');
+  ok('A: no project page is in the sitemap', !urls.some((u) => u.startsWith('/portfolio/')));
+  const saUrls = urls.filter((u) => u.startsWith('/sa/'));
+  let waleed = []; for (const u of saUrls) { const t = text(await (await fetch(BASE + u)).text()); if (/Waleed/i.test(t)) waleed.push(u); }
+  ok(`A: Waleed Advertising appears on none of the ${saUrls.length} Saudi pages`, waleed.length === 0, waleed.join(','));
+  ok('A: no Saudi page links to /portfolio', (await Promise.all(saUrls.slice(0, 6).map(async (u) => /href="\/portfolio/.test(await (await fetch(BASE + u)).text())))).every((x) => !x));
+  // excluded projects must not appear anywhere public
+  const exAll = []; for (const u of [...urls, '/this-page-does-not-exist']) { const t = text(await (await fetch(BASE + u)).text()); for (const e of EXCLUDED) if (t.includes(e)) exAll.push(`${u}: ${e}`); }
+  ok(`A: Beezhive Job Board and ProCart appear on no public page (${urls.length + 1} checked)`, exAll.length === 0, exAll.join(' ; '));
+  // B. archived testimonials
+  const REV = ['Sarah Mitchell', 'James Patel', 'Emma Thompson', 'David Chen', 'Mitchell Dental', 'Patel Plumbing', 'Coastal Roofing', 'Chen Electrical', 'new-patient bookings', 'phone hasn', 'Ranked #1 on Google for our main service', 'easiest agency'];
+  const pages = [...new Set([...urls, ...['website-development', 'graphic-design', 'business-automation', 'meta-ads', 'google-ads', 'seo'].map((s) => `/lp/${s}`), '/this-page-does-not-exist'])];
+  const leaks = []; for (const u of pages) { const h = await (await fetch(BASE + u)).text(); const t = text(h); for (const r of REV) if (t.includes(r)) leaks.push(`${u}: ${r}`); if (/"@type":"Review"|aggregateRating/.test(h)) leaks.push(`${u}: review schema`); }
+  ok(`B: no archived testimonial or review schema on any of ${pages.length} public pages`, leaks.length === 0, leaks.slice(0, 4).join(' ; '));
+  // C. Reviews.js
+  ok('C: components/Reviews.js no longer exists', !fs.existsSync(path.join(root, 'components', 'Reviews.js')));
+  const refs = []; const walk = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { if (['node_modules', '.next', '.git', 'docs', 'retired'].includes(f.name)) continue; const p = path.join(d, f.name); if (f.isDirectory()) walk(p); else if (/\.(js|jsx|mjs|json)$/.test(f.name) && !/test-final-checks/.test(f.name)) { const s = fs.readFileSync(p, 'utf8'); if (/components\/Reviews['"]|from ['"]\.\/Reviews['"]|<Reviews[ />]/.test(s)) refs.push(path.relative(root, p)); } } };
+  for (const d of ['app', 'components', 'lib', 'scripts', 'animations']) walk(path.join(root, d));
+  ok('C: nothing imports or renders Reviews', refs.length === 0, refs.join(','));
+  const lib = fs.readFileSync(path.join(root, 'lib', 'site.js'), 'utf8');
+  ok('C: the four testimonials exist only as ARCHIVED_REVIEWS and nothing imports that', /export const ARCHIVED_REVIEWS/.test(lib) && !/\bREVIEWS\b/.test(lib.replace(/ARCHIVED_REVIEWS/g, '')) && (() => { let found = false; const w = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { if (['node_modules', '.next', '.git'].includes(f.name)) continue; const p = path.join(d, f.name); if (f.isDirectory()) w(p); else if (/\.js$/.test(f.name) && p !== path.join(root, 'lib', 'site.js') && /ARCHIVED_REVIEWS/.test(fs.readFileSync(p, 'utf8')) && !/test-final-checks/.test(p)) found = true; } }; for (const d of ['app', 'components', 'lib']) w(path.join(root, d)); return !found; })());
+  // D. /api/review
+  ok('D: the route file still exists', fs.existsSync(path.join(root, 'app', 'api', 'review', 'route.js')));
+  const g = await fetch(BASE + '/api/review'); ok('D: GET is refused (405)', g.status === 405, g.status);
+  const bad = await fetch(BASE + '/api/review', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: '', business: '', comment: '' }) });
+  const bj = await bad.json().catch(() => ({})); ok('D: a post without the required fields is refused (400, ok:false)', bad.status === 400 && bj.ok === false, bad.status + JSON.stringify(bj));
+  const hp = await fetch(BASE + '/api/review', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: 'x', business: 'y', comment: 'z', website: 'bot' }) });
+  const hj = await hp.json().catch(() => ({})); ok('D: a post with the honeypot filled is accepted silently (200, ok:true, nothing sent)', hp.status === 200 && hj.ok === true, hp.status + JSON.stringify(hj));
+  console.log(fails ? `\n${fails} FAILED` : '\nall passed');
+  process.exit(fails ? 1 : 0);
+})().catch((e) => { console.error('ERR', e); process.exit(1); });

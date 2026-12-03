@@ -1,15 +1,15 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { SITE } from '@/lib/site';
+import { ORG } from '@/lib/markets';
 
 export default function Logo({ href = '/', className = '' }) {
   return (
-    <Link href={href} aria-label={`${SITE.name} home`} className={`group inline-flex items-center gap-2.5 ${className}`}>
+    <Link href={href} aria-label={`${ORG.name} home`} className={`group inline-flex items-center gap-2.5 ${className}`}>
       {/* Your logo image */}
       <span className="relative block h-10 w-10 shrink-0">
         <Image
           src="/logo.png"
-          alt={SITE.name}
+          alt=""
           fill
           priority
           sizes="40px"

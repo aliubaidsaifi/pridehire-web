@@ -29,7 +29,7 @@ export async function POST(request) {
           <p><b>Name:</b> ${esc(name)}<br/><b>Business:</b> ${esc(business)}<br/><b>Role:</b> ${esc(role) || '—'}</p>
           <p><b>Review:</b><br/>${esc(comment)}</p>
           <hr style="border:none;border-top:1px solid #eee;margin:16px 0"/>
-          <p style="color:#6b7280">To publish: add this to the REVIEWS array in lib/site.js, then redeploy.</p>
+          <p style="color:#6b7280">To publish: verify the review and the reviewer's permission first, then add it to the reviews data in lib/site.js and redeploy (no page currently shows reviews).</p>
         </div>`,
       }),
     });

@@ -1,4 +1,13 @@
 /** @type {import('tailwindcss').Config} */
+
+// Colour backed by a CSS variable holding an RGB triplet ("238 106 82"). Function form (not an '<alpha-value>' string) so that opacity
+// modifiers (bg-accent/15) AND theme(colors.accent/25%) inside arbitrary values keep working exactly as they did with a hex colour.
+const cssVarColor = (name) => ({ opacityVariable, opacityValue }) => {
+  if (opacityValue !== undefined) return `rgb(var(${name}) / ${opacityValue})`;
+  if (opacityVariable !== undefined) return `rgb(var(${name}) / var(${opacityVariable}, 1))`;
+  return `rgb(var(${name}))`;
+};
+
 module.exports = {
   content: ['./app/**/*.{js,jsx}', './components/**/*.{js,jsx}', './animations/**/*.{js,jsx}', './lib/**/*.{js,jsx}'],
   theme: {
@@ -9,8 +18,8 @@ module.exports = {
         line: '#EAEAEA',
         canvas: '#FFFFFF',
         paper: '#F6F6F6',
-        brand: { violet: '#0A0A0B', indigo: '#26262A', glow: '#A1A1AA' },
-        accent: { DEFAULT: '#EE6A52', dark: '#E4573C', soft: '#FDEEEA' },
+        brand: { violet: '#0A0A0B', indigo: '#26262A', glow: '#A1A1AA', coral: '#EA7268', teal: '#17AFB5', 'teal-ink': '#0B7F86', blue: '#527DAE', 'blue-ink': '#3E6A9C', purple: '#8880AF', 'purple-ink': '#6F5E94' }, // logo colours (decoration) + accessible '-ink' variants for text on white
+        accent: { DEFAULT: cssVarColor('--accent'), dark: cssVarColor('--accent-dark'), soft: cssVarColor('--accent-soft'), ink: cssVarColor('--accent-ink'), 'ink-dark': cssVarColor('--accent-ink-dark') }, // values come from CSS variables: coral by default (globals.css :root), Saudi overrides in .sa-brand
       },
       fontFamily: {
         display: ['var(--font-display)', 'system-ui', 'sans-serif'],

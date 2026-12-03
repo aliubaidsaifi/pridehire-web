@@ -14,7 +14,6 @@ export default function PortfolioPage() {
           <h1 className="mx-auto mt-5 max-w-4xl font-display text-6xl font-semibold leading-[0.98] tracking-tightest text-ink sm:text-8xl lg:text-[7rem]">
             Our projects
           </h1>
-          ...
           <p className="mx-auto mt-6 max-w-xl text-pretty text-center text-lg leading-relaxed text-muted">
             We help bring ideas to life and create digital products that work.
           </p>

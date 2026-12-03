@@ -3,6 +3,7 @@
  *   node scripts/content-import.js <pageId> <file.csv> --reviewer "Name"        (page sheet)
  *   node scripts/content-import.js --glossary <file.csv> --reviewer "Name"       (glossary sheet)
  * Page sheet: OK -> status reviewed; EDIT/REWRITE -> Arabic text replaced (old text kept in history), status reviewed.
+ * On a page with a truthy arStale the WHOLE sheet is refused (exit 3, before any change) if any row is OK, or EDIT/REWRITE with Arabic identical to the current Arabic.
  * This script NEVER sets "approved" — only the owner can (scripts/content-approve.js).
  */
 const fs = require('node:fs');
@@ -35,6 +36,19 @@ const rows = parseCsv(fs.readFileSync(file, 'utf8'));
 const head = rows[0].map((h) => h.trim());
 const col = (name) => head.findIndex((h) => h.toLowerCase().startsWith(name));
 const iKey = col('key'), iVerdict = col('verdict'), iFix = col('corrected'), iNote = col('comment');
+// arStale guard: every row is checked against the page as loaded, BEFORE any mutation. One prohibited row refuses the whole sheet.
+const norm = (s) => String(s == null ? '' : s).normalize('NFC').replace(/\s+/g, ' ').trim();
+if (page.arStale) {
+  const bad = [];
+  for (const r of rows.slice(1)) {
+    const f = page.fields[r[iKey]];
+    const verdict = (r[iVerdict] || '').trim().toUpperCase();
+    if (!f || !f.ar || !verdict) continue;
+    if (verdict === 'OK') bad.push(`${r[iKey]}: OK is not accepted on stale Arabic`);
+    else if ((verdict === 'EDIT' || verdict === 'REWRITE') && norm(r[iFix]) && norm(r[iFix]) === norm(f.ar.text)) bad.push(`${r[iKey]}: ${verdict} text is identical to the current Arabic`);
+  }
+  if (bad.length) { console.error(`REFUSED: page "${id}" has stale Arabic (${typeof page.arStale === 'string' ? page.arStale : 'arStale'}):\n  ${bad.join('\n  ')}\nNothing was changed. Submit genuinely corrected Arabic.`); process.exit(3); }
+}
 let ok = 0, edited = 0, skipped = 0;
 for (const r of rows.slice(1)) {
   const f = page.fields[r[iKey]];

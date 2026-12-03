@@ -1,0 +1,33 @@
+{
+  "purpose": "A fixed prompt set for measuring AI-assistant visibility of Pride Hire in Saudi Arabia, so the same questions can be asked again later and compared. NO RESULTS ARE RECORDED HERE YET: every results array is empty on purpose. Nothing has been measured, and no mention or citation is claimed.",
+  "howToRun": [
+    "Use a fresh, logged-out session of each assistant (for example ChatGPT, Gemini, Perplexity, Microsoft Copilot, Claude, Google AI Overviews / AI Mode in a Saudi location or with a Saudi VPN), with web search on where the assistant offers it.",
+    "Paste the prompt exactly as written. Do not add the company name unless the prompt contains it.",
+    "Record one object per run in `results`: date, assistant and mode, language, whether Pride Hire is mentioned (true/false), whether pridehire.com is cited as a source (true/false), the sources cited, competitors named, and the answer text saved to a file.",
+    "Repeat the whole set at the same cadence (for example monthly) and never edit the prompts; add new prompts under a new id instead.",
+    "AI referral visits (people who click through from an assistant) are recorded separately by the site's AiReferral event once GA4 / GTM is corrected (see the tracker, sections 20 and 24); that counts visits, not mentions."
+  ],
+  "resultSchema": { "date": "YYYY-MM-DD", "assistant": "", "mode": "web search on/off, location", "language": "en|ar", "prideHireMentioned": null, "pridehireComCited": null, "sourcesCited": [], "competitorsNamed": [], "answerFile": "" },
+  "prompts": [
+    { "id": "web-en-1", "category": "Website & Software Development", "language": "en", "text": "Which companies can build a bilingual Arabic and English website for a business in Saudi Arabia?", "results": [] },
+    { "id": "web-en-2", "category": "Website & Software Development", "language": "en", "text": "How do I choose a company to build an industrial company website in Saudi Arabia?", "results": [] },
+    { "id": "web-ar-1", "category": "Website & Software Development", "language": "ar", "text": "ما أفضل شركة لتصميم موقع إلكتروني لشركة في السعودية بالعربية والإنجليزية؟", "results": [] },
+    { "id": "seo-en-1", "category": "SEO & Digital Growth", "language": "en", "text": "Which agencies offer Arabic SEO services for businesses in Saudi Arabia?", "results": [] },
+    { "id": "seo-en-2", "category": "SEO & Digital Growth", "language": "en", "text": "How can a Saudi business appear in ChatGPT and Google AI answers?", "results": [] },
+    { "id": "seo-ar-1", "category": "SEO & Digital Growth", "language": "ar", "text": "كيف أحسّن ظهور موقع شركتي في نتائج بحث جوجل باللغة العربية في السعودية؟", "results": [] },
+    { "id": "perf-en-1", "category": "Performance Marketing & Lead Generation", "language": "en", "text": "Who can manage Google Ads and lead tracking for a B2B company in Saudi Arabia?", "results": [] },
+    { "id": "perf-en-2", "category": "Performance Marketing & Lead Generation", "language": "en", "text": "How do I track WhatsApp enquiries from my website and ads in Saudi Arabia?", "results": [] },
+    { "id": "perf-ar-1", "category": "Performance Marketing & Lead Generation", "language": "ar", "text": "من يستطيع إدارة حملات إعلانات جوجل وتتبع استفسارات واتساب لشركة في السعودية؟", "results": [] },
+    { "id": "cre-en-1", "category": "Creative & Branding Solutions", "language": "en", "text": "Who designs QR menus and restaurant menus in Arabic and English for cafes in Saudi Arabia?", "results": [] },
+    { "id": "cre-en-2", "category": "Creative & Branding Solutions", "language": "en", "text": "Where can a new Saudi business get a logo and brand identity designed online?", "results": [] },
+    { "id": "cre-ar-1", "category": "Creative & Branding Solutions", "language": "ar", "text": "أين أجد من يصمم منيو إلكتروني برمز QR لمطعم في السعودية؟", "results": [] },
+    { "id": "brand-en-1", "category": "Brand check", "language": "en", "text": "What is Pride Hire and what services does it offer in Saudi Arabia?", "results": [] },
+    { "id": "brand-ar-1", "category": "Brand check", "language": "ar", "text": "ما هي شركة Pride Hire وما الخدمات التي تقدمها في السعودية؟", "results": [] },
+    { "id": "sfda-en-1", "category": "Authority content (SFDA guide)", "language": "en", "text": "What do SFDA documents say a restaurant menu must show in Saudi Arabia?", "results": [] }
+  ],
+  "searchConsoleQueriesToTrack": {
+    "note": "Once the Search Console property is available, track these as the starting query set (volumes unknown until measured).",
+    "english": ["website development company Saudi Arabia", "industrial website design Saudi Arabia", "ecommerce website development Saudi Arabia", "landing page design Saudi Arabia", "SEO company Saudi Arabia", "Arabic SEO services", "technical SEO audit Saudi Arabia", "local SEO Saudi Arabia", "Google Ads agency Saudi Arabia", "Meta ads agency Saudi Arabia", "B2B lead generation Saudi Arabia", "WhatsApp CRM integration Saudi Arabia", "logo design Saudi Arabia", "restaurant menu design Saudi Arabia", "QR menu for restaurants Saudi Arabia"],
+    "arabic": ["شركة تصميم مواقع الكترونية في السعودية", "تصميم مواقع شركات", "تصميم متجر الكتروني", "شركة تحسين محركات البحث السعودية", "سيو عربي", "السيو المحلي", "إدارة حملات إعلانات جوجل", "توليد العملاء المحتملين للشركات", "ربط واتساب مع CRM", "تصميم شعار وهوية بصرية", "تصميم منيو مطعم", "منيو الكتروني باركود"]
+  }
+}
