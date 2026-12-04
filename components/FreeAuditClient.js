@@ -100,14 +100,14 @@ export default function FreeAuditPage({ market = 'global', strings = null }) {
             </Field>
 
             {f.hasWebsite === 'Yes' && (
-              <Field label={S('form.url', 'Website URL')}><input type="text" dir="ltr" value={f.websiteUrl} onChange={u('websiteUrl')} className={inputCls} placeholder={sa ? S('form.url.ph', 'www.yourbusiness.com') : 'www.yourbusiness.co.nz'} /></Field>
+              <Field label={S('form.url', 'Website URL')}><input type="text" dir="ltr" value={f.websiteUrl} onChange={u('websiteUrl')} className={inputCls} placeholder={sa ? S('form.url.ph', 'www.yourbusiness.com') : 'www.yourbusiness.com'} /></Field>
             )}
 
             <Field label={S('form.maps', 'Google Maps link (optional)')}><input type="text" dir="ltr" value={f.mapsLink} onChange={u('mapsLink')} className={inputCls} placeholder={S('form.maps.ph', 'Paste your Google Business link')} /></Field>
 
             <div className="grid gap-5 sm:grid-cols-2">
-              <Field label={S('form.email', 'Email')} req><input type="email" dir="ltr" value={f.email} onChange={u('email')} className={inputCls} placeholder={sa ? S('form.email.ph', 'you@business.com') : 'you@business.co.nz'} /></Field>
-              <Field label={S('form.phone', 'Phone')}><input type="tel" dir="ltr" value={f.phone} onChange={u('phone')} className={inputCls} placeholder={sa ? '+966 ...' : '+64 ...'} /></Field>
+              <Field label={S('form.email', 'Email')} req><input type="email" dir="ltr" value={f.email} onChange={u('email')} className={inputCls} placeholder={sa ? S('form.email.ph', 'you@business.com') : 'you@business.com'} /></Field>
+              <Field label={S('form.phone', 'Phone')}><input type="tel" dir="ltr" value={f.phone} onChange={u('phone')} className={inputCls} placeholder={sa ? '+966 ...' : '+91 ...'} /></Field>
             </div>
 
             <Field label={S('form.service', 'Service required')}>

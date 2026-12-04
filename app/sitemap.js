@@ -1,6 +1,6 @@
-import { SERVICES, LOCAL_PAGES } from '@/lib/site';
+import { SERVICES } from '@/lib/site';
 import { getAllPosts } from '@/lib/blog';
-import { absoluteUrl, getMarket } from '@/lib/markets';
+import { absoluteUrl } from '@/lib/markets';
 import { hreflangFor } from '@/lib/seo';
 import { getLastModifiedInfo } from '@/lib/content-dates';
 import { STATIC_PAGES } from '@/lib/public-pages';
@@ -31,7 +31,6 @@ function entry({ path, priority, freq, market = 'global', locale = 'en', images 
 export default function sitemap() {
   const staticPages = STATIC_PAGES.map((r) => entry(r));
   const servicePages = SERVICES.map((s) => entry({ path: `/services/${s.slug}`, priority: 0.8, freq: 'monthly' }));
-  const nzPages = getMarket('nz').live ? LOCAL_PAGES.map((p) => entry({ path: `/nz/${p.slug}`, priority: 0.4, freq: 'yearly', market: 'nz' })) : [];
   const blogPosts = getAllPosts().map((p) => entry({ path: `/blog/${p.slug}`, priority: 0.6, freq: 'monthly', images: p.image ? [absoluteUrl(p.image)] : undefined }));
   // Gated market pages (content/sa, content/in): only those whose locale is switched live AND whose text is approved. Empty until then.
   const marketPages = liveMarketPages().map((p) => entry({ path: p.path, priority: 0.8, freq: 'monthly', market: p.market, locale: 'en' }));
@@ -46,7 +45,7 @@ export default function sitemap() {
       arPages.push(entry({ path: page.paths.ar, priority: 0.8, freq: 'monthly', market: m, locale: 'ar' }));
     }
   }
-  const all = [...staticPages, ...servicePages, ...blogPosts, ...nzPages, ...marketPages, ...arPages];
+  const all = [...staticPages, ...servicePages, ...blogPosts, ...marketPages, ...arPages];
   // stdout (not console.*, which production builds strip) so a silent gap is visible in the build log
   process.stdout.write(`[sitemap] ${all.length} URLs; lastmod sources: ${JSON.stringify(lastmodSources)}
 `);

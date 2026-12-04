@@ -1,7 +1,7 @@
 import { PROCESS } from '@/lib/site';
 import SectionHeading from '@/components/SectionHeading';
 
-// "Our working process": the four existing steps (Audit, Plan, Build, Grow), same text already used on the New Zealand pages. No timelines or promises added.
+// "Our working process": the four existing steps (Audit, Plan, Build, Grow). No timelines or promises added.
 export default function ProcessSteps() {
   return (
     <section className="ph-section-alt" aria-labelledby="process-title">

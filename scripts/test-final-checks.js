@@ -51,6 +51,18 @@ const text = (h) => h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[
   const pages = [...new Set([...urls, ...['website-development', 'graphic-design', 'business-automation', 'meta-ads', 'google-ads', 'seo'].map((s) => `/lp/${s}`), '/this-page-does-not-exist'])];
   const leaks = []; for (const u of pages) { const h = await (await fetch(BASE + u)).text(); if (/Testimonials|What (our )?clients say|out of 5 stars|\u2605\u2605|"@type":"Review"|aggregateRating/.test(h.replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/g, ''))) leaks.push(u); else if (!u.startsWith('/blog/') && /<blockquote/.test(h)) leaks.push(u); } // quotes are allowed only in blog articles (editorial pull-quotes)
   ok(`B: no testimonial or review markup (quotes, reviewer cards, star ratings, review schema) on any of ${pages.length} public pages`, leaks.length === 0, leaks.slice(0, 4).join(' ; '));
+  // E. no placeholder text in published content, and the unpublished article
+  const holders = []; for (const u of pages) { const t = text(await (await fetch(BASE + u)).text()); if (/\[(your|city)/i.test(t)) holders.push(u); }
+  ok(`E: no "[your" or "[city" placeholder text on any of ${pages.length} public pages`, holders.length === 0, holders.slice(0, 4).join(' ; '));
+  const mdxDir = path.join(root, 'content', 'blog'); const mdxHolders = fs.readdirSync(mdxDir).filter((f) => /\.mdx?$/.test(f) && !/^draft:\s*true/m.test(fs.readFileSync(path.join(mdxDir, f), 'utf8')) && /\[(your|city)/i.test(fs.readFileSync(path.join(mdxDir, f), 'utf8')));
+  ok('E: no "[your" or "[city" in any published blog source file', mdxHolders.length === 0, mdxHolders.join(', '));
+  const wc = await fetch(BASE + '/blog/website-cost', { redirect: 'manual' });
+  ok('E: /blog/website-cost answers one 301 to /blog', wc.status === 301 && /\/blog$/.test(wc.headers.get('location') || ''), wc.status + ' ' + wc.headers.get('location'));
+  const absent = {}; for (const f of ['/sitemap.xml', '/llms.txt', '/llms-full.txt', '/blog']) absent[f] = /website-cost|How much should a website actually cost/.test(await (await fetch(BASE + f)).text());
+  ok('E: the unpublished article is absent from the blog listing, sitemap, llms.txt and llms-full.txt', Object.values(absent).every((v) => !v), JSON.stringify(absent));
+  let linked = []; for (const u of pages) { if (/href="\/blog\/website-cost/.test(await (await fetch(BASE + u)).text())) linked.push(u); }
+  ok('E: no public page links to /blog/website-cost', linked.length === 0, linked.join(', '));
+  ok('E: the article file is kept as a draft', /^draft:\s*true/m.test(fs.readFileSync(path.join(mdxDir, 'website-cost.mdx'), 'utf8')));
   // C. Reviews.js
   ok('C: components/Reviews.js no longer exists', !fs.existsSync(path.join(root, 'components', 'Reviews.js')));
   const refs = []; const walk = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { if (['node_modules', '.next', '.git', 'docs', 'retired'].includes(f.name)) continue; const p = path.join(d, f.name); if (f.isDirectory()) walk(p); else if (/\.(js|jsx|mjs|json)$/.test(f.name) && !/test-final-checks/.test(f.name)) { const s = fs.readFileSync(p, 'utf8'); if (/components\/Reviews['"]|from ['"]\.\/Reviews['"]|<Reviews[ />]/.test(s)) refs.push(path.relative(root, p)); } } };
@@ -58,8 +70,8 @@ const text = (h) => h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[
   ok('C: nothing imports or renders Reviews', refs.length === 0, refs.join(','));
   const lib = fs.readFileSync(path.join(root, 'lib', 'site.js'), 'utf8');
   ok('C: lib/site.js has no archived reviews, archived projects or case-study data (ARCHIVED_*, REVIEWS, RESULTS, PROJECT_DETAILS, PUBLIC_PROJECT_SLUGS)', !/ARCHIVED_|\bREVIEWS\b|\bRESULTS\b|PROJECT_DETAILS|PUBLIC_PROJECT_SLUGS/.test(lib));
-  const gone = ['components/PortfolioPreview.js', 'components/PortfolioGrid.js', 'components/PortfolioView.js', 'components/ProjectMedia.js', 'components/Process.js', 'components/Testimonials.js', 'components/SaHome.js', 'components/SaParts.js', 'components/SaReveal.js', 'app/(global)/portfolio/[slug]', 'public/portfolio', 'public/work', 'public/services/ai-automation.webp', 'public/services/ecommerce-development.webp'].filter((f) => fs.existsSync(path.join(root, f)));
-  ok('C: the dead components, the project route and the archived images are gone', gone.length === 0, gone.join(', '));
+  const gone = ['components/PortfolioPreview.js', 'components/PortfolioGrid.js', 'components/PortfolioView.js', 'components/ProjectMedia.js', 'components/Process.js', 'components/Testimonials.js', 'components/SaHome.js', 'components/SaParts.js', 'components/SaReveal.js', 'components/LocalPage.js', 'components/FAQ.js', 'app/nz', 'app/(global)/portfolio/[slug]', 'public/portfolio', 'public/work', 'public/services/ai-automation.webp', 'public/services/ecommerce-development.webp'].filter((f) => fs.existsSync(path.join(root, f)));
+  ok('C: the dead components, the project and NZ routes and the archived images are gone', gone.length === 0, gone.join(', '));
   // D. /api/review
   ok('D: the route file still exists', fs.existsSync(path.join(root, 'app', 'api', 'review', 'route.js')));
   const g = await fetch(BASE + '/api/review'); ok('D: GET is refused (405)', g.status === 405, g.status);

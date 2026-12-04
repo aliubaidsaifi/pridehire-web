@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Browser audit of EVERY public page route in a running build, at 1440 and 390 px (headless Edge, DevTools protocol). Read-only.
- *   node scripts/test-browser-audit.js --url=http://localhost:3134 [--only=/lp,/nz]
+ *   node scripts/test-browser-audit.js --url=http://localhost:3134 [--only=/lp,/portfolio]
  * Routes: every URL in /sitemap.xml, plus the six paid landing pages /lp/<slug> (not in the sitemap, noindex) and a deliberately missing URL (the 404 page).
  * Per route and width: the page loads (200; 404 for the missing URL), no console error or uncaught exception, no failed network request, no horizontal overflow,
  * exactly one <h1> (not on the 404 page), and axe-core with the WCAG 2.0/2.1 A and AA rules reports no violation (page scrolled first so reveal animations settle;
@@ -63,6 +63,6 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   ws.close(); proc.kill();
   if (known) console.log(`
 INFO  ${known} blocked request(s) to the direct GA4 tag for the dead Measurement ID G-4H8T26M1B9 (HTTP 404 answer, blocked by the browser): known owner-pending GA4 correction, not counted as a failure`);
-  console.log(`\n${routes.length} routes x 2 widths = ${loads} page loads (${routes.filter((r) => r.startsWith('/sa/')).length} Saudi, ${routes.filter((r) => r.startsWith('/nz/')).length} NZ, ${routes.filter((r) => r.startsWith('/lp/')).length} landing, ${routes.filter((r) => !/^\/(sa|nz|lp)\//.test(r)).length} India/global/other incl. 404); ${problems ? problems + ' load(s) with problems' : 'no problems'}`);
+  console.log(`\n${routes.length} routes x 2 widths = ${loads} page loads (${routes.filter((r) => r.startsWith('/sa/')).length} Saudi, ${routes.filter((r) => r.startsWith('/lp/')).length} landing, ${routes.filter((r) => !/^\/(sa|lp)\//.test(r)).length} India/global/other incl. 404); ${problems ? problems + ' load(s) with problems' : 'no problems'}`);
   process.exit(problems ? 1 : 0);
 })().catch((e) => { console.error('ERR', e); process.exit(1); });

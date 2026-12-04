@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 
-// Permanent redirects (308 — treated like 301 by Google). Every source resolves in exactly one hop.
-const NZ_PAGES = ['web-design-auckland', 'seo-auckland', 'google-ads-auckland', 'meta-ads-auckland', 'ecommerce-auckland'];
+// Permanent redirects. Every source resolves in exactly one hop.
+const OLD_NZ_URLS = ['web-design-auckland', 'seo-auckland', 'google-ads-auckland', 'meta-ads-auckland', 'ecommerce-auckland'];
 
 // Saudi English moved from /sa to /sa/en (approved migration). These are real 301s (statusCode, not `permanent`, which would send 308),
 // one hop to the FINAL url (slash variants included), query strings are kept by Next. Keep for at least 12 months.
@@ -28,7 +28,7 @@ const nextConfig = {
   reactStrictMode: true,
   images: { formats: ['image/avif', 'image/webp'] },
   eslint: { ignoreDuringBuilds: true },
-  // Next's built-in trailing-slash 308 runs BEFORE custom redirects, which made /seo-auckland/ a 2-hop chain.
+  // Next's built-in trailing-slash 308 runs BEFORE custom redirects, which made /some-page/ a 2-hop chain.
   // We turn it off and replicate it as the LAST rule below, so every URL still resolves in exactly one hop.
   skipTrailingSlashRedirect: true,
   experimental: { globalNotFound: true }, // 404 page for unmatched URLs when there are multiple root layouts (see app/global-not-found.js)
@@ -46,14 +46,19 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      ...NZ_PAGES.flatMap((slug) => [
-        { source: `/${slug}/`, destination: `/nz/${slug}`, permanent: true },
-        { source: `/${slug}`, destination: `/nz/${slug}`, permanent: true },
+      // The New Zealand pages were removed: every /nz URL, and the old top-level slugs that used to redirect there, now go to the home page in one 301 hop.
+      { source: '/nz/:path*', destination: '/', statusCode: 301 },
+      ...OLD_NZ_URLS.flatMap((slug) => [
+        { source: `/${slug}/`, destination: '/', statusCode: 301 },
+        { source: `/${slug}`, destination: '/', statusCode: 301 },
       ]),
       ...SA_REDIRECTS,
       // No project case-study pages are published (names only on /portfolio): any old /portfolio/<slug> URL goes to the portfolio in one 301 hop.
       { source: '/portfolio/:path+/', destination: '/portfolio', statusCode: 301 },
       { source: '/portfolio/:path+', destination: '/portfolio', statusCode: 301 },
+      // Unpublished article (draft until real INR prices are supplied and it is rewritten): its URL goes to the blog index.
+      { source: '/blog/website-cost/', destination: '/blog', statusCode: 301 },
+      { source: '/blog/website-cost', destination: '/blog', statusCode: 301 },
       { source: '/:path+/', destination: '/:path+', permanent: true }, // trailing-slash normalisation (must stay last)
     ];
   },

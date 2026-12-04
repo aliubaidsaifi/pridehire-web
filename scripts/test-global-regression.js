@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Regression check for the global / India-facing and NZ pages after the shared-shell changes: every non-Saudi URL in the sitemap answers 200, has exactly one H1,
+// Regression check for the global / India-facing pages after the shared-shell changes: every non-Saudi URL in the sitemap answers 200, has exactly one H1,
 // a self-referencing canonical, parseable JSON-LD, a title and description, no horizontal-overflow hint in the markup, and the shared scripts are not in the
 // initial HTML (GTM / gtag are injected after interaction). Read-only.  node scripts/test-global-regression.js --url=http://localhost:3132
 const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http://localhost:3132').slice(6));
@@ -18,6 +18,13 @@ const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http:/
     if (/googletagmanager\.com\/gtm\.js|googletagmanager\.com\/gtag\/js/.test(h)) p.push('GTM/gtag in the initial HTML');
     if (p.length) { bad++; console.log(`FAIL  ${u}: ${p.join(', ')}`); } else console.log(`PASS  ${u}`);
   }
-  console.log(`\n${bad ? bad + ' FAILED of ' : 'all '}${urls.length} non-Saudi sitemap URLs checked`);
+  // The removed New Zealand pages: no NZ URL is in the sitemap, and each one answers a single 301 to the home page.
+  const nzInMap = urls.filter((u) => u.startsWith('/nz'));
+  if (nzInMap.length) { bad++; console.log(`FAIL  NZ URLs still in the sitemap: ${nzInMap.join(', ')}`); } else console.log('PASS  no NZ URL in the sitemap');
+  for (const u of ['/nz', '/nz/seo-auckland', '/nz/web-design-auckland', '/nz/google-ads-auckland', '/nz/meta-ads-auckland', '/nz/ecommerce-auckland']) {
+    const r = await fetch(BASE + u, { redirect: 'manual' }); const loc = (r.headers.get('location') || '').replace(/^https?:\/\/[^/]+/, '');
+    if (r.status === 301 && loc === '/') console.log(`PASS  ${u} -> 301 /`); else { bad++; console.log(`FAIL  ${u}: expected 301 to /, got ${r.status} ${loc}`); }
+  }
+  console.log(`\n${bad ? bad + ' FAILED, ' : 'all passed, '}${urls.length} non-Saudi sitemap URLs checked`);
   process.exit(bad ? 1 : 0);
 })();

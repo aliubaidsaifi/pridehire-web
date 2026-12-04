@@ -6,7 +6,7 @@
  *   - trailing-slash variants of old and new URLs go straight to the final no-slash URL
  *   - query strings survive the redirect
  *   - unknown /sa/... URLs are a proper 404 (no catch-all), Arabic routes are not redirected by the Saudi rules
- *   - the existing NZ redirects and the global trailing-slash rule behave as before (308, one hop)
+ *   - the NZ-to-home redirects and the global trailing-slash rule behave as expected (301 to the home page, one hop; the slash rule stays 308)
  */
 const BASE = (process.argv[2] || 'http://localhost:3000').replace(/\/$/, '');
 const strip = (loc) => (loc ? loc.replace(/^https?:\/\/[^/]+/, '') : null);
@@ -67,12 +67,13 @@ async function expectStatus(name, path, status) {
     const r = await get(p);
     record(`Arabic not redirected ${p}`, r.status < 300 || r.status >= 400 ? true : false, `${p} -> ${r.status}${r.status >= 300 && r.status < 400 ? ' ' + strip(r.headers.get('location')) : ''}`);
   }
-  // 5) existing behaviour must be unchanged: NZ redirects and the global trailing-slash rule are 308, one hop
-  await expectRedirect('NZ redirect /seo-auckland', '/seo-auckland', '/nz/seo-auckland', 308);
-  await expectRedirect('NZ redirect /seo-auckland/', '/seo-auckland/', '/nz/seo-auckland', 308);
+  // 5) the New Zealand pages are gone: /nz URLs and the old top-level slugs go to the home page with one 301; the global trailing-slash rule is still 308
+  for (const p of ['/nz', '/nz/', '/nz/seo-auckland', '/nz/web-design-auckland/', '/nz/anything/else']) await expectRedirect(`NZ gone ${p}`, p, '/', 301);
+  for (const p of ['/seo-auckland', '/seo-auckland/', '/ecommerce-auckland']) await expectRedirect(`old NZ slug ${p}`, p, '/', 301);
+  await expectRedirect('unpublished article /blog/website-cost', '/blog/website-cost', '/blog', 301);
+  await expectRedirect('unpublished article /blog/website-cost/', '/blog/website-cost/', '/blog', 301);
   await expectRedirect('global slash /services/seo/', '/services/seo/', '/services/seo', 308);
   await expectStatus('India page unchanged /services/seo', '/services/seo', 200);
-  await expectStatus('NZ page unchanged /nz/seo-auckland', '/nz/seo-auckland', 200);
 
   const failed = results.filter((r) => !r.ok);
   console.log(`\n${results.length - failed.length}/${results.length} passed${failed.length ? `, ${failed.length} FAILED` : ''}`);

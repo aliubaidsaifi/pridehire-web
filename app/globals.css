@@ -152,7 +152,7 @@
 .skip-link:focus{top:12px}
 main:focus{outline:none}
 
-/* ---- Shared layout tokens for the India / global / NZ pages (section rhythm, display type, premium cards). The Saudi pages keep their own scoped system in sa-home.css,
+/* ---- Shared layout tokens for the India / global pages (section rhythm, display type, premium cards). The Saudi pages keep their own scoped system in sa-home.css,
    which uses the same radii, content width (78rem) and the accessible coral. ---- */
 .ph-section { @apply py-16 sm:py-24; }
 .ph-section-alt { @apply border-y border-line bg-paper py-16 sm:py-24; }

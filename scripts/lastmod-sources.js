@@ -1,5 +1,4 @@
 // Which source files make up each URL. Shared by scripts/lastmod.js (writes dates) and scripts/check-lastmod.js (build-time report).
-const NZ = ['web-design-auckland', 'seo-auckland', 'google-ads-auckland', 'meta-ads-auckland', 'ecommerce-auckland'];
 const SERVICES = ['website-development', 'graphic-design', 'business-automation', 'meta-ads', 'google-ads', 'seo'];
 const DATA = 'lib/site.js';
 const G = 'app/(global)';
@@ -16,6 +15,5 @@ const SOURCES = {
   '/terms': [`${G}/terms/page.js`],
 };
 for (const s of SERVICES) SOURCES[`/services/${s}`] = [`${G}/services/[slug]/page.js`, DATA];
-for (const s of NZ) SOURCES[`/nz/${s}`] = [`app/nz/${s}/page.js`, 'components/LocalPage.js', DATA];
 
 module.exports = { SOURCES };

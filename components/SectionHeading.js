@@ -1,4 +1,4 @@
-// Shared section heading (eyebrow, title, optional sub-line) so every India / global / NZ section opens the same way.
+// Shared section heading (eyebrow, title, optional sub-line) so every India / global section opens the same way.
 export default function SectionHeading({ eyebrow, title, sub, id, className = '' }) {
   return (
     <div className={`ph-head ${className}`}>
