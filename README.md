@@ -58,7 +58,6 @@ components/
   Portfolio.js       # pinned horizontal scroll (ScrollTrigger), mobile fallback
   WhyPrideHire.js    # value pillars + animated counters
   Process.js         # timeline with scroll-draw progress line
-  Testimonials.js    # accessible auto-advancing carousel
   CTA.js             # conversion band
   Footer.js          # minimal premium footer
   SmoothScroll.js    # Lenis ↔ GSAP ticker sync

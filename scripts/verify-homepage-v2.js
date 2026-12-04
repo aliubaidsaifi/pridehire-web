@@ -57,7 +57,7 @@ if (backupFile) {
 const porcelain = gitRaw('status', '--porcelain', '--untracked-files=all').split('\n').filter(Boolean).map((l) => l.slice(3));
 const cp3 = ['lib/content-review.js', 'package.json', 'scripts/check-content.js', 'scripts/content-approve.js', 'scripts/content-import.js', 'scripts/test-content-guards.js'];
 const cp4 = ['content/sa/hub.json', 'scripts/content-homepage-v2.js', 'scripts/verify-homepage-v2.js', 'scripts/manifests/hub-homepage-v2.json'];
-const cp6 = ['scripts/content-homepage-v2-faq-title.js', 'scripts/manifests/hub-homepage-v2.1.json', 'scripts/test-homepage-v2.js', 'components/SaHome.js', 'components/SaReveal.js', 'lib/home-fields.js', 'lib/market-pages.js', 'app/sa/en/page.js', 'app/sa/en/layout.js', 'app/sa/ar/layout.js', 'tailwind.config.js', 'app/globals.css'];
+const cp6 = ['scripts/content-homepage-v2-faq-title.js', 'scripts/manifests/hub-homepage-v2.1.json', 'scripts/test-homepage-v2.js', 'lib/home-fields.js', 'lib/market-pages.js', 'app/sa/en/page.js', 'app/sa/en/layout.js', 'app/sa/ar/layout.js', 'tailwind.config.js', 'app/globals.css'];
 const unexpected = porcelain.filter((p) => !cp3.includes(p) && !cp4.includes(p) && !cp6.includes(p));
 say('Git: branch seo/sa-homepage-v2, HEAD is the Phase 1 base, index empty', H.git('rev-parse', '--abbrev-ref', 'HEAD') === H.BRANCH && H.git('rev-parse', 'HEAD') === H.BASE && H.git('diff', '--cached', '--name-only') === '');
 say('Git: only the CP3 files, hub.json, the CP4 helpers and the approved CP6 files differ from HEAD (nothing unexpected)', unexpected.length === 0 && cp3.every((f) => porcelain.includes(f)), unexpected.join(',') || porcelain.join(', '));

@@ -14,7 +14,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let pass = 0, fail = 0;
 const ok = (n, c, x = '') => { if (c) pass++; else { fail++; console.log('FAIL  ' + n + (x ? '  [' + String(x).slice(0, 240) + ']' : '')); } };
 (async () => {
-  const BAD_NAMES = ['Sarah Mitchell', 'James Patel', 'Emma Thompson', 'David Chen', 'Mitchell Dental', 'Patel Plumbing', 'Coastal Roofing', 'Chen Electrical'];
+
   const BAD_CLAIMS = ['5.0', '100+', '5+ Years', 'Rated ·', 'Testimonials', 'What clients say', 'Results we', '100% of spend', 'under 2 seconds', 'Unlimited revisions', 'nearly doubled'];
   for (const s of SLUGS) {
     const r = await fetch(`${BASE}/lp/${s}`); const html = await r.text();
@@ -25,7 +25,7 @@ const ok = (n, c, x = '') => { if (c) pass++; else { fail++; console.log('FAIL  
     ok(`${s}: the lead form is on the page twice (hero and closing band)`, (html.match(/Get My Free Quote/g) || []).length === 2);
     ok(`${s}: phone, email and WhatsApp links`, /href="tel:/.test(html) && /href="mailto:/.test(html) && /href="https:\/\/wa\.me\//.test(html));
     ok(`${s}: FAQ schema`, /"@type":"FAQPage"/.test(html));
-    ok(`${s}: no named reviewers or businesses`, !BAD_NAMES.some((n) => text.includes(n)), BAD_NAMES.filter((n) => text.includes(n)).join(','));
+    ok(`${s}: no testimonial or review markup (quotes, reviewer cards, star ratings, review schema)`, !/<blockquote|Testimonials|What (our )?clients say|out of 5 stars|\u2605\u2605|"@type":"Review"|aggregateRating/.test(html.replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/g, '')));
     ok(`${s}: no rating, statistic, result figure or unverified promise`, !BAD_CLAIMS.some((n) => text.includes(n)), BAD_CLAIMS.filter((n) => text.includes(n)).join(','));
   }
   // browser: submit the form on two pages

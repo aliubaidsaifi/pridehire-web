@@ -51,6 +51,9 @@ const nextConfig = {
         { source: `/${slug}`, destination: `/nz/${slug}`, permanent: true },
       ]),
       ...SA_REDIRECTS,
+      // No project case-study pages are published (names only on /portfolio): any old /portfolio/<slug> URL goes to the portfolio in one 301 hop.
+      { source: '/portfolio/:path+/', destination: '/portfolio', statusCode: 301 },
+      { source: '/portfolio/:path+', destination: '/portfolio', statusCode: 301 },
       { source: '/:path+/', destination: '/:path+', permanent: true }, // trailing-slash normalisation (must stay last)
     ];
   },

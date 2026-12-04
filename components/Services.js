@@ -7,12 +7,9 @@ import { gsap, ScrollTrigger, registerGsap } from '@/animations/scrollAnimations
 
 const ICONS = {
   'website-development':  <path d="M4 6h16v10H4zM9 20h6M12 16v4" />,
-  'ecommerce-development':<path d="M5 7h14l-1.2 8H6.2L5 7zM5 7L4 4H2M9 20h.01M17 20h.01" />,
   'seo':                  <path d="M11 4a7 7 0 100 14 7 7 0 000-14zM21 21l-5-5" />,
   'google-ads':           <path d="M4 19V5M4 15l5-4 4 3 7-7M20 9V5h-4" />,
   'meta-ads':             <path d="M7 10v8M7 10a3 3 0 013-3h1l3-3v14l-3-3h-1a3 3 0 01-3-3z" />,
-  'ai-automation':        <path d="M12 3v3M12 18v3M3 12h3M18 12h3M8 8h8v8H8z" />,
-  'website-maintenance':  <path d="M14 6l4 4-8 8-4 1 1-4 8-8zM13 7l4 4" />,
 };
 
 const TINTS = [

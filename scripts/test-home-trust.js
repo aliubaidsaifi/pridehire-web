@@ -11,11 +11,15 @@ let fails = 0; const ok = (n, c, x = '') => { if (c) console.log('PASS  ' + n); 
     const html = await (await fetch(BASE + p)).text();
     const body = html.replace(/<script[\s\S]*?<\/script>/g, '');
     const text = body.replace(/<[^>]+>/g, ' ');
-    const names = ['Kindred', 'Fathom', 'Lumen', 'Havenwear', 'Orbital', 'Northfield', 'Verdan'].filter((n) => new RegExp('\b' + n + '\b').test(text));
-    ok(`${p}: none of the removed placeholder client names appears`, names.length === 0, names.join(','));
+    if (p === '/') {
+      // allowlist: the client strip lists exactly the three owner-confirmed names (Modora Elan marked as our own brand), nothing else
+      const strip = (body.match(/Selected clients and projects[\s\S]*?<\/ul>/) || [''])[0];
+      const items = [...strip.matchAll(/<li[^>]*>([\s\S]*?)<\/li>/g)].map((m) => m[1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()).filter((t) => !/Free Consultation|No Long-Term Contracts/.test(t));
+      const allowed = ['Modora Elan', 'Heatlands Construction Ltd.', 'The IT Guys LLC'];
+      ok('/: the client strip lists exactly the three confirmed names and nothing else', items.length === 3 && allowed.every((n, i) => items[i].startsWith(n)), items.join(' | '));
+    }
     ok(`${p}: no "Trusted by" strip`, !/Trusted by/i.test(text));
-    const rev = ['Sarah Mitchell', 'James Patel', 'Emma Thompson', 'David Chen', 'Mitchell Dental', 'Patel Plumbing', 'Coastal Roofing', 'Chen Electrical'].filter((n) => text.includes(n));
-    ok(`${p}: no named testimonials`, rev.length === 0, rev.join(','));
+    ok(`${p}: no testimonial or review markup (quotes, reviewer cards, star ratings, review schema)`, !/<blockquote|Testimonials|What (our )?clients say|out of 5 stars|\u2605\u2605|"@type":"Review"|aggregateRating/.test(html.replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/g, '')));
     const claims = ['Star Rated', 'Projects Completed', 'Countries Served', 'Years Experience', 'Satisfaction', 'Happy Clients', '5.0', '100+', '#1 result', '+42%', 'reviews', '40+', '98%', 'client retention', 'projects delivered', 'under two seconds', 'under 2 seconds'].filter((n) => text.includes(n));
     ok(`${p}: no rating, headline statistic or result figure`, claims.length === 0, claims.join(','));
     ok(`${p}: no aggregateRating / Review schema`, !/aggregateRating|"@type":"Review"|ratingValue/.test(html));

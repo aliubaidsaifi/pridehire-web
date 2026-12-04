@@ -1,5 +1,5 @@
 import AuditCTA from '@/components/AuditCTA';
-import PortfolioGrid from '@/components/PortfolioGrid';
+import PortfolioShowcase from '@/components/PortfolioShowcase';
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata = buildMetadata({ title: 'Portfolio', description: 'Websites, automation and design projects by Pride Hire.', path: '/portfolio' });
@@ -20,7 +20,7 @@ export default function PortfolioPage() {
         </div>
       </section>
 
-      <PortfolioGrid />
+      <PortfolioShowcase variant="page" />
       <AuditCTA />
     </>
   );
