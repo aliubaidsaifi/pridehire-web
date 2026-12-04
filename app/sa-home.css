@@ -190,9 +190,6 @@ to{transform:none}
 .ph3 details[open] summary .pm::after{transform:rotate(0)}
 .ph3 .ans{padding:0 2px 18px 40px;max-width:46rem}
 .ph3 .ans p{font-size:.9688rem;line-height:1.72;color:var(--muted)}
-@media(min-width:768px){.ph3 .ans p{text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-justify:inter-word}
-.ph3 .vp p.body{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
-}
 .ph3 .fin{background:var(--ink);color:#fff;padding:48px 0}
 .ph3 .fin .wrap{display:grid;gap:24px;align-items:center}
 .ph3 .fin .h2{color:#fff}
@@ -217,9 +214,6 @@ to{transform:none}
 .ph3 .ans{padding-inline-start:40px;padding-inline-end:2px}
 [dir="rtl"] .ph3 .ans{padding:0 2px 18px 2px;padding-inline-start:40px}
 
-/* the site-wide rule "main p:not(.text-center)" justifies paragraphs; the approved concept left-aligns them except long reading text at tablet and up */
-main .ph3 p:not(.text-center){text-align:start}
-@media(min-width:768px){main .ph3 .ans p:not(.text-center),main .ph3 .vp p.body:not(.text-center){text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-justify:inter-word}}
 [dir="rtl"] .ph3 .hero,[dir="rtl"] .ph3 .sec{direction:rtl}
 .ph3 .sub{color:inherit}
 

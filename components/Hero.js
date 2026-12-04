@@ -70,8 +70,8 @@ export default function Hero() {
           </span>
 
           <h1 className="mt-6 font-display text-[3rem] font-semibold leading-[1.0] tracking-tightest text-ink sm:text-6xl lg:text-[4.7rem]">
-            <span className="block overflow-hidden pb-1"><span data-r="line" className="block">Grow your business</span></span>
-            <span className="block overflow-hidden pb-1"><span data-r="line" className="block">with premium</span></span>
+            <span className="block overflow-hidden pb-1"><span data-r="line" className="block">Grow your business</span></span>{' '}
+            <span className="block overflow-hidden pb-1"><span data-r="line" className="block">with premium</span></span>{' '}
             <span className="block overflow-hidden pb-2"><span data-r="line" className="block text-accent">digital solutions</span></span>
           </h1>
 

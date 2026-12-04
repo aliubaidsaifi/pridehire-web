@@ -18,9 +18,8 @@
 @layer base {
   html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; scroll-behavior: auto; }
   body { background-color: var(--background); color: var(--foreground); font-feature-settings: 'ss01', 'cv01'; }
-  /* Justified body text across the site (add class ph-left to short card copy, where justification opens gaps between words). Centered text (hero lines, CTA blocks), headings, buttons, nav and footer keep their own alignment. */
-  main p:not(.text-center):not([class*="text-center"]):not(.ph-left),
-  main .prose-ph li { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+  /* Form controls use the site font, never the browser default. */
+  button, input, select, textarea { font: inherit; }
   ::selection { background-color: rgb(var(--accent) / 0.16); color: #0a0a0b; }
 :focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 3px; border-radius: 4px; }
   @media (prefers-reduced-motion: reduce) {

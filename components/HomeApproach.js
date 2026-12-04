@@ -29,7 +29,7 @@ export default function HomeApproach() {
                 {g.slugs.map((slug) => by[slug] && (
                   <li key={slug}>
                     <Link href={`/services/${slug}`} className="link-underline font-display text-base font-semibold text-ink">{by[slug].title}</Link>
-                    <p className="ph-left mt-1 text-sm leading-relaxed text-muted">{by[slug].outcome}</p>
+                    <p className="mt-1 text-sm leading-relaxed text-muted">{by[slug].outcome}</p>
                   </li>
                 ))}
               </ul>

@@ -14,7 +14,7 @@ export default function CompanyPage() {
         <div className="container-px relative text-center">
           <span className="eyebrow justify-center">Company</span>
           <h1 className="mx-auto mt-5 max-w-4xl text-balance font-display text-5xl font-semibold leading-[1.02] tracking-tightest text-ink sm:text-7xl">
-            Honest work,<br />real <span className="text-accent">results.</span>
+            Honest work,{' '}<br />real <span className="text-accent">results.</span>
           </h1>
         </div>
 
@@ -106,7 +106,7 @@ export default function CompanyPage() {
       <section className="border-t border-line bg-paper py-16 sm:py-20">
         <div className="container-px">
           <h2 className="max-w-2xl font-display text-4xl font-semibold leading-[1.05] tracking-tightest text-ink sm:text-6xl">
-            Benefits of<br />working with us
+            Benefits of{' '}<br />working with us
           </h2>
           <div className="mt-16 divide-y divide-line border-y border-line">
             {WHY.map((w, i) => (

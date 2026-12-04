@@ -2,10 +2,13 @@
 /**
  * Browser audit of EVERY public page route in a running build, at 1440 and 390 px (headless Edge, DevTools protocol). Read-only.
  *   node scripts/test-browser-audit.js --url=http://localhost:3134 [--only=/lp,/portfolio]
- * Routes: every URL in /sitemap.xml, plus the six paid landing pages /lp/<slug> (not in the sitemap, noindex) and a deliberately missing URL (the 404 page).
+ * Routes: every URL in /sitemap.xml, plus the six paid landing pages /lp/<slug> (not in the sitemap, noindex) and the four Saudi contact / free-audit pages (not in the sitemap) and a deliberately missing URL (the 404 page).
  * Per route and width: the page loads (200; 404 for the missing URL), no console error or uncaught exception, no failed network request, no horizontal overflow,
  * exactly one <h1> (not on the 404 page), and axe-core with the WCAG 2.0/2.1 A and AA rules reports no violation (page scrolled first so reveal animations settle;
  * the cookie banner is left as a visitor sees it). Needs axe-core (present in node_modules as a transitive dependency).
+ * Typography and link checks on every page: no paragraph, list item or table cell is justified (text-align: justify); no <a href="#">; no heading whose words are
+ * glued together around a <br> or a block-level line (the heading's textContent has fewer words than what is shown); no text element computes to a serif font; every
+ * button, input, select and textarea computes to the same font family as the page body.
  * Not covered by this script: the API routes (/api/*), /robots.txt, /sitemap.xml, /llms.txt, /llms-full.txt (checked by test-release-candidate.js and test-seo-audit.js).
  */
 const { spawn } = require('child_process');
@@ -14,13 +17,14 @@ const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http:/
 const ONLY = ((process.argv.find((a) => a.startsWith('--only=')) || '').slice(7) || '').split(',').filter(Boolean);
 const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
+const UTILITY = ['/sa/en/contact', '/sa/ar/contact', '/sa/en/free-audit', '/sa/ar/free-audit']; // Saudi forms: real pages that are not in the sitemap
 const LP = ['website-development', 'graphic-design', 'business-automation', 'meta-ads', 'google-ads', 'seo'];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 (async () => {
   const sm = await (await fetch(BASE + '/sitemap.xml')).text();
   let routes = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace('https://www.pridehire.com', '') || '/');
-  routes = [...new Set([...routes, ...LP.map((s) => `/lp/${s}`), '/this-page-does-not-exist'])];
-  if (ONLY.length) routes = routes.filter((r) => ONLY.some((o) => r.startsWith(o)));
+  routes = [...new Set([...routes, ...LP.map((s) => `/lp/${s}`), ...UTILITY, '/this-page-does-not-exist'])];
+  if (ONLY.length) routes = routes.filter((r) => ONLY.some((o) => (o.endsWith('$') ? r === o.slice(0, -1) : r.startsWith(o)))); // a trailing $ means this route only, so "/$" is the home page
   const proc = spawn(EDGE, ['--headless=new', '--disable-gpu', '--remote-debugging-port=9779', '--user-data-dir=' + process.env.TEMP + '/edge-browser-audit', 'about:blank'], { stdio: 'ignore' });
   let targets; for (let i = 0; i < 40; i++) { try { targets = await (await fetch('http://127.0.0.1:9779/json/list')).json(); if (targets.length) break; } catch (e) {} await sleep(500); }
   const ws = new WebSocket(targets.find((t) => t.type === 'page').webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
@@ -49,7 +53,23 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
       const info = JSON.parse(infoRaw || '{"sw":0,"iw":0,"h1":0}');
       await ev(AXE);
       const ax = JSON.parse(await ev("axe.run(document,{runOnly:['wcag2a','wcag2aa','wcag21aa']}).then(r=>JSON.stringify(r.violations.map(v=>v.id+' x'+v.nodes.length)))"));
+      const typo = JSON.parse(await ev(`(() => {
+        const justified = [...document.querySelectorAll('p,li,td,dd,blockquote')].filter((e) => e.innerText && e.innerText.trim() && getComputedStyle(e).textAlign === 'justify').length;
+        const hashLinks = [...document.querySelectorAll('a')].filter((a) => a.getAttribute('href') === '#').length;
+        const words = (t) => (t || '').split(/[ \\n\\t\\r\\u00a0]+/).filter(Boolean).length;
+        const joined = [...document.querySelectorAll('h1,h2,h3,h4,h5,h6')].filter((h) => words(h.innerText) > words(h.textContent)).map((h) => (h.textContent || '').trim().slice(0, 60));
+        const sans = /(sans-serif|system-ui|ui-sans|Inter|Plex|Arial|Helvetica|Segoe|monospace|ui-monospace)/i;
+        const serif = new Set(); for (const e of document.body.querySelectorAll('*')) { if (![...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) continue; const ff = getComputedStyle(e).fontFamily; if (!sans.test(ff)) serif.add(e.tagName.toLowerCase() + ': ' + ff.slice(0, 40)); }
+        const bodyFont = getComputedStyle(document.body).fontFamily;
+        const controls = [...document.querySelectorAll('button,input,select,textarea')].filter((e) => getComputedStyle(e).fontFamily !== bodyFont).map((e) => e.tagName.toLowerCase() + ': ' + getComputedStyle(e).fontFamily.slice(0, 30));
+        return JSON.stringify({ justified, hashLinks, joined, serif: [...serif].slice(0, 3), controls: controls.slice(0, 3) });
+      })()`));
       const bad = [];
+      if (typo.justified) bad.push(`${typo.justified} justified text block(s)`);
+      if (typo.hashLinks) bad.push(`${typo.hashLinks} <a href="#"> link(s)`);
+      if (typo.joined.length) bad.push('heading words joined: ' + typo.joined.join(' | '));
+      if (typo.serif.length) bad.push('serif font: ' + typo.serif.join(' | '));
+      if (typo.controls.length) bad.push('form control not using the page font: ' + typo.controls.join(' | '));
       if (is404 ? mainStatus !== 404 : mainStatus !== 200) bad.push(`status ${mainStatus}`);
       if (info.sw > info.iw + 1) bad.push(`horizontal overflow ${info.sw}>${info.iw}`);
       if (!is404 && info.h1 !== 1) bad.push(`${info.h1} h1`);

@@ -77,7 +77,7 @@ export default function SaServicePage({ view, locale = 'en-SA', nav, label: labe
           <div className="sh"><h2 className="h2" id="how-title">{t.how}</h2></div>
           <ol className="steps">
             {t.steps.map(([h, d], i) => (
-              <li key={h}><span className="k" style={{ color: ink }} aria-hidden>{nf.format(i + 1)}</span><h3 className="h3">{h}</h3><p className="ph-left">{d}</p></li>
+              <li key={h}><span className="k" style={{ color: ink }} aria-hidden>{nf.format(i + 1)}</span><h3 className="h3">{h}</h3><p>{d}</p></li>
             ))}
           </ol>
         </div></section>

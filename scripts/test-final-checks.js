@@ -63,6 +63,10 @@ const text = (h) => h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[
   let linked = []; for (const u of pages) { if (/href="\/blog\/website-cost/.test(await (await fetch(BASE + u)).text())) linked.push(u); }
   ok('E: no public page links to /blog/website-cost', linked.length === 0, linked.join(', '));
   ok('E: the article file is kept as a draft', /^draft:\s*true/m.test(fs.readFileSync(path.join(mdxDir, 'website-cost.mdx'), 'utf8')));
+  // F. typography and placeholder links (static; the browser audit checks the rendered pages)
+  const css = []; const wf = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { if (['node_modules', '.next', '.git'].includes(e.name)) continue; const p = path.join(d, e.name); if (e.isDirectory()) wf(p); else if (/\.(css|js)$/.test(e.name)) { const t = fs.readFileSync(p, 'utf8'); if (/text-align:\s*justify|text-justify|hyphens\s*:|ph-left|href="#"|href: '#'/.test(t)) css.push(path.relative(root, p)); } } };
+  for (const d of ['app', 'components', 'lib']) wf(path.join(root, d));
+  ok('F: no justified text, hyphenation, .ph-left workaround or href="#" placeholder anywhere in app/, components/ or lib/', css.length === 0, css.join(', '));
   // C. Reviews.js
   ok('C: components/Reviews.js no longer exists', !fs.existsSync(path.join(root, 'components', 'Reviews.js')));
   const refs = []; const walk = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { if (['node_modules', '.next', '.git', 'docs', 'retired'].includes(f.name)) continue; const p = path.join(d, f.name); if (f.isDirectory()) walk(p); else if (/\.(js|jsx|mjs|json)$/.test(f.name) && !/test-final-checks/.test(f.name)) { const s = fs.readFileSync(p, 'utf8'); if (/components\/Reviews['"]|from ['"]\.\/Reviews['"]|<Reviews[ />]/.test(s)) refs.push(path.relative(root, p)); } } };

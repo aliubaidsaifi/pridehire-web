@@ -14,7 +14,7 @@ export default function ServicesList() {
               <span className="ph-numeral hidden font-display text-5xl font-semibold leading-none lg:block" aria-hidden>{String(i + 1).padStart(2, '0')}</span>
               <h3 className="font-display text-sm font-semibold uppercase tracking-[0.16em] text-ink sm:col-span-2 lg:col-span-1">{s.title}</h3>
               <div className="sm:col-start-1 lg:col-start-3">
-                <p className="ph-left max-w-xl font-display text-xl font-medium leading-snug tracking-tight text-ink sm:text-2xl">
+                <p className="max-w-xl font-display text-xl font-medium leading-snug tracking-tight text-ink sm:text-2xl">
                   {s.outcome}
                 </p>
                 <ul className="mt-4 flex flex-wrap gap-2">

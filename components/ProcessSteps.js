@@ -12,7 +12,7 @@ export default function ProcessSteps() {
             <li key={p.step} className="rounded-3xl border border-line bg-white p-7 shadow-soft">
               <span className="ph-numeral font-display text-6xl font-semibold leading-none" aria-hidden>{String(i + 1).padStart(2, '0')}</span>
               <h3 className="mt-6 font-display text-xl font-semibold tracking-tight text-ink">{p.step}</h3>
-              <p className="ph-left mt-2 text-sm leading-relaxed text-muted">{p.body}</p>
+              <p className="mt-2 text-sm leading-relaxed text-muted">{p.body}</p>
             </li>
           ))}
         </ol>

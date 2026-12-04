@@ -16,7 +16,7 @@ export default function BlogPage() {
         <div className="container-px relative pb-12 text-center sm:pb-16">
           <span className="eyebrow justify-center">Blog</span>
           <h1 className="mx-auto mt-5 max-w-3xl text-balance font-display text-5xl font-semibold leading-[1.02] tracking-tightest text-ink sm:text-7xl">
-            Honest advice,<br />no <span className="text-accent">jargon.</span>
+            Honest advice,{' '}<br />no <span className="text-accent">jargon.</span>
           </h1>
           <p className="mx-auto mt-6 max-w-xl text-pretty text-center text-lg leading-relaxed text-muted">
             Practical guides on websites, SEO and ads — written for business owners, not marketers.

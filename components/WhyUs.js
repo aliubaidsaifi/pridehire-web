@@ -50,7 +50,7 @@ export default function WhyUs() {
         <div className="lg:sticky lg:top-28 lg:self-start">
           <span className="eyebrow">Why Pride Hire</span>
           <h2 className="mt-4 text-balance font-display text-4xl font-semibold leading-[1.02] tracking-tightest text-ink sm:text-6xl">
-            Trust is earned<br />through <span className="text-accent">honesty.</span>
+            Trust is earned{' '}<br />through <span className="text-accent">honesty.</span>
           </h2>
           <p className="mt-6 max-w-sm text-pretty text-muted sm:text-lg">
             We don&apos;t promise overnight success. We focus on honest advice, quality work and long-term partnerships.

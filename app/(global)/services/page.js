@@ -27,7 +27,7 @@ export default function ServicesPage() {
      <section className="bg-paper py-16 sm:py-20">
         <div className="container-px">
           <h2 className="max-w-2xl font-display text-4xl font-semibold leading-[1.05] tracking-tightest text-ink sm:text-6xl">
-            Benefits of<br />working with us
+            Benefits of{' '}<br />working with us
           </h2>
 
           <div className="mt-16 divide-y divide-line border-y border-line">
