@@ -30,6 +30,9 @@ const nextConfig = {
   // Next's built-in trailing-slash 308 runs BEFORE custom redirects, which made /some-page/ a 2-hop chain.
   // We turn it off and replicate it as the LAST rule below, so every URL still resolves in exactly one hop.
   skipTrailingSlashRedirect: true,
+  // The content JSON (content/sa, content/in), the blog posts and lib/site.js (read at runtime by lib/content-review.js) are read from disk at runtime, by a path the bundler
+  // cannot follow. List them here so the deployment includes exactly these files instead of the bundler tracing the whole project.
+  outputFileTracingIncludes: { '/**/*': ['./content/sa/*.json', './content/in/*.json', './content/blog/**/*', './lib/site.js'] },
   experimental: { globalNotFound: true }, // 404 page for unmatched URLs when there are multiple root layouts (see app/global-not-found.js)
   compiler: {
     removeConsole: process.env.NODE_ENV === 'production' ? { exclude: ['error'] } : false,

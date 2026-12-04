@@ -425,3 +425,10 @@ Local review file (2026-12-01): `docs/saudi/reviews/BATCH-B-C-REVIEW.html` (self
 - The `Contact` event no longer pushes the visitor's email and phone (`components/ContactClient.js`). Form events (`Lead`, `Contact`, `SubmitForm`, `AuditRequest`) carry only `event`, `event_id`, `market`, `language`, `page_path`, `label`, `service`, `location`.
 - Safety net in `lib/track.js`: `track()` drops name, email, phone, message, company, business name, website URL, maps link and address keys from every event, so a future caller cannot leak them to the dataLayer, Meta or `/api/capi`. This also removes email and phone from the server-side conversion call, which received them before.
 - New test `scripts/test-form-privacy.js`: submits the Saudi contact and free-audit forms (English and Arabic), the global contact and free-audit forms and an /lp form with unique values; fails if any dataLayer entry or `/api/capi` body contains the name, email, phone, business name, URL or message, or if a form event has any other key. Checked to fail against the old behaviour (7 failures) before being left in place.
+
+## Round 16: build tracing warning ("Dynamic filesystem access causes tracing of the whole project")
+
+- `lib/content-review.js`: `dirFor` accepts only the markets in `MARKETS` (`sa`, `in`, the folders under `content/`) and throws for anything else; `pageFile` accepts only plain page ids (`[A-Za-z0-9_-]+`); the `turbopackIgnore` hint is now on every `path.join` that builds a runtime path (not only on the `fs` calls).
+- `next.config.js`: `outputFileTracingIncludes` lists `content/sa/*.json`, `content/in/*.json`, `content/blog/**` and `lib/site.js` (read at runtime by `serviceSlugs()`), so the deployment contains exactly those files.
+- Other files in `lib/` reading from disk: only `lib/blog.js`, which already uses a static prefix (`process.cwd()` + `content/blog`); unchanged.
+- Result: the warning is gone from the build; the largest route trace is 246 files (the `/sa/en` trace holds 43 content files, `lib/site.js`, no `public/` files). Route sweep, final-checks, release-candidate and content guards pass on the Arabic-on preview.
