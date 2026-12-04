@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { SITE, SERVICES } from '@/lib/site';
 import { currentMarket } from '@/lib/lead-market';
+import { track } from '@/lib/track';
 import { validPhone, MESSAGES, MESSAGES_AR } from '@/lib/lead-validation';
 import '../app/sa-home.css';
 
@@ -45,6 +46,8 @@ export default function FreeAuditPage({ market = 'global', strings = null }) {
       if (res.status === 400 && data.error && !sa) { setStatus('idle'); setError(data.error); return; }
       if (!res.ok || !data.ok) throw new Error(data.error || 'Failed');
       setStatus('sent');
+      track('AuditRequest', { label: 'Free audit', service: f.service });
+      track('SubmitForm', { label: 'Free audit', service: f.service });
     } catch (err) { setStatus('error'); setError(S('err.send', 'Couldn’t send. Email us at {email}.').replace('{email}', SITE.contactEmail)); }
   };
 

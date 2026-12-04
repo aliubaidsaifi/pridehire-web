@@ -71,7 +71,7 @@ export default function ContactPage({ market = 'global', strings = null }) {
       if (res.status === 400 && data.error && !sa) { setStatus('idle'); setError(data.error); return; }
       if (!res.ok || !data.ok) throw new Error();
       setStatus('sent');
-       track('Contact', { label: f.service, service: f.service, email: f.email, phone: f.phone });
+      track('Contact', { label: f.service, service: f.service });
       track('SubmitForm', { label: f.service, service: f.service });
     } catch { setStatus('error'); setError(S('err.send', 'Couldn’t send right now. Email us at {email}.').replace('{email}', SITE.contactEmail)); }
   };

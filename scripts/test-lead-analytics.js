@@ -36,14 +36,14 @@ const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } els
   await ev("[...document.querySelectorAll('button')].find(b=>/^Accept$/.test(b.textContent.trim())).click(); 1"); await sleep(6000);
   const seen = (re) => reqs.some((u) => re.test(u));
   ok('after Accept gtm.js is requested and answered', seen(/^RESP 200 .*googletagmanager\.com\/gtm\.js/) || seen(/googletagmanager\.com\/gtm\.js\?id=GTM-/), reqs.filter((u) => /gtm\.js/.test(u)).join(' | '));
-  ok('after Accept gtag.js (the direct GA4 tag) is requested', seen(/googletagmanager\.com\/gtag\/js\?id=G-/), reqs.filter((u) => /gtag/.test(u)).join(' | '));
-  ok('the loader elements exist in the page (gtm-loader, ga4-loader)', (await ev("!!document.getElementById('gtm-loader') && !!document.getElementById('ga4-loader')")) === true);
+  ok('no direct GA4 tag: gtag/js is never requested (GA4 is configured inside GTM only)', !reqs.some((u) => /gtag\/js/.test(u)), reqs.filter((u) => /gtag/.test(u)).join(' | '));
+  ok('the GTM loader exists and there is no ga4-loader', (await ev("!!document.getElementById('gtm-loader') && !document.getElementById('ga4-loader')")) === true);
   // Google's own side can be slow: in 1 of 8 measured runs the GA4 library answered after 14 s instead of about 1 s (the hit still follows it). Poll up to 20 s.
   for (let i = 0; i < 28 && !reqs.some((u) => /google-analytics\.com\/g\/collect/.test(u) && !/^RESP/.test(u)); i++) await sleep(500);
   const collect = reqs.filter((u) => /google-analytics\.com\/g\/collect/.test(u) && !/^RESP/.test(u)).map((u) => ({ tid: (u.match(/[?&]tid=([^&]+)/) || [])[1], en: decodeURIComponent((u.match(/[?&]en=([^&]+)/) || [])[1] || '') }));
   ok('GA4 hits are sent to google-analytics.com/g/collect', collect.length > 0 && collect.every((c) => /^G-/.test(c.tid || '')), JSON.stringify(collect));
   console.log('INFO  GA4 hits seen: ' + collect.map((c) => `${c.tid} event "${c.en}"`).join(' ; '));
-  console.log('INFO  measurement IDs seen: ' + [...new Set(collect.map((c) => c.tid))].join(', ') + ' (the direct gtag tag uses NEXT_PUBLIC_GA_ID; the GTM container sends its own)');
+  console.log('INFO  measurement IDs seen: ' + [...new Set(collect.map((c) => c.tid))].join(', ') + ' (sent by the GTM container; the site itself loads no GA4 tag)');
   const dl = JSON.parse(await ev('JSON.stringify((window.dataLayer||[]).map(e=>e.event||Object.keys(e)[0]))'));
   ok('dataLayer holds the page-tracking and GTM start events', dl.includes('gtm.js') && dl.length >= 3, dl.join(','));
   await ev(`(()=>{const a=document.querySelector('a[href*="wa.me"]'); a.addEventListener('click',e=>e.preventDefault(),true); a.click(); return 1})()`); await sleep(500);
@@ -76,7 +76,8 @@ const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } els
   await ev("document.querySelector('form button[type=submit]').click(); 1"); await sleep(1500);
   const al = JSON.parse(await ev('JSON.stringify(window.__leads.filter(l=>/api\\/audit/.test(l.url)))'));
   ok('free-audit form: exactly one POST to /api/audit with market "sa"', al.length === 1 && al[0].body && al[0].body.market === 'sa', JSON.stringify(al).slice(0, 220));
-  ws.close(); proc.kill();
+  const adl = JSON.parse(await ev(`JSON.stringify((window.dataLayer||[]).filter(e=>e.event==='AuditRequest'||e.event==='SubmitForm').map(e=>({event:e.event,market:e.market,label:e.label,service:e.service,hasEmail:'email' in e})))`));
+  ok('free-audit form: pushes AuditRequest and SubmitForm to the dataLayer (market sa, label, service, no email or phone)', adl.length === 2 && adl.some((e) => e.event === 'AuditRequest') && adl.every((e) => e.market === 'sa' && e.label === 'Free audit' && !!e.service && !e.hasEmail), JSON.stringify(adl));  ws.close(); proc.kill();
   console.log(`\n${fail ? fail + ' FAILED, ' : 'all '}${pass} passed`);
   process.exit(fail ? 1 : 0);
 })().catch((e) => { console.error('ERR', e); process.exit(1); });

@@ -38,7 +38,7 @@ const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } els
   ok('Saudi, no choice yet: the cookie banner is showing', (await ev("/essential cookies/.test(document.body.innerText)")) === true);
   // 2. Saudi, Accept
   await click('Accept'); await sleep(4500);
-  ok('Saudi, Accept: GTM and GA load straight away', reqs.some((u) => /googletagmanager\.com\/gtm\.js/.test(u)) && reqs.some((u) => /googletagmanager\.com\/gtag\/js/.test(u)), reqs.filter((u) => /googletagmanager/.test(u)).join(' | '));
+  ok('Saudi, Accept: GTM loads straight away (and no direct gtag/js tag)', reqs.some((u) => /googletagmanager\.com\/gtm\.js/.test(u)) && !reqs.some((u) => /googletagmanager\.com\/gtag\/js/.test(u)), reqs.filter((u) => /googletagmanager/.test(u)).join(' | '));
   const c2 = await consentEntries(); ok('Saudi, Accept: Consent Mode update to "granted" is sent', c2.some((x) => /^update:.*analytics_storage:granted/.test(x) && /ad_storage:granted/.test(x)), c2.join(' | '));
   ok('Saudi, Accept: consent is stored as "accepted"', (await ev("localStorage.getItem('ph-cookie-consent')")) === 'accepted');
   await send('Page.navigate', { url: BASE + '/sa/en/contact' }); await sleep(3500); await ev("window.dispatchEvent(new Event('scroll')); 1"); await sleep(1500); await sendLead();

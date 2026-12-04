@@ -8,7 +8,6 @@ import { GTMScript, GTMNoScript } from '@/components/Analytics';
 import PageTracking from '@/components/PageTracking';
 import AiReferrerTracking from '@/components/AiReferrerTracking';
 import MarketBeacon from '@/components/MarketBeacon';
-import GoogleAnalytics from '@/components/GoogleAnalytics';
 import { getLocale } from '@/lib/markets';
 import { NAV, SERVICES, SITE } from '@/lib/site';
 import { saNav, saFooterStrings } from '@/lib/sa-nav';
@@ -29,7 +28,6 @@ export default function RootShell({ market = 'global', locale = 'en', fontClass 
       </head>
       <body className="min-h-screen bg-canvas font-sans text-ink antialiased">
         <a href="#main" className="skip-link">{locale === 'ar' ? 'انتقل إلى المحتوى الرئيسي' : 'Skip to main content'}</a>
-        <GoogleAnalytics />
         <GTMNoScript />
         <PageTracking />
         <AiReferrerTracking />

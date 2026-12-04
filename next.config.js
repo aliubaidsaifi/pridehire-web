@@ -27,7 +27,6 @@ const SA_REDIRECTS = [
 const nextConfig = {
   reactStrictMode: true,
   images: { formats: ['image/avif', 'image/webp'] },
-  eslint: { ignoreDuringBuilds: true },
   // Next's built-in trailing-slash 308 runs BEFORE custom redirects, which made /some-page/ a 2-hop chain.
   // We turn it off and replicate it as the LAST rule below, so every URL still resolves in exactly one hop.
   skipTrailingSlashRedirect: true,

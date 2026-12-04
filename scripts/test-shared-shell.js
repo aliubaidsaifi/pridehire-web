@@ -38,14 +38,14 @@ const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } els
     await ev("window.dispatchEvent(new Event('scroll')); 1"); await sleep(1500);
     const late = JSON.parse(await ev(`JSON.stringify({gtm:!!document.getElementById('gtm-loader'), ga:!!document.getElementById('ga4-loader'), dl:(window.dataLayer||[]).length, gtag: typeof window.gtag})`));
     const optIn = p.startsWith('/sa/'); // Saudi pages are opt-in (lib/consent.js): nothing non-essential before Accept
-    if (optIn) ok(`${p}: opt-in market: after a scroll GTM and GA are still NOT loaded (no choice yet); dataLayer and gtag exist`, !late.gtm && !late.ga && late.dl > 0 && late.gtag === 'function', JSON.stringify(late));
-    else ok(`${p}: GTM and GA load after a scroll; dataLayer and gtag exist`, late.gtm && late.ga && late.dl > 0 && late.gtag === 'function', JSON.stringify(late));
+    if (optIn) ok(`${p}: opt-in market: after a scroll GTM is still NOT loaded (no choice yet); dataLayer exists`, !late.gtm && !late.ga && late.dl > 0 && late.gtag === 'undefined', JSON.stringify(late));
+    else ok(`${p}: GTM loads after a scroll; dataLayer exists; no GA4 tag and no window.gtag`, late.gtm && !late.ga && late.dl > 0 && late.gtag === 'undefined', JSON.stringify(late));
     const hasWa = await ev("(()=>{const a=document.querySelector('a[href*=\"wa.me\"]');if(a){a.addEventListener('click',e=>e.preventDefault(),true);a.click();}return !!a})()");
     // WhatsApp click events: the Saudi pages track them (SaTracked). The global pages' WhatsApp links were never tracked (unchanged, pre-existing), so only Saudi pages are asserted.
     if (hasWa && p.startsWith('/sa/')) { await sleep(300); const want = p.startsWith('/sa/') ? 'sa' : 'global'; ok(`${p}: a WhatsApp click pushes WhatsAppClick with market "${want}"`, (await ev(`(window.dataLayer||[]).some(e=>e.event==='WhatsAppClick'&&e.market==='${want}')`)) === true); }
     await ev("[...document.querySelectorAll('button')].find(b=>/^(Accept|قبول)$/.test(b.textContent.trim())).click(); 1"); await sleep(400);
     const stored = await ev("localStorage.getItem('ph-cookie-consent')");
-    if (optIn) { await sleep(2500); ok(`${p}: opt-in market: Accept loads GTM and GA`, (await ev("!!document.getElementById('gtm-loader') && !!document.getElementById('ga4-loader')")) === true); }
+    if (optIn) { await sleep(2500); ok(`${p}: opt-in market: Accept loads GTM (and no GA4 tag)`, (await ev("!!document.getElementById('gtm-loader') && !document.getElementById('ga4-loader')")) === true); }
     ok(`${p}: Accept stores ph-cookie-consent = accepted and hides the banner`, stored === 'accepted' && (await ev("!!!document.querySelector('[role=dialog]')")) === true, String(stored));
     await send('Page.navigate', { url: BASE + p }); await sleep(3500);
     ok(`${p}: after a reload the banner is not shown again`, (await ev("!!!document.querySelector('[role=dialog]')")) === true);

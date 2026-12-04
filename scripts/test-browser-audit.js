@@ -28,7 +28,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const proc = spawn(EDGE, ['--headless=new', '--disable-gpu', '--remote-debugging-port=9779', '--user-data-dir=' + process.env.TEMP + '/edge-browser-audit', 'about:blank'], { stdio: 'ignore' });
   let targets; for (let i = 0; i < 40; i++) { try { targets = await (await fetch('http://127.0.0.1:9779/json/list')).json(); if (targets.length) break; } catch (e) {} await sleep(500); }
   const ws = new WebSocket(targets.find((t) => t.type === 'page').webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
-  let id = 0; const pend = {}; let msgs = []; let mainStatus = 0; let mainUrl = ''; const reqUrl = {}; let known = 0; const KNOWN = /googletagmanager\.com\/gtag\/js\?id=G-4H8T26M1B9/; // known, owner-pending: the direct GA4 tag for a stream that returns 404 (tracker section 28, GA4); reported, not hidden
+  let id = 0; const pend = {}; let msgs = []; let mainStatus = 0; let mainUrl = ''; const reqUrl = {};
   ws.onmessage = (m) => {
     const d = JSON.parse(m.data);
     if (d.id && pend[d.id]) { pend[d.id](d); delete pend[d.id]; return; }
@@ -36,7 +36,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     else if (d.method === 'Runtime.exceptionThrown') msgs.push('exception: ' + ((d.params.exceptionDetails.exception && d.params.exceptionDetails.exception.description) || d.params.exceptionDetails.text).slice(0, 140));
     else if (d.method === 'Network.responseReceived') { const r = d.params.response; if (d.params.type === 'Document' && r.url === mainUrl) mainStatus = r.status; else if (r.status >= 400) msgs.push(`HTTP ${r.status} ${r.url.slice(0, 100)}`); }
     else if (d.method === 'Network.requestWillBeSent') reqUrl[d.params.requestId] = d.params.request.url;
-    else if (d.method === 'Network.loadingFailed' && !d.params.canceled) { const u = reqUrl[d.params.requestId] || ''; if (KNOWN.test(u)) known++; else msgs.push('request failed: ' + (d.params.errorText || '') + ' ' + u.slice(0, 100)); }
+    else if (d.method === 'Network.loadingFailed' && !d.params.canceled) { const u = reqUrl[d.params.requestId] || ''; msgs.push('request failed: ' + (d.params.errorText || '') + ' ' + u.slice(0, 100)); }
   };
   const send = (method, params = {}) => new Promise((r) => { const i = ++id; pend[i] = r; ws.send(JSON.stringify({ id: i, method, params })); });
   const ev = async (e) => (await send('Runtime.evaluate', { expression: e, returnByValue: true, awaitPromise: true })).result.result.value;
@@ -81,8 +81,6 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     }
   }
   ws.close(); proc.kill();
-  if (known) console.log(`
-INFO  ${known} blocked request(s) to the direct GA4 tag for the dead Measurement ID G-4H8T26M1B9 (HTTP 404 answer, blocked by the browser): known owner-pending GA4 correction, not counted as a failure`);
   console.log(`\n${routes.length} routes x 2 widths = ${loads} page loads (${routes.filter((r) => r.startsWith('/sa/')).length} Saudi, ${routes.filter((r) => r.startsWith('/lp/')).length} landing, ${routes.filter((r) => !/^\/(sa|lp)\//.test(r)).length} India/global/other incl. 404); ${problems ? problems + ' load(s) with problems' : 'no problems'}`);
   process.exit(problems ? 1 : 0);
 })().catch((e) => { console.error('ERR', e); process.exit(1); });
