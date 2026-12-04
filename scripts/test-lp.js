@@ -29,8 +29,8 @@ const ok = (n, c, x = '') => { if (c) pass++; else { fail++; console.log('FAIL  
     ok(`${s}: no rating, statistic, result figure or unverified promise`, !BAD_CLAIMS.some((n) => text.includes(n)), BAD_CLAIMS.filter((n) => text.includes(n)).join(','));
   }
   // browser: submit the form on two pages
+  try { require('fs').rmSync(process.env.TEMP + '/edge-lp', { recursive: true, force: true }); } catch (e) { /* ignore */ } // fresh profile, removed BEFORE the browser starts
   const proc = spawn(EDGE, ['--headless=new', '--disable-gpu', '--remote-debugging-port=9778', '--user-data-dir=' + process.env.TEMP + '/edge-lp', 'about:blank'], { stdio: 'ignore' });
-  try { require('fs').rmSync(process.env.TEMP + '/edge-lp', { recursive: true, force: true }); } catch (e) { /* ignore */ }
   let targets; for (let i = 0; i < 40; i++) { try { targets = await (await fetch('http://127.0.0.1:9778/json/list')).json(); if (targets.length) break; } catch (e) {} await sleep(500); }
   const ws = new WebSocket(targets.find((t) => t.type === 'page').webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
   let id = 0; const pend = {};
@@ -43,10 +43,19 @@ const ok = (n, c, x = '') => { if (c) pass++; else { fail++; console.log('FAIL  
   const setVal = (sel, v) => `(()=>{const e=document.querySelector(${JSON.stringify(sel)}); if(!e) return false; const p=e.tagName==='TEXTAREA'?HTMLTextAreaElement.prototype:HTMLInputElement.prototype; Object.getOwnPropertyDescriptor(p,'value').set.call(e, ${JSON.stringify(v)}); e.dispatchEvent(new Event('input',{bubbles:true})); return true})()`;
   for (const [slug, badge] of [['google-ads', 'Google Ads'], ['graphic-design', 'Graphic Design'], ['seo', 'SEO']]) {
     await send('Page.navigate', { url: 'http://localhost:3134/robots.txt'.replace('http://localhost:3134', BASE) }); await sleep(400); await ev('localStorage.clear(); 1');
-    await send('Page.navigate', { url: `${BASE}/lp/${slug}` }); await sleep(3000); await ev(FAKE);
-    // empty submit is refused client-side, nothing is sent
+    await send('Page.navigate', { url: `${BASE}/lp/${slug}` }); await sleep(1500);
+    // the submit button is disabled until the page has hydrated (before that the browser would submit natively): wait for it, up to 30 s
+    for (let i = 0; i < 60 && (await ev("(()=>{const b=document.querySelector('form button[type=submit]');return !!b&&!b.disabled})()")) !== true; i++) await sleep(500);
+    await ev(FAKE);
+    ok(`${slug}: the submit button is enabled once the page is ready`, (await ev("!document.querySelector('form button[type=submit]').disabled")) === true);
+    // empty submit is refused client-side, nothing is sent, and each problem is shown inline
     await ev("document.querySelector('form button[type=submit]').click(); 1"); await sleep(400);
     ok(`${slug}: an empty form is refused and nothing is sent`, (await ev('window.__leads.length')) === 0 && /name and phone/i.test(await ev('document.body.innerText')));
+    ok(`${slug}: inline errors appear next to the name and phone fields`, (await ev("(()=>{const e=[...document.querySelectorAll('form [role=alert]')].map(x=>x.textContent);return e.some(t=>/enter your name/i.test(t))&&e.some(t=>/enter your phone/i.test(t))&&document.querySelector('form input[type=tel]').getAttribute('aria-invalid')==='true'})()")) === true);
+    // whitespace-only name and an invalid phone are refused too
+    await ev(setVal('input[type=text]:not([aria-hidden])', '    ')); await ev(setVal('input[type=tel]', 'abc')); await ev("document.querySelector('form button[type=submit]').click(); 1"); await sleep(400);
+    ok(`${slug}: a whitespace-only name and the phone "abc" are refused, nothing sent`, (await ev('window.__leads.length')) === 0 && /doesn.t look right/i.test(await ev('document.body.innerText')) && /enter your name/i.test(await ev('document.body.innerText')));
+    await ev(setVal('input[type=text]:not([aria-hidden])', '')); await ev(setVal('input[type=tel]', ''));
     ok(`${slug}: form fields are filled`, (await ev(setVal('input[type=text]:not([aria-hidden])', 'Test Person'))) && (await ev(setVal('input[type=tel]', '+91 90000 00000'))) && (await ev(setVal('textarea', 'Test only'))));
     await ev("document.querySelector('form button[type=submit]').click(); 1"); await sleep(1500);
     const leads = JSON.parse(await ev('JSON.stringify(window.__leads.filter(l=>/api\\/contact/.test(l.url)))'));

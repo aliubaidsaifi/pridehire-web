@@ -1,8 +1,9 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { SITE, SERVICES } from '@/lib/site';
 import { currentMarket } from '@/lib/lead-market';
+import { validPhone, MESSAGES, MESSAGES_AR } from '@/lib/lead-validation';
 import '../app/sa-home.css';
 
 const inputCls = 'w-full rounded-xl border border-line bg-paper px-4 py-3 text-[0.95rem] text-ink placeholder:text-ink/40 outline-none transition focus:border-ink focus:ring-4 focus:ring-ink/5';
@@ -27,6 +28,8 @@ export default function FreeAuditPage({ market = 'global', strings = null }) {
   });
   const [status, setStatus] = useState('idle');
   const [error, setError] = useState('');
+  const [ready, setReady] = useState(false); // submit stays disabled until hydration (see ContactClient)
+  useEffect(() => setReady(true), []);
   const u = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.value }));
   const pick = (k, v) => setF((s) => ({ ...s, [k]: v }));
 
@@ -34,10 +37,12 @@ export default function FreeAuditPage({ market = 'global', strings = null }) {
     e.preventDefault();
     if (!f.name.trim() || !f.email.trim()) { setError(S('err.required', 'Please add your name and email.')); return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email)) { setError(S('err.email', 'That email doesn’t look right.')); return; }
+    if (f.phone.trim() && !validPhone(f.phone)) { setError(S('err.phone', document.documentElement.lang.startsWith('ar') ? MESSAGES_AR.phoneInvalid : MESSAGES.phoneInvalid)); return; }
     setError(''); setStatus('sending');
     try {
-      const res = await fetch('/api/audit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...f, market: sa ? 'sa' : currentMarket() }) });
+      const res = await fetch('/api/audit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...f, name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), market: sa ? 'sa' : currentMarket() }) });
       const data = await res.json().catch(() => ({}));
+      if (res.status === 400 && data.error && !sa) { setStatus('idle'); setError(data.error); return; }
       if (!res.ok || !data.ok) throw new Error(data.error || 'Failed');
       setStatus('sent');
     } catch (err) { setStatus('error'); setError(S('err.send', 'Couldn’t send. Email us at {email}.').replace('{email}', SITE.contactEmail)); }
@@ -122,7 +127,7 @@ export default function FreeAuditPage({ market = 'global', strings = null }) {
             <Field label={S('form.message', 'Message')}><textarea rows={4} value={f.message} onChange={u('message')} className={`${inputCls} resize-none`} placeholder={S('form.message.ph', 'Anything you\'d like us to look at?')} /></Field>
 
             {error && <p className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-600">{error}</p>}
-            <button type="submit" disabled={status === 'sending'} className="btn-primary w-full disabled:opacity-70">
+            <button type="submit" disabled={!ready || status === 'sending'} className="btn-primary w-full disabled:opacity-70">
               {status === 'sending' ? S('form.sending', 'Sending…') : S('form.submit', 'Get My Free Audit')}
             </button>
             <p className="text-center text-xs text-muted">{strings ? S('form.privacy') : 'We reply within 24 hours. Your details stay private.'}</p>

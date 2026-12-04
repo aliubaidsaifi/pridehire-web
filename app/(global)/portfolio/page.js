@@ -2,7 +2,7 @@ import AuditCTA from '@/components/AuditCTA';
 import PortfolioGrid from '@/components/PortfolioGrid';
 import { buildMetadata } from '@/lib/seo';
 
-export const metadata = buildMetadata({ title: 'Portfolio', description: 'Our work — websites, applications and branding built to grow real businesses.', path: '/portfolio' });
+export const metadata = buildMetadata({ title: 'Portfolio', description: 'Websites, automation and design projects by Pride Hire.', path: '/portfolio' });
 
 export default function PortfolioPage() {
   return (

@@ -159,5 +159,5 @@ main:focus{outline:none}
 .ph-head { @apply max-w-2xl; }
 .ph-head h2 { @apply mt-4 text-balance font-display text-3xl font-semibold leading-tight tracking-tightest text-ink sm:text-5xl; }
 .ph-head p.ph-sub { @apply mt-4 max-w-xl text-pretty text-lg leading-relaxed text-muted; }
-.ph-numeral { font-variant-numeric: tabular-nums; -webkit-text-stroke: 1.5px rgb(var(--accent-ink) / 0.55); color: transparent; }
+.ph-numeral { font-variant-numeric: tabular-nums; color: rgb(var(--accent-ink)); } /* solid, not outlined: transparent text cannot pass a contrast check (4.9:1 on white) */
 .ph-tile { position: relative; overflow: hidden; border-radius: 1.75rem; isolation: isolate; }

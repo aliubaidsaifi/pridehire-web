@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { marketFromRequest, MARKET_LABEL } from '@/lib/lead-market';
+import { validateLead, firstError } from '@/lib/lead-validation';
 
 const TO_EMAIL = process.env.CONTACT_TO_EMAIL || 'hr@pridehire.com';
 const FROM_EMAIL = process.env.CONTACT_FROM_EMAIL || 'noreply@pridehire.com';
@@ -10,22 +11,21 @@ const escapeHtml = (s = '') =>
 export async function POST(request) {
   try {
     const data = await request.json();
-    const { name = '', email = '', company = '', projectType = '', budget = '', message = '', website = '' } = data || {};
+    if (!data || typeof data !== 'object' || Array.isArray(data)) return NextResponse.json({ ok: false, error: 'Please check the details and try again.' }, { status: 400 });
+    const { name = '', email = '', phone = '', company = '', projectType = '', budget = '', message = '', website = '' } = data || {};
 
     if (website) return NextResponse.json({ ok: true }); // honeypot
 
     // Input limits: every field must be text and within a sane length (stops oversized or non-text payloads reaching the email service)
-    const LIMITS = { name: 200, email: 254, company: 200, projectType: 200, budget: 200, message: 5000 };
-    for (const [k, v] of Object.entries({ name, email, company, projectType, budget, message })) {
+    const LIMITS = { name: 200, email: 254, phone: 40, company: 200, projectType: 200, budget: 200, message: 5000 };
+    for (const [k, v] of Object.entries({ name, email, phone, company, projectType, budget, message })) {
       if (typeof v !== 'string' || v.length > LIMITS[k]) return NextResponse.json({ ok: false, error: 'Some details are too long or not valid text.' }, { status: 400 });
     }
 
-    if (!name.trim() || !email.trim() || !message.trim()) {
-      return NextResponse.json({ ok: false, error: 'Please include your name, email and a message.' }, { status: 400 });
-    }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      return NextResponse.json({ ok: false, error: 'That email looks invalid.' }, { status: 400 });
-    }
+    // Validation (lib/lead-validation.js, the same rules the forms use): name and message required, at least one of email / phone, and every value given must be valid.
+    // Invalid input is refused here with 400, before anything is sent to the email service.
+    const check = validateLead({ name, email, phone, message }, { requireMessage: true });
+    if (!check.ok) return NextResponse.json({ ok: false, error: firstError(check.errors), errors: check.errors }, { status: 400 });
 
     const apiKey = process.env.BREVO_API_KEY;
     if (!apiKey) {
@@ -40,7 +40,8 @@ export async function POST(request) {
         <table cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse">
           <tr><td style="padding:6px 0;color:#6b6b76;width:130px">Market</td><td><b>${MARKET_LABEL[market]}</b></td></tr>
           <tr><td style="padding:6px 0;color:#6b6b76">Name</td><td>${escapeHtml(name)}</td></tr>
-          <tr><td style="padding:6px 0;color:#6b6b76">Email</td><td><a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a></td></tr>
+          <tr><td style="padding:6px 0;color:#6b6b76">Email</td><td>${email.trim() ? `<a href="mailto:${escapeHtml(email.trim())}">${escapeHtml(email.trim())}</a>` : '—'}</td></tr>
+          <tr><td style="padding:6px 0;color:#6b6b76">Phone</td><td>${escapeHtml(phone.trim()) || '—'}</td></tr>
           <tr><td style="padding:6px 0;color:#6b6b76">Company</td><td>${escapeHtml(company) || '—'}</td></tr>
           <tr><td style="padding:6px 0;color:#6b6b76">Project type</td><td>${escapeHtml(projectType) || '—'}</td></tr>
           <tr><td style="padding:6px 0;color:#6b6b76">Budget</td><td>${escapeHtml(budget) || '—'}</td></tr>
@@ -56,7 +57,7 @@ export async function POST(request) {
       body: JSON.stringify({
         sender: { name: 'PrideHire Website', email: FROM_EMAIL },
         to: [{ email: TO_EMAIL, name: 'PrideHire' }],
-        replyTo: { email, name },
+        ...(email.trim() ? { replyTo: { email: email.trim(), name } } : {}),
         subject: `[${market.toUpperCase()}] New enquiry — ${name}${projectType ? ` · ${projectType}` : ''}`,
         tags: ['website-lead', 'contact-form', `market-${market}`],
         htmlContent: html,

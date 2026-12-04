@@ -1,8 +1,8 @@
 import Link from 'next/link';
-import { PORTFOLIO_NAMES } from '@/lib/site';
+import { PORTFOLIO_PROJECTS } from '@/lib/site';
 import SectionHeading from '@/components/SectionHeading';
 
-// Selected work, names only (owner-approved selection of seven). The artwork is a neutral, abstract brand-colour composition, deliberately not a screenshot or logo:
+// Selected work, names only (owner-confirmed selection). The artwork is a neutral, abstract brand-colour composition, deliberately not a screenshot or logo:
 // it implies no project work. When the owner supplies logos and project screenshots with permission, they replace the artwork tile by tile.
 // No description, deliverable, technology, metric, result, testimonial or link exists for any project; these tiles are not links.
 const ART = [
@@ -15,14 +15,15 @@ const ART = [
   'radial-gradient(90% 100% at 20% 20%, rgb(var(--accent) / .5), transparent 58%), linear-gradient(210deg, #0A0A0B, #2a2a2f)',
 ];
 
-function Tile({ name, i }) {
+function Tile({ name, label, i }) {
   return (
     <li>
       <div className="ph-tile group aspect-[4/3] text-white shadow-soft" style={{ background: ART[i % ART.length] }}>
         <svg aria-hidden viewBox="0 0 200 200" className="pointer-events-none absolute -end-10 -top-10 h-56 w-56 text-white/[0.07] transition-transform duration-700 ease-expo group-hover:rotate-6 group-hover:scale-110" fill="none" stroke="currentColor" strokeWidth="1.2">
           <circle cx="100" cy="100" r="96" /><circle cx="100" cy="100" r="70" /><circle cx="100" cy="100" r="44" /><path d="M4 100h192M100 4v192" />
         </svg>
-        <span className="absolute start-3.5 top-3.5 font-display sm:start-5 sm:top-5 text-sm font-semibold tabular-nums text-white/60">{String(i + 1).padStart(2, '0')}</span>
+        <span className="absolute start-3.5 top-3.5 font-display sm:start-5 sm:top-5 text-sm font-semibold tabular-nums text-white">{String(i + 1).padStart(2, '0')}</span>
+        {label && <span className="absolute end-3.5 top-3.5 rounded-full bg-white/15 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur sm:end-5 sm:top-5">{label}</span>}
         <h3 className="absolute inset-x-3.5 bottom-3.5 text-balance font-display text-lg font-semibold leading-tight tracking-tight sm:inset-x-5 sm:bottom-5 sm:text-2xl lg:text-3xl">{name}</h3>
       </div>
     </li>
@@ -37,15 +38,16 @@ export default function PortfolioShowcase({ variant = 'page' }) {
       <div className="container-px">
         {home && (
           <div className="flex flex-wrap items-end justify-between gap-6">
-            <SectionHeading id="work-title" eyebrow="Selected work" title="Projects we have worked on" sub="A selection of the businesses and projects we have worked with." />
+            <SectionHeading id="work-title" eyebrow="Selected work" title="Projects we have worked on" sub="A selection of our projects." />
             <Link href="/portfolio" className="btn-ghost">See all projects</Link>
           </div>
         )}
+        {!home && <h2 className="sr-only">Selected projects</h2>}
         <ul className={`${home ? 'mt-12' : ''} grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4`}>
-          {PORTFOLIO_NAMES.map((n, i) => <Tile key={n} name={n} i={i} />)}
+          {PORTFOLIO_PROJECTS.map((p, i) => <Tile key={p.name} name={p.name} label={p.label} i={i} />)}
           <li>
             <Link href="/free-audit" className="ph-tile group flex aspect-[4/3] flex-col justify-between bg-accent-ink p-3.5 text-white shadow-soft sm:p-5 transition-colors hover:bg-accent-ink-dark">
-              <span className="font-display text-sm font-semibold text-white/80">Your project</span>
+              <span className="font-display text-sm font-semibold text-white">Your project</span>
               <span className="font-display text-lg font-semibold leading-tight tracking-tight sm:text-2xl lg:text-3xl">Get a free website audit <span aria-hidden className="inline-block transition-transform duration-500 ease-expo group-hover:translate-x-1 rtl:rotate-180">→</span></span>
             </Link>
           </li>

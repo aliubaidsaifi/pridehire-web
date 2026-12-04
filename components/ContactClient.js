@@ -1,10 +1,11 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { SITE, SERVICES } from '@/lib/site';
 import { contactFor, waLink, telLink } from '@/lib/markets';
 import { track } from '@/lib/track';
 import { currentMarket } from '@/lib/lead-market';
+import { validPhone, MESSAGES, MESSAGES_AR } from '@/lib/lead-validation';
 import '../app/sa-home.css';
 
 const inputCls = 'w-full rounded-xl border border-line bg-paper px-4 py-3 text-[0.95rem] text-ink placeholder:text-ink/40 outline-none transition focus:border-accent focus:ring-4 focus:ring-accent/10';
@@ -51,19 +52,23 @@ export default function ContactPage({ market = 'global', strings = null }) {
   const [f, setF] = useState({ name: '', email: '', phone: '', service: serviceList[0].value, message: '', website: '' });
   const [status, setStatus] = useState('idle');
   const [error, setError] = useState('');
+  const [ready, setReady] = useState(false); // the submit button stays disabled until hydration: before that the browser would submit the form natively (a GET to this page with the details in the address bar)
+  useEffect(() => setReady(true), []);
   const u = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.value }));
 
   const submit = async (e) => {
     e.preventDefault();
     if (!f.name.trim() || !f.email.trim() || !f.message.trim()) { setError(S('err.required', 'Please fill in your name, email and a short message.')); return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email)) { setError(S('err.email', 'That email doesn’t look right.')); return; }
+    if (f.phone.trim() && !validPhone(f.phone)) { setError(S('err.phone', document.documentElement.lang.startsWith('ar') ? MESSAGES_AR.phoneInvalid : MESSAGES.phoneInvalid)); return; }
     setError(''); setStatus('sending');
     try {
       const res = await fetch('/api/contact', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: f.name, email: f.email, company: '', projectType: f.service, budget: '', message: `Phone: ${f.phone || '—'}\n\n${f.message}`, website: f.website, market: sa ? 'sa' : currentMarket() }),
+        body: JSON.stringify({ name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), company: '', projectType: f.service, budget: '', message: `Phone: ${f.phone || '—'}\n\n${f.message}`, website: f.website, market: sa ? 'sa' : currentMarket() }),
       });
       const data = await res.json().catch(() => ({}));
+      if (res.status === 400 && data.error && !sa) { setStatus('idle'); setError(data.error); return; }
       if (!res.ok || !data.ok) throw new Error();
       setStatus('sent');
        track('Contact', { label: f.service, service: f.service, email: f.email, phone: f.phone });
@@ -152,7 +157,7 @@ export default function ContactPage({ market = 'global', strings = null }) {
                           </div>
                           <Field label={S('form.message', 'Message')} req><textarea rows={5} value={f.message} onChange={u('message')} className={`${inputCls} resize-none`} placeholder={S('form.message.ph', 'What are you looking to achieve?')} /></Field>
                           {error && <p className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-600">{error}</p>}
-                          <button type="submit" disabled={status === 'sending'} className="btn-primary w-full disabled:opacity-70">
+                          <button type="submit" disabled={!ready || status === 'sending'} className="btn-primary w-full disabled:opacity-70">
                             {status === 'sending' ? S('form.sending', 'Sending…') : S('form.submit', 'Send message')}
                           </button>
                           <p className="text-center text-xs text-muted">{strings ? S('form.privacy') : 'We reply within one business day. Your details stay private.'}</p>

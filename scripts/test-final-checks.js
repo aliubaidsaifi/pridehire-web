@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Final owner checks on a running build (read-only; it never sends a review, lead or email):
- *  A. Portfolio: the seven owner-selected projects appear on /portfolio in the owner's order, names only (no metric, result, description or link), the six old archived
+ *  A. Portfolio: the three owner-confirmed projects appear on /portfolio in the owner's order (Modora Elan labelled "Our own brand"), the removed projects appear nowhere, names only (no metric, result, description or link), the six old archived
  *     projects have no public page, and Waleed Advertising appears on no Saudi page.
  *  B. Archived testimonials: none of the four reviewer names or their quotes appears on any public page (every sitemap URL, the six landing pages, the 404 page).
  *  C. components/Reviews.js is gone and nothing imports or references it.
@@ -17,16 +17,16 @@ let fails = 0; const ok = (n, c, x = '') => { if (c) console.log('PASS  ' + n); 
 const text = (h) => h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#x27;|&apos;/g, "'").replace(/\s+/g, ' ');
 (async () => {
   // A. portfolio
-  const NAMES = ['Honey Bagh', 'Adynext', 'Waleed Advertising', 'Modora Elan', 'Shahi Dawakhana', 'Heatlands Construction Ltd.', 'The IT Guys LLC'];
-  const EXCLUDED = ['Beezhive', 'ProCart'];
+  const NAMES = ['Modora Elan', 'Heatlands Construction Ltd.', 'The IT Guys LLC'];
+  const EXCLUDED = ['Beezhive', 'ProCart', 'Honey Bagh', 'Adynext', 'Shahi Dawakhana', 'Waleed Advertising']; // removed by the owner; Waleed also stays out of every Saudi page
   const ph = await (await fetch(BASE + '/portfolio')).text(); const pt = text(ph);
   const pos = NAMES.map((n) => pt.indexOf(n));
-  ok('A: all seven owner-selected projects are on /portfolio', pos.every((p) => p >= 0), NAMES.filter((n, i) => pos[i] < 0).join(', '));
+  ok('A: all three owner-confirmed projects are on /portfolio', pos.every((p) => p >= 0), NAMES.filter((n, i) => pos[i] < 0).join(', '));
   ok('A: they appear in the owner\'s order', pos.every((p, i) => i === 0 || p > pos[i - 1]));
   const ul = (ph.match(/<ul[^>]*lg:grid-cols-4[^>]*>([\s\S]*?)<\/ul>/) || [])[1] || '';
   const h2 = [...ul.matchAll(/<h3[^>]*>([^<]*)<\/h3>/g)].map((m) => m[1]);
-  ok('A: exactly seven project tiles, one per selected project', h2.length === 7 && NAMES.every((n) => h2.includes(n)), h2.join('|'));
-  ok('A: the project tiles hold only names: no image, project link, figure, percent or plus sign (only the 01-07 index numbers and the audit call-to-action tile)', !!ul && !/<img/.test(ul) && (ul.match(/<a[\s>]/g) || []).length === 1 && /href="\/free-audit"/.test(ul) && !/[0-9%+]/.test(text(ul).replace(/0[1-7]/g, '')), text(ul).slice(0, 120));
+  ok('A: exactly three project tiles, one per confirmed project', h2.length === 3 && NAMES.every((n) => h2.includes(n)), h2.join('|'));
+  ok('A: the project tiles hold only names: no image, project link, figure, percent or plus sign (only the 01-07 index numbers and the audit call-to-action tile)', !!ul && !/<img/.test(ul) && (ul.match(/<a[\s>]/g) || []).length === 1 && /href="\/free-audit"/.test(ul) && !/[0-9%+]/.test(text(ul).replace(/\b0[1-7]\b/g, '')), text(ul).slice(0, 120));
   for (const s of ['modora-elan', 'salonflow', 'auckland-plumbing', 'smile-dental', 'north-shore-roofing', 'coastal-electric']) {
     const r = await fetch(`${BASE}/portfolio/${s}`); ok(`A: archived project /portfolio/${s} has no public page (404)`, r.status === 404, r.status);
   }
@@ -37,9 +37,15 @@ const text = (h) => h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[
   let waleed = []; for (const u of saUrls) { const t = text(await (await fetch(BASE + u)).text()); if (/Waleed/i.test(t)) waleed.push(u); }
   ok(`A: Waleed Advertising appears on none of the ${saUrls.length} Saudi pages`, waleed.length === 0, waleed.join(','));
   ok('A: no Saudi page links to /portfolio', (await Promise.all(saUrls.slice(0, 6).map(async (u) => /href="\/portfolio/.test(await (await fetch(BASE + u)).text())))).every((x) => !x));
+  const tiles = (ul.match(/Our own brand/g) || []).length;
+  ok('A: Modora Elan is labelled "Our own brand" (once, on its tile) and no other tile has a label', tiles === 1 && /Modora Elan[\s\S]*?<\/h3>/.test(ul) && ul.indexOf('Our own brand') < ul.indexOf('Heatlands'), 'labels: ' + tiles);
+  const md = (ph.match(/<meta name="description" content="([^"]*)"/) || [])[1];
+  ok('A: the /portfolio meta description says "Websites, automation and design projects by Pride Hire." and implies no results', md === 'Websites, automation and design projects by Pride Hire.', md);
+  const hh = await (await fetch(BASE + '/')).text(); const strip = (hh.match(/Selected clients and projects[\s\S]*?<\/ul>/) || [''])[0];
+  ok('A: the home strip lists the three confirmed names (Modora Elan marked as our own brand) and nothing else', NAMES.every((n) => strip.includes(n)) && /Our own brand/.test(strip) && !/Honey Bagh|Adynext|Shahi|Waleed/.test(strip), text(strip).slice(0, 160));
   // excluded projects must not appear anywhere public
   const exAll = []; for (const u of [...urls, '/this-page-does-not-exist']) { const t = text(await (await fetch(BASE + u)).text()); for (const e of EXCLUDED) if (t.includes(e)) exAll.push(`${u}: ${e}`); }
-  ok(`A: Beezhive Job Board and ProCart appear on no public page (${urls.length + 1} checked)`, exAll.length === 0, exAll.join(' ; '));
+  ok(`A: the removed projects (Honey Bagh, Adynext, Shahi Dawakhana, Waleed Advertising, Beezhive Job Board, ProCart) appear on no public page (${urls.length + 1} checked)`, exAll.length === 0, exAll.join(' ; '));
   // B. archived testimonials
   const REV = ['Sarah Mitchell', 'James Patel', 'Emma Thompson', 'David Chen', 'Mitchell Dental', 'Patel Plumbing', 'Coastal Roofing', 'Chen Electrical', 'new-patient bookings', 'phone hasn', 'Ranked #1 on Google for our main service', 'easiest agency'];
   const pages = [...new Set([...urls, ...['website-development', 'graphic-design', 'business-automation', 'meta-ads', 'google-ads', 'seo'].map((s) => `/lp/${s}`), '/this-page-does-not-exist'])];

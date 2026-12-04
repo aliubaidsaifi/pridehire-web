@@ -45,7 +45,8 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
       await send('Page.navigate', { url: BASE + u }); await sleep(2200);
       await ev("(async()=>{for(let y=0;y<document.body.scrollHeight;y+=600){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,90))}window.scrollTo(0,0);await new Promise(r=>setTimeout(r,1200));return 1})()");
       const is404 = u === '/this-page-does-not-exist';
-      const info = JSON.parse(await ev('JSON.stringify({sw:document.documentElement.scrollWidth,iw:window.innerWidth,h1:document.querySelectorAll("h1").length})'));
+      let infoRaw; for (let t = 0; t < 4 && !infoRaw; t++) { infoRaw = await ev('JSON.stringify({sw:document.documentElement.scrollWidth,iw:window.innerWidth,h1:document.querySelectorAll("h1").length})'); if (!infoRaw) await sleep(1500); } // retry if the page context was replaced by a late navigation
+      const info = JSON.parse(infoRaw || '{"sw":0,"iw":0,"h1":0}');
       await ev(AXE);
       const ax = JSON.parse(await ev("axe.run(document,{runOnly:['wcag2a','wcag2aa','wcag21aa']}).then(r=>JSON.stringify(r.violations.map(v=>v.id+' x'+v.nodes.length)))"));
       const bad = [];

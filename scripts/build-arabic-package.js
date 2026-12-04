@@ -36,6 +36,7 @@ const UI = [
   ['Cookie settings', 'إعدادات ملفات تعريف الارتباط', 'Footer link that reopens the cookie choice (new, in code)'],
   ['Home', 'الرئيسية', 'Breadcrumb'], ['On this page', 'في هذه الصفحة', 'Contents label'], ['Services in this category', 'الخدمات في هذه الفئة', 'Hub card heading'],
   ['More in this category', 'المزيد في هذه الفئة', 'Service page card heading'], ['View this service', 'اقرأ المزيد عن الخدمة', 'Card link'], ['Message us on WhatsApp', 'راسلنا على واتساب', 'Button'],
+  ['That phone number doesn’t look right. Use 7 to 15 digits; a leading + is fine.', 'رقم الهاتف غير صحيح. استخدم من 7 إلى 15 رقمًا، ويمكن أن يبدأ بعلامة +.', 'Saudi contact and audit forms, phone error (new, in lib/lead-validation.js)'],
   ['How it works', 'كيف نعمل', 'Service page strip heading (new, in code)'], ['Contact us', 'تواصل معنا', 'Step 1 title (new, in code)'], ['Send a message through the form or on WhatsApp.', 'تواصل معنا عبر النموذج أو واتساب.', 'Step 1 text (new; same wording as the approved-for-review Arabic answers)'],
   ['Agree the scope', 'نتفق على النطاق', 'Step 2 title (new, in code)'], ['We reply with the next step and agree the scope with you in writing before work starts.', 'نرد بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء العمل.', 'Step 2 text (new)'],
   ['Remote delivery', 'تسليم عن بُعد', 'Step 3 title (new, in code)'], ['Our team in India delivers the work remotely.', 'يُنفَّذ العمل عن بُعد بواسطة فريقنا في الهند.', 'Step 3 text (new)'],
