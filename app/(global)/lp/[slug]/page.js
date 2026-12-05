@@ -42,7 +42,7 @@ export default async function LandingPage({ params }) {
             <p className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-muted">{lp.sub}</p>
             <div className="mt-8 flex flex-wrap gap-2.5">
               {lp.benefits.slice(0, 3).map((b) => (
-                <span key={b.title} className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-sm font-medium text-ink">
+                <span key={b.title} className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold text-ink">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" className="h-3.5 w-3.5 text-accent"><path d="M5 12l5 5L20 7" strokeLinecap="round" strokeLinejoin="round" /></svg>
                   {b.title}
                 </span>

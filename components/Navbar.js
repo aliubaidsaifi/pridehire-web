@@ -84,7 +84,7 @@ export default function Navbar({ market = 'global', saNav = null, nav: NAV = [],
           <ul className="hidden items-center gap-1 lg:flex">
             {navItems.map((item) => (
               <li key={item.href} className={item.hasDropdown ? 'group relative' : ''}>
-                <Link href={sa ? item.href : to(item.href)} className="flex items-center gap-1 rounded-full px-4 py-2 text-sm font-medium text-ink/70 transition-colors hover:text-ink">
+                <Link href={sa ? item.href : to(item.href)} className="flex items-center gap-1 rounded-full px-4 py-2 text-sm font-semibold text-ink/70 transition-colors hover:text-ink">
                   {item.label}
                   {item.hasDropdown && <Chevron className="text-ink/50 transition-transform duration-300 group-hover:rotate-180" />}
                 </Link>
@@ -116,7 +116,7 @@ export default function Navbar({ market = 'global', saNav = null, nav: NAV = [],
                 {item.hasDropdown ? (
                   <>
                     <button type="button" onClick={() => setServicesOpen((v) => !v)}
-                      className="flex w-full items-center justify-between rounded-xl px-3 py-3 text-base font-medium text-ink/80 hover:bg-paper">
+                      className="flex w-full items-center justify-between rounded-xl px-3 py-3 text-base font-semibold text-ink/80 hover:bg-paper">
                       {item.label}
                       <Chevron className={`transition-transform duration-300 ${servicesOpen ? 'rotate-180' : ''}`} />
                     </button>
@@ -125,7 +125,7 @@ export default function Navbar({ market = 'global', saNav = null, nav: NAV = [],
                         {dropItems.map((s) => (
                           <li key={s.href}>
                             <Link href={s.href} onClick={() => setOpen(false)}
-                              className="block rounded-lg px-3 py-2.5 text-sm text-ink/70 hover:bg-paper hover:text-accent">
+                              className="block rounded-sm px-3 py-2.5 text-sm text-ink/70 hover:bg-paper hover:text-accent">
                               {s.label}
                             </Link>
                           </li>
@@ -134,7 +134,7 @@ export default function Navbar({ market = 'global', saNav = null, nav: NAV = [],
                     </div>
                   </>
                 ) : (
-                  <Link href={sa ? item.href : to(item.href)} onClick={() => setOpen(false)} className="block rounded-xl px-3 py-3 text-base font-medium text-ink/80 hover:bg-paper">
+                  <Link href={sa ? item.href : to(item.href)} onClick={() => setOpen(false)} className="block rounded-xl px-3 py-3 text-base font-semibold text-ink/80 hover:bg-paper">
                     {item.label}
                   </Link>
                 )}

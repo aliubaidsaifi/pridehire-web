@@ -87,7 +87,7 @@ export default function Hero() {
 
           <div className="mt-10 flex flex-wrap gap-2">
             {SERVICES.map((s) => (
-              <span key={s.slug} data-r="pill" className="rounded-full border border-line bg-white/50 px-3.5 py-1.5 text-[0.8rem] font-medium text-muted transition-colors hover:border-accent/40 hover:text-ink">{s.title}</span>
+              <span key={s.slug} data-r="pill" className="rounded-full border border-line bg-white/50 px-3.5 py-1.5 text-[0.8rem] font-semibold text-muted transition-colors hover:border-accent/40 hover:text-ink">{s.title}</span>
             ))}
           </div>
         </div>
@@ -112,7 +112,7 @@ export default function Hero() {
               <span className="h-2 w-2 rounded-full bg-ink/15" />
               <span className="h-2 w-2 rounded-full bg-ink/15" />
               <span className="h-2 w-2 rounded-full bg-ink/15" />
-              <span className="ms-2 flex-1 truncate rounded-md bg-white px-2 py-0.5 text-[10px] text-muted transition-opacity duration-300">
+              <span className="ms-2 flex-1 truncate rounded-sm bg-white px-2 py-0.5 text-[10px] text-muted transition-opacity duration-300">
                 google.com/search?q={queries[queryIdx]}
               </span>
             </div>

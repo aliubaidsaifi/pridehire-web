@@ -50,7 +50,7 @@ export default function TermsPage() {
             <div className="rounded-3xl border border-line bg-paper p-7">
               <h2 className="font-display text-lg font-semibold text-ink">Questions?</h2>
               <p className="mt-2 text-pretty text-muted">
-                Email <a href={`mailto:${SITE.contactEmail}`} className="link-underline font-medium text-ink">{SITE.contactEmail}</a> — we&apos;ll explain anything in plain English.
+                Email <a href={`mailto:${SITE.contactEmail}`} className="link-underline font-semibold text-ink">{SITE.contactEmail}</a> — we&apos;ll explain anything in plain English.
               </p>
             </div>
           </div>

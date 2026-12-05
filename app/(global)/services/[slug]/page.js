@@ -73,7 +73,7 @@ export default async function ServiceDetail({ params }) {
             <p>{d.intro} What&apos;s included: {s.points.join(', ')}.</p>
             <div className="flex flex-wrap gap-2.5 pt-2">
               {s.points.map((p) => (
-                <span key={p} className="rounded-full border border-line bg-paper px-4 py-2 text-sm font-medium text-ink">{p}</span>
+                <span key={p} className="rounded-full border border-line bg-paper px-4 py-2 text-sm font-semibold text-ink">{p}</span>
               ))}
             </div>
             <div className="flex flex-wrap gap-3 pt-4">

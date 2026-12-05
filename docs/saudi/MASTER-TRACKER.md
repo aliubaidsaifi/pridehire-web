@@ -443,3 +443,14 @@ Local review file (2026-12-01): `docs/saudi/reviews/BATCH-B-C-REVIEW.html` (self
 - *Report:* `node scripts/token-report.js` (read-only, never fails). Baseline 2026-12-05: 76 hex colours outside tokens.css, 16 arbitrary `text-[..]`, 5 arbitrary `rounded-[..]`, 0 arbitrary spacing, 54 CSS font-size declarations (+1 inline), 9 non-token @media widths, 0 non-token Tailwind variants (+13 hex in tailwind.config.js).
 - *Screenshots:* `design-source/token-step1/` (`before/`, `after/`, `diff/`, `compare-top-*.png`) for /, /services, /sa/en at 1440 and 390: same page heights, 0.1% to 0.6% of pixels differ (colour shifts only).
 - *Tests:* `test-v3-structure.js` now looks for `.sa-brand` in tokens.css; `test-lead-analytics.js` uses a fresh browser port and profile per run.
+
+## Round 18: design system, step 2 (font switch)
+
+- *Build slowness (found, not a config problem):* design-source/ PNGs were never scanned by Tailwind, tracing or the build. The slow builds came from a cold Turbopack cache (cache invalidated by the token/tailwind change: about 205-262 s, compile about 112 s; warm 50 s, compile 25 s) plus RAM pressure from 86 leftover headless Edge test processes. Screenshots now live outside the repo in G:/ubaid/pridehire-screenshots/; the old design-source/token-step1 PNGs are deleted from the working tree (commit the removal).
+- *Eyebrow dot:* now the accent coral (`rgb(var(--accent))`).
+- *rounded-md / rounded-lg:* only two usages existed (Hero.js search field, Navbar.js dropdown link); both moved to `rounded-sm` (8px, the old look).
+- *English font:* Inter replaced by Plus Jakarta Sans (`next/font/google`, latin, 400/600/700, same `--font-body`); Inter `ss01`/`cv01` feature settings removed.
+- *Arabic:* IBM Plex Sans Arabic stays self-hosted; exact 400, 600 and 700 faces with their own files (new plex-ar-600-arabic/latin.woff2), so no faux bold. sa-home.css: 550 to 600 (3 uses), 650 to 700 (13 uses).
+- *font-medium (500) retired:* 16 uses to font-semibold (nav, buttons, pills, labels, links), 1 (ServicesList heading) to regular 400. Tailwind fontWeight is now only normal / semibold / bold.
+- *Layout impact:* no page changed height by more than 2% (largest -1.41%); 6 headings lost a line; no horizontal overflow; mobile menu items unchanged.
+- *Screenshots:* G:/ubaid/pridehire-screenshots/token-step2/{before,after} for /, /services, /about, /contact, /sa/en, /sa/ar at 1440 and 390.

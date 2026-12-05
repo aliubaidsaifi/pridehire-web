@@ -10,12 +10,12 @@ export default function ClientStrip() {
         <p id="clients-title" className="text-center text-xs font-semibold uppercase tracking-[0.18em] text-muted">Selected clients and projects</p>
         <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 sm:gap-x-12">
           {PORTFOLIO_PROJECTS.map((p) => (
-            <li key={p.name} className="font-display text-lg font-semibold tracking-tight text-ink/60 transition-colors hover:text-ink sm:text-xl">{p.name}{p.label && <span className="ms-2 text-xs font-medium uppercase tracking-[0.12em] text-muted">{p.label}</span>}</li>
+            <li key={p.name} className="font-display text-lg font-semibold tracking-tight text-ink/60 transition-colors hover:text-ink sm:text-xl">{p.name}{p.label && <span className="ms-2 text-xs font-semibold uppercase tracking-[0.12em] text-muted">{p.label}</span>}</li>
           ))}
         </ul>
         <ul className="mt-7 flex flex-wrap items-center justify-center gap-3">
           {TRUST_BADGES.map((b) => (
-            <li key={b} className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-sm font-medium text-ink">
+            <li key={b} className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold text-ink">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" className="h-3.5 w-3.5 text-accent" aria-hidden><path d="M5 12l5 5L20 7" strokeLinecap="round" strokeLinejoin="round" /></svg>
               {b}
             </li>

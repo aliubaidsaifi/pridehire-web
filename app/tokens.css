@@ -40,7 +40,7 @@
   --danger: rgb(var(--rgb-danger));
   --success: rgb(var(--rgb-success));
 
-  /* ---- type: families are unchanged in this step (next/font Inter; Plex Arabic on /sa/ar) ---- */
+  /* ---- type: Plus Jakarta Sans (next/font, --font-body) for every LTR page; self-hosted IBM Plex Sans Arabic on /sa/ar. Weights 400 / 600 / 700 only. ---- */
   --fw-regular: 400;
   --fw-semibold: 600;
   --fw-bold: 700;
@@ -152,7 +152,6 @@
   --coral: #CE4639; --coral-h: #B83A30; --coral-deco: #EA7268;
   --teal: #0B7F86; --teal-deco: #17AFB5; --blue: #3E6A9C; --blue-deco: #527DAE; --purple: #6F5E94; --purple-deco: #8880AF;
   --line-d: rgba(255, 255, 255, 0.16);
-  --fw-medium-legacy: 500; /* weight 500 is retired (weights are 400 / 600 / 700). tailwind font-medium keeps 500 for now so text widths and line wraps do not change; moving it to 600 reflows tags and nav (+33px on /services at 390). Port, then delete. */
   --container-legacy: 78rem; /* the old 1248px container (tailwind max-w-container, .container-px). New pages use --container (1200px) via .container-site. */
 }
 /* Saudi root layouts put .sa-brand on <html>: the separate Saudi coral (DEPRECATED, see above). It already passes contrast, so ink = accent there. */

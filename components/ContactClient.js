@@ -37,7 +37,7 @@ function cardsFor(market, S) {
 function Field({ label, req, children }) {
   return (
     <label className="block">
-      <span className="mb-2 block text-sm font-medium text-ink">{label}{req && <span className="text-accent-ink"> *</span>}</span>
+      <span className="mb-2 block text-sm font-semibold text-ink">{label}{req && <span className="text-accent-ink"> *</span>}</span>
       {children}
     </label>
   );

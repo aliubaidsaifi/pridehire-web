@@ -145,13 +145,13 @@ export default function FreeAuditPage({ market = 'global', strings = null }) {
 function Field({ label, req, children }) {
   return (
     <label className="block">
-      <span className="mb-2 block text-sm font-medium text-ink">{label}{req && <span className="text-ink"> *</span>}</span>
+      <span className="mb-2 block text-sm font-semibold text-ink">{label}{req && <span className="text-ink"> *</span>}</span>
       {children}
     </label>
   );
 }
 function Chip({ active, onClick, children }) {
   return (
-    <button type="button" onClick={onClick} className={`rounded-full border px-4 py-2 text-sm font-medium transition-colors ${active ? 'border-transparent bg-ink text-white' : 'border-line text-ink/70 hover:border-ink/25'}`}>{children}</button>
+    <button type="button" onClick={onClick} className={`rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${active ? 'border-transparent bg-ink text-white' : 'border-line text-ink/70 hover:border-ink/25'}`}>{children}</button>
   );
 }

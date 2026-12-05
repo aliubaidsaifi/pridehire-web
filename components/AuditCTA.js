@@ -25,8 +25,8 @@ export default function AuditCTA({ showPhones = false }) {
             <p className="mt-7 text-center text-xs text-white/60">Free · No obligation · No lock-in</p>
             {showPhones && (
               <div className="mt-8 flex flex-col items-center justify-center gap-3 text-sm text-white/60 sm:flex-row sm:gap-10">
-                <p>India &amp; international: <a href={`tel:${PHONES.IN.e164}`} className="font-medium text-white underline decoration-white/30 underline-offset-4 hover:decoration-white">{PHONES.IN.display}</a></p>
-                <p>Saudi Arabia: <a href={`tel:${PHONES.SA.e164}`} className="font-medium text-white underline decoration-white/30 underline-offset-4 hover:decoration-white">{PHONES.SA.display}</a></p>
+                <p>India &amp; international: <a href={`tel:${PHONES.IN.e164}`} className="font-semibold text-white underline decoration-white/30 underline-offset-4 hover:decoration-white">{PHONES.IN.display}</a></p>
+                <p>Saudi Arabia: <a href={`tel:${PHONES.SA.e164}`} className="font-semibold text-white underline decoration-white/30 underline-offset-4 hover:decoration-white">{PHONES.SA.display}</a></p>
               </div>
             )}
           </div>

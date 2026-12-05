@@ -20,6 +20,8 @@ module.exports = {
   safelist: ['display', 'h1', 'h2', 'h3', 'lead', 'eyebrow', 'container-site', 'section'],
   theme: {
     // Breakpoints: these four only (media queries cannot use CSS variables, so they live here). 2xl is retired.
+    // Weights 400 / 600 / 700 only (font-normal, font-semibold, font-bold).
+    fontWeight: { normal: 'var(--fw-regular)', semibold: 'var(--fw-semibold)', bold: 'var(--fw-bold)' },
     screens: { sm: '640px', md: '768px', lg: '1024px', xl: '1280px' },
     extend: {
       colors: {
@@ -54,8 +56,6 @@ module.exports = {
         xs: body('xs', 'xs'), sm: body('sm', 'sm'), base: body('base', 'base'), lg: body('lg', 'lg'),
         h3: heading('h3'), h2: heading('h2'), h1: heading('h1'), display: heading('display'),
       },
-      // Weights 400 / 600 / 700 only. `medium` (500) is retired (DEPRECATED): it stays 500 for now so existing pages do not reflow; port its 17 uses to 400 or 600.
-      fontWeight: { normal: 'var(--fw-regular)', medium: 'var(--fw-medium-legacy)', semibold: 'var(--fw-semibold)', bold: 'var(--fw-bold)' },
       letterSpacing: { tightest: 'var(--ls-display)' },
       // `container` keeps its legacy 78rem (DEPRECATED) so existing pages do not reflow in this step; `site` is the 1200px container (+ gutters) of the new system.
       maxWidth: { container: 'var(--container-legacy)', site: 'calc(var(--container) + 2 * var(--gutter))' },
