@@ -1,10 +1,7 @@
 /* Saudi homepage v3: "Premium Creative Technology Agency" (owner-approved visual concept). Scoped under .ph3 so no other page is affected. Generated from the approved mockup CSS; header, footer and font-face rules are NOT included (the site shell supplies them). */
 .ph3{
   color-scheme:light;
-  --ink:#17171B; --body:#2B2B31; --muted:#5E5E68; --paper:#F7F6F4; --white:#FFFFFF; --line:#E4E2DE; --line-d:rgba(255,255,255,.16);
-  --coral:#CE4639; --coral-h:#B83A30; --coral-deco:#EA7268;
-  --teal:#0B7F86; --teal-deco:#17AFB5; --blue:#3E6A9C; --blue-deco:#527DAE; --purple:#6F5E94; --purple-deco:#8880AF;
-  --r:8px; --max:1248px; --ease:cubic-bezier(.16,1,.3,1);
+  /* colour, radius, --max and easing variables (--ink --body --muted --paper --white --line --r --max --ease, and the DEPRECATED --coral* / --teal* / --blue* / --purple*) come from app/tokens.css */
 }
 .ph3 *,.ph3 *::before,.ph3 *::after{box-sizing:border-box}
 .ph3{-webkit-text-size-adjust:100%}

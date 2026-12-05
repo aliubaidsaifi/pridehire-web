@@ -12,10 +12,12 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let pass = 0, fail = 0;
 const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } else { fail++; console.log('FAIL  ' + n + (x ? '  [' + String(x).slice(0, 900) + ']' : '')); } };
 (async () => {
-  // Fresh browser profile every run: a profile left over from earlier runs (stored consent, Google cookies) made the GA4 collect check fail intermittently (2026-12-02).
-  try { require('fs').rmSync(process.env.TEMP + '/edge-lead', { recursive: true, force: true }); } catch (e) { /* ignore */ }
-  const proc = spawn(EDGE, ['--headless=new', '--disable-gpu', '--remote-debugging-port=9777', '--user-data-dir=' + process.env.TEMP + '/edge-lead', 'about:blank'], { stdio: 'ignore' });
-  let targets; for (let i = 0; i < 40; i++) { try { targets = await (await fetch('http://127.0.0.1:9777/json/list')).json(); if (targets.length) break; } catch (e) {} await sleep(500); }
+  // Fresh browser profile AND debugging port every run: a headless Edge left over from an earlier run (Windows does not always end its child processes) can keep the old profile
+  // locked and the old port bound, and the test then talked to that stale browser with consent already stored (seen 2026-12-05: GTM requested before any interaction).
+  const RUN = process.pid, PORT = 9800 + (RUN % 150), PROFILE = process.env.TEMP + '/edge-lead-' + RUN;
+  try { require('fs').rmSync(PROFILE, { recursive: true, force: true }); } catch (e) { /* ignore */ }
+  const proc = spawn(EDGE, ['--headless=new', '--disable-gpu', '--remote-debugging-port=' + PORT, '--user-data-dir=' + PROFILE, 'about:blank'], { stdio: 'ignore' });
+  let targets; for (let i = 0; i < 40; i++) { try { targets = await (await fetch('http://127.0.0.1:' + PORT + '/json/list')).json(); if (targets.length) break; } catch (e) {} await sleep(500); }
   const ws = new WebSocket(targets.find((t) => t.type === 'page').webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
   let id = 0; const pend = {}; let reqs = [];
   ws.onmessage = (m) => { const d = JSON.parse(m.data); if (d.id && pend[d.id]) { pend[d.id](d); delete pend[d.id]; } else if (d.method === 'Network.requestWillBeSent') reqs.push(d.params.request.url); else if (d.method === 'Network.responseReceived') { const u = d.params.response.url; if (/googletagmanager\.com\/(gtm|gtag)|google-analytics\.com\/g\/collect/.test(u)) reqs.push('RESP ' + d.params.response.status + ' ' + u); } };

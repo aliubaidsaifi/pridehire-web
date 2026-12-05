@@ -1,3 +1,4 @@
+import '../../tokens.css'; // design tokens first (single source of truth), then the stylesheet that uses them
 import '../../globals.css';
 import RootShell from '@/components/RootShell';
 import './plex-arabic.css';

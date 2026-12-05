@@ -2,19 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #0a0a0b;
-  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
-  /* Accent colour as RGB triplets (consumed by tailwind's accent colours). These defaults are the existing coral: India/global are unchanged. */
-  --accent: 238 106 82;
-  --accent-dark: 228 87 60;
-  --accent-soft: 253 238 234;
-  /* Accessible variant for small text and button fills on light backgrounds (white-on-it 4.9:1, on #f6f6f6 4.6:1). The brand coral above is unchanged and still used for large display text, icons and fills with dark text. */
-  --accent-ink: 197 69 45;
-  --accent-ink-dark: 173 59 38;
-}
-
 @layer base {
   html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; scroll-behavior: auto; }
   body { background-color: var(--background); color: var(--foreground); font-feature-settings: 'ss01', 'cv01'; }
@@ -35,8 +22,17 @@
 @layer components {
   .container-px { @apply mx-auto w-full max-w-container px-5 sm:px-8 lg:px-10; }
 
-  .eyebrow { @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-brand-violet; }
-  .eyebrow::before { content: ''; @apply inline-block h-1.5 w-1.5 rounded-full bg-brand-violet; }
+  /* ===== Design-system classes: built ONLY from app/tokens.css, RTL-safe (logical properties; tracking tokens are 0 in RTL). Kept in tailwind `safelist` so they are
+     always emitted. Pages are NOT ported to them yet (the Saudi .ph3 rules in sa-home.css override .h1/.h2/.h3/.lead inside .ph3, so nothing changes there). ===== */
+  .display { font-size: var(--fs-display); line-height: var(--lh-display); letter-spacing: var(--ls-display); font-weight: var(--fw-bold); text-wrap: balance; }
+  .h1 { font-size: var(--fs-h1); line-height: var(--lh-h1); letter-spacing: var(--ls-h1); font-weight: var(--fw-bold); text-wrap: balance; }
+  .h2 { font-size: var(--fs-h2); line-height: var(--lh-h2); letter-spacing: var(--ls-h2); font-weight: var(--fw-bold); text-wrap: balance; }
+  .h3 { font-size: var(--fs-h3); line-height: var(--lh-h3); letter-spacing: var(--ls-h3); font-weight: var(--fw-bold); }
+  .lead { font-size: var(--fs-lg); line-height: var(--lh-lead); color: var(--ink-500); text-wrap: pretty; }
+  .eyebrow { display: inline-flex; align-items: center; gap: var(--space-2); font-size: var(--fs-xs); line-height: var(--lh-xs); font-weight: var(--fw-semibold); text-transform: uppercase; letter-spacing: var(--ls-eyebrow); color: var(--ink-900); }
+  .eyebrow::before { content: ''; flex: none; width: 6px; height: 6px; border-radius: var(--radius-pill); background-color: var(--ink-900); }
+  .container-site { width: 100%; max-width: calc(var(--container) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
+  .section { padding-block: var(--section-y); }
 
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold;
@@ -121,9 +117,6 @@
 [dir='rtl'] body { font-feature-settings: normal; }
 
 /* ===== Saudi brand + homepage V2 (additive; nothing here applies outside /sa) ===== */
-/* Saudi root layouts put .sa-brand on <html>: accessible coral (white text 4.6:1; hover 5.7:1) in place of the default coral. The logo coral #EA7268 is
-   for decoration only (tailwind: brand-coral). Teal/blue/purple are tailwind brand-* tokens, used sparingly. */
-.sa-brand { --accent: 206 70 57; --accent-dark: 184 58 48; --accent-soft: 253 238 236; --accent-ink: 206 70 57; --accent-ink-dark: 184 58 48; } /* Saudi accent already passes: ink = accent, so the Saudi pages do not change */
 
 /* Homepage entrance: runs on load with no JavaScript. Opacity + 24px rise only (no layout shift). */
 @keyframes sa-rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
