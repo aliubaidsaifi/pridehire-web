@@ -7,7 +7,7 @@
  */
 const { spawn } = require('child_process');
 const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
-const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http://localhost:3134').slice(6));
+const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=' + require('./config').PREVIEW_URL).slice(6));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let pass = 0, fail = 0;
 const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } else { fail++; console.log('FAIL  ' + n + (x ? '  [' + String(x).slice(0, 900) + ']' : '')); } };
@@ -51,7 +51,7 @@ const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } els
   await ev(`(()=>{const a=document.querySelector('a[href*="wa.me"]'); a.addEventListener('click',e=>e.preventDefault(),true); a.click(); return 1})()`); await sleep(500);
   const wa = JSON.parse(await ev(`JSON.stringify((window.dataLayer||[]).filter(e=>e.event==='WhatsAppClick'))`));
   ok('a WhatsApp click pushes WhatsAppClick with market "sa" and a location', wa.length === 1 && wa[0].market === 'sa' && !!wa[0].location, JSON.stringify(wa));
-  const cta = JSON.parse(await ev(`(()=>{const a=document.querySelector('main a.btn-primary'); const href=a.getAttribute('href'); a.addEventListener('click',e=>e.preventDefault(),true); a.click(); return JSON.stringify({href, ev:(window.dataLayer||[]).filter(e=>e.event==='QuoteClick')})})()`));
+  const cta = JSON.parse(await ev(`(()=>{const a=document.querySelector('main a.btn-dark'); const href=a.getAttribute('href'); a.addEventListener('click',e=>e.preventDefault(),true); a.click(); return JSON.stringify({href, ev:(window.dataLayer||[]).filter(e=>e.event==='QuoteClick')})})()`));
   ok('the quote button pushes QuoteClick with market "sa" and links to the Saudi contact page', cta.ev.length === 1 && cta.ev[0].market === 'sa' && /^\/sa\/en\/contact$/.test(cta.href), JSON.stringify(cta));
 
   // ---- contact form (no real send)

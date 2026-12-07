@@ -1,19 +1,25 @@
-import { PROCESS } from '@/lib/site';
-import SectionHeading from '@/components/SectionHeading';
+import SectionHeader from '@/components/SectionHeader';
+import { toneBg } from '@/lib/tone';
+import { IconChip } from '@/components/Icons';
+import Reveal from '@/components/Reveal';
+import { HOME_PROCESS } from '@/lib/site';
 
-// "Our working process": the four existing steps (Audit, Plan, Build, Grow). No timelines or promises added.
-export default function ProcessSteps() {
+// "How we work": six steps in a 3x2 grid (Listen, Plan, Design, Build, Launch, Grow). One line each, no timelines or promises.
+export default function ProcessSteps({ tone, eyebrow = 'How we work', title = 'Our working process', lead = 'Six clear steps from the first conversation to growth.', steps = HOME_PROCESS, stepWord = 'Step' }) {
   return (
-    <section className="ph-section-alt" aria-labelledby="process-title">
-      <div className="container-px">
-        <SectionHeading id="process-title" eyebrow="How we work" title="Our working process" />
-        <ol className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {PROCESS.map((p, i) => (
-            <li key={p.step} className="rounded-3xl border border-line bg-white p-7 shadow-soft">
-              <span className="ph-numeral font-display text-6xl font-semibold leading-none" aria-hidden>{String(i + 1).padStart(2, '0')}</span>
-              <h3 className="mt-6 font-display text-xl font-semibold tracking-tight text-ink">{p.step}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted">{p.body}</p>
-            </li>
+    <section className={`section ${toneBg(tone)}`} aria-labelledby="process-title">
+      <div className="container-site">
+        <SectionHeader id="process-title" eyebrow={eyebrow} title={title} lead={lead} align="center" />
+        <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {steps.map((p, i) => (
+            <Reveal as="li" key={p.step} delay={(i % 3) * 80} className="card card-hover p-6">
+              <div className="flex items-center justify-between">
+                <IconChip name={p.icon} />
+                <span className="font-display text-sm font-semibold tabular-nums text-muted" aria-hidden>{String(i + 1).padStart(2, '0')}</span>
+              </div>
+              <h3 className="h3 mt-6 text-ink"><span className="sr-only">{stepWord} {i + 1}: </span>{p.step}</h3>
+              <p className="mt-2 text-sm text-muted">{p.body}</p>
+            </Reveal>
           ))}
         </ol>
       </div>

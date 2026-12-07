@@ -1,26 +1,33 @@
-import { PORTFOLIO_PROJECTS, MIN_STRIP_NAMES, TRUST_BADGES } from '@/lib/site';
+import { PORTFOLIO_PROJECTS, MIN_STRIP_NAMES } from '@/lib/site';
+import SectionHeader from '@/components/SectionHeader';
+import { toneBg } from '@/lib/tone';
 
-// Strip under the hero: the owner-confirmed project names (names only, no logos until the owner supplies them with permission) and the existing site wording
-// "Free Consultation / No Long-Term Contracts". No ratings, counts, claims or links.
-export default function ClientStrip() {
-  if (PORTFOLIO_PROJECTS.length < MIN_STRIP_NAMES) return null; // too few names for a "selected clients" strip (the code stays; add names to lib/site.js to bring it back)
+// Compact strip under the showcase: the owner-confirmed project names as plain text wordmarks (no logos until the owner supplies them with permission) in a slow marquee.
+// Names only: no ratings, counts, claims or links. The FIRST list is the real, readable one; the other lists are aria-hidden copies that only fill the marquee.
+function Names({ hidden = false, ownBrand }) {
   return (
-    <section className="border-y border-line bg-paper py-10 sm:py-12" aria-labelledby="clients-title">
-      <div className="container-px">
-        <p id="clients-title" className="text-center text-xs font-semibold uppercase tracking-[0.18em] text-muted">Selected clients and projects</p>
-        <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 sm:gap-x-12">
-          {PORTFOLIO_PROJECTS.map((p) => (
-            <li key={p.name} className="font-display text-lg font-semibold tracking-tight text-ink/60 transition-colors hover:text-ink sm:text-xl">{p.name}{p.label && <span className="ms-2 text-xs font-semibold uppercase tracking-[0.12em] text-muted">{p.label}</span>}</li>
-          ))}
-        </ul>
-        <ul className="mt-7 flex flex-wrap items-center justify-center gap-3">
-          {TRUST_BADGES.map((b) => (
-            <li key={b} className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold text-ink">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" className="h-3.5 w-3.5 text-accent" aria-hidden><path d="M5 12l5 5L20 7" strokeLinecap="round" strokeLinejoin="round" /></svg>
-              {b}
-            </li>
-          ))}
-        </ul>
+    <ul aria-hidden={hidden || undefined} className="flex flex-none items-center gap-x-12 pe-12">
+      {PORTFOLIO_PROJECTS.map((p) => (
+        <li key={p.name} className="whitespace-nowrap font-display text-h3 font-bold text-muted transition-colors hover:text-ink">
+          {p.name}{p.label && <span className="ms-3 align-middle text-xs font-semibold uppercase tracking-wider text-muted">{ownBrand || p.label}</span>}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export default function ClientStrip({ tone, eyebrow = 'Projects we’ve worked on', ownBrand }) {
+  if (PORTFOLIO_PROJECTS.length < MIN_STRIP_NAMES) return null; // too few names for the strip (add names to lib/site.js to bring it back)
+  return (
+    <section className={`${toneBg(tone)} py-12 lg:py-16`} aria-labelledby="clients-title">
+      <div className="container-site">
+        <SectionHeader id="clients-title" eyebrow={eyebrow} align="center" className="!mb-6" />
+      </div>
+      <div className="marquee">
+        <div className="marquee-track flex w-max animate-marquee">
+          <div className="flex flex-none"><Names ownBrand={ownBrand} /><Names hidden ownBrand={ownBrand} /><Names hidden ownBrand={ownBrand} /></div>
+          <div aria-hidden className="flex flex-none"><Names hidden ownBrand={ownBrand} /><Names hidden ownBrand={ownBrand} /><Names hidden ownBrand={ownBrand} /></div>
+        </div>
       </div>
     </section>
   );

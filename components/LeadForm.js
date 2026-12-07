@@ -4,7 +4,7 @@ import { useEffect, useId, useState } from 'react';
 import { waLink } from '@/lib/markets';
 import { track } from '@/lib/track';
 import { currentMarket } from '@/lib/lead-market';
-import { validateLead } from '@/lib/lead-validation';
+import { validateLead, MESSAGES } from '@/lib/lead-validation';
 
 const input = 'w-full rounded-xl border border-line bg-paper px-4 py-3 text-[0.95rem] text-ink placeholder:text-ink/40 outline-none transition focus:border-accent focus:ring-4 focus:ring-accent/10';
 const bad = 'border-red-400 focus:border-red-500 focus:ring-red-100';
@@ -12,9 +12,20 @@ const bad = 'border-red-400 focus:border-red-500 focus:ring-red-100';
 // Paid landing-page lead form. Validation (lib/lead-validation.js, also applied by /api/contact): name and phone are required, email is optional but must be valid if given,
 // whitespace-only values count as empty, and each problem is shown inline next to its field. The submit button stays disabled until the page has hydrated, because
 // before that the browser would submit the form natively (a GET to this same page with the visitor's details in the address bar) instead of running this code.
-export default function LeadForm({ service = '' }) {
+// variant 'inline' (home page closing block, on a dark panel): name, phone and a service choice in one compact row; same validation, same /api/contact call, same Lead + SubmitForm events.
+// `services` = the service names offered in the select. The default variant (the /lp pages) is unchanged.
+// `labels` (inline variant only) replaces the English texts, so the Saudi Arabic home can show the same form in Arabic: { aria, name, phone, service, submit, sending,
+// thanks ('{name}' is replaced), thanksBody, sendError, errors: { <lib/lead-validation MESSAGES key>: text } }.
+const L_EN = { aria: 'Quick enquiry', name: 'Your name *', phone: 'Phone number *', service: 'Service (optional)', submit: 'Get My Free Quote', sending: 'Sending…', thanks: 'Thank you, {name}!', thanksBody: 'We’ve received your enquiry and will get back to you within one business day.', sendError: 'Couldn’t send. Call or WhatsApp us instead.', errors: {} };
+const tr = (L, msg) => { const k = Object.keys(MESSAGES).find((x) => MESSAGES[x] === msg); return (k && L.errors[k]) || msg; };
+const trAll = (L, errs) => Object.fromEntries(Object.entries(errs).map(([k, v]) => [k, tr(L, v)]));
+
+export default function LeadForm({ service: serviceProp = '', variant = 'card', services = [], labels }) {
+  const inline = variant === 'inline';
+  const L = { ...L_EN, ...(labels || {}) };
   const uid = useId();
-  const [f, setF] = useState({ name: '', email: '', phone: '', message: '', website: '' });
+  const [f, setF] = useState({ name: '', email: '', phone: '', message: '', website: '', service: '' });
+  const service = inline ? (f.service || 'Home page enquiry') : serviceProp;
   const [status, setStatus] = useState('idle');
   const [errors, setErrors] = useState({});
   const [sendError, setSendError] = useState('');
@@ -25,7 +36,7 @@ export default function LeadForm({ service = '' }) {
   const submit = async (e) => {
     e.preventDefault();
     const check = validateLead(f, { requirePhone: true });
-    if (!check.ok) { setErrors(check.errors); setSendError(''); return; }
+    if (!check.ok) { setErrors(trAll(L, check.errors)); setSendError(''); return; }
     setErrors({}); setSendError(''); setStatus('sending');
     try {
       const res = await fetch('/api/contact', {
@@ -33,18 +44,27 @@ export default function LeadForm({ service = '' }) {
         body: JSON.stringify({
           name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), company: '',
           projectType: service, budget: '',
-          message: `Landing page: ${service}\nPhone: ${f.phone.trim()}\n\n${f.message.trim() || 'No message'}`,
+          message: `${inline ? 'Home page' : 'Landing page'}: ${service}\nPhone: ${f.phone.trim()}\n\n${f.message.trim() || 'No message'}`,
           website: f.website, market: currentMarket(),
         }),
       });
       const data = await res.json().catch(() => ({}));
-      if (res.status === 400 && data.errors) { setErrors(data.errors); setStatus('idle'); return; }
+      if (res.status === 400 && data.errors) { setErrors(trAll(L, data.errors)); setStatus('idle'); return; }
       if (!res.ok || !data.ok) throw new Error();
       setStatus('sent');
       track('Lead', { label: service, service });
       track('SubmitForm', { label: service, service });
-    } catch { setStatus('error'); setSendError('Couldn’t send. Call or WhatsApp us instead.'); }
+    } catch { setStatus('error'); setSendError(L.sendError); }
   };
+
+  if (status === 'sent' && inline) {
+    return (
+      <div className="mx-auto max-w-xl rounded-lg border border-white/20 bg-white/10 p-6 text-center text-white" role="status">
+        <p className="h3 text-white">{L.thanks.replace('{name}', f.name.trim().split(' ')[0])}</p>
+        <p className="mt-2 text-white/80">{L.thanksBody}</p>
+      </div>
+    );
+  }
 
   if (status === 'sent') {
     return (
@@ -62,6 +82,38 @@ export default function LeadForm({ service = '' }) {
   const missing = errors.name || errors.phone ? (!f.name.trim() && !f.phone.trim() ? 'Please add your name and phone number.' : '') : '';
   const field = (k) => ({ id: `${uid}-${k}`, 'aria-invalid': errors[k] || (k !== 'name' && errors.contact) ? 'true' : undefined, 'aria-describedby': errors[k] ? `${uid}-${k}-err` : undefined });
   const err = (k) => errors[k] && <p id={`${uid}-${k}-err`} role="alert" className="mt-1.5 text-sm text-red-600">{errors[k]}</p>;
+
+  if (inline) {
+    const fld = 'h-12 w-full rounded-md border border-white/20 bg-white px-4 text-sm text-ink placeholder:text-ink-500 outline-none transition focus:border-accent focus:ring-4 focus:ring-accent/30';
+    const e = 'mt-1.5 text-start text-sm text-red-300';
+    return (
+      <form onSubmit={submit} noValidate className="mx-auto w-full max-w-4xl" aria-label={L.aria}>
+        <input type="text" tabIndex={-1} autoComplete="off" aria-hidden="true" value={f.website} onChange={u('website')} className="absolute -left-[9999px] h-0 w-0 opacity-0" />
+        <div className="grid gap-3 md:grid-cols-[1fr_1fr_1fr_auto]">
+          <div>
+            <label htmlFor={`${uid}-name`} className="sr-only">{L.name.replace(' *', '')}</label>
+            <input type="text" {...field('name')} autoComplete="name" value={f.name} onChange={u('name')} placeholder={L.name} className={fld} />
+            {errors.name && <p id={`${uid}-name-err`} role="alert" className={e}>{errors.name}</p>}
+          </div>
+          <div>
+            <label htmlFor={`${uid}-phone`} className="sr-only">{L.phone.replace(' *', '')}</label>
+            <input type="tel" {...field('phone')} autoComplete="tel" inputMode="tel" value={f.phone} onChange={u('phone')} placeholder={L.phone} className={fld} />
+            {errors.phone && <p id={`${uid}-phone-err`} role="alert" className={e}>{errors.phone}</p>}
+          </div>
+          <div>
+            <label htmlFor={`${uid}-service`} className="sr-only">{L.service.split(' (')[0]}</label>
+            <select id={`${uid}-service`} value={f.service} onChange={u('service')} className={fld}>
+              <option value="">{L.service}</option>
+              {services.map((x) => <option key={x} value={x}>{x}</option>)}
+            </select>
+          </div>
+          <button type="submit" disabled={!ready || status === 'sending'} className="btn-primary disabled:opacity-70">{status === 'sending' ? L.sending : L.submit}</button>
+        </div>
+        {errors.contact && <p role="alert" className={e}>{errors.contact}</p>}
+        {sendError && <p role="alert" className={e}>{sendError}</p>}
+      </form>
+    );
+  }
 
   return (
     <form onSubmit={submit} noValidate className="rounded-3xl border border-line bg-white p-6 shadow-soft sm:p-8">

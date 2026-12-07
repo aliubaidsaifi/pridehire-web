@@ -7,7 +7,7 @@
  *   node scripts/test-lp.js --url=http://localhost:3134
  */
 const { spawn } = require('child_process');
-const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http://localhost:3134').slice(6));
+const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=' + require('./config').PREVIEW_URL).slice(6));
 const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const SLUGS = ['website-development', 'graphic-design', 'business-automation', 'meta-ads', 'google-ads', 'seo'];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

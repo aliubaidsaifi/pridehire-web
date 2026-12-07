@@ -25,6 +25,7 @@
   --rgb-accent-ink: 197 69 45;       /* #C5452D  accessible coral for small text / button fills (white on it 4.9:1) */
   --rgb-accent-ink-dark: 173 59 38;  /* #AD3B26  its hover (white on it 6.1:1) */
 
+  --rgb-whatsapp: 37 211 102;  /* #25D366  WhatsApp brand green: the floating chat button only */
   --rgb-danger: 180 35 24;   /* #B42318  6.6:1 on white */
   --rgb-success: 21 128 61;  /* #15803D  5.0:1 on white */
 
@@ -93,6 +94,7 @@
 
   /* ---- shadows ---- */
   --shadow-soft: 0 1px 2px rgb(var(--rgb-ink-900) / 0.03), 0 10px 30px -14px rgb(var(--rgb-ink-900) / 0.08);
+  --shadow-md: 0 2px 4px rgb(var(--rgb-ink-900) / 0.04), 0 16px 36px -16px rgb(var(--rgb-ink-900) / 0.14); /* card hover */
   --shadow-lift: 0 1px 2px rgb(var(--rgb-ink-900) / 0.04), 0 20px 44px -20px rgb(var(--rgb-ink-900) / 0.18);
 
   /* ---- motion: one easing, three durations ---- */

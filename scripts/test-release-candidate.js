@@ -7,7 +7,7 @@
  * Social image: og:image and twitter:image are the 1200x630 PNG and it answers 200 as image/png. robots.txt names the sitemap and does not block /sa/.
  * llms.txt lists the Saudi pages.
  */
-const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http://localhost:3134').slice(6));
+const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=' + require('./config').PREVIEW_URL).slice(6));
 const HOST = 'https://www.pridehire.com';
 let pass = 0, fail = 0;
 const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } else { fail++; console.log('FAIL  ' + n + (x ? '  [' + String(x).slice(0, 300) + ']' : '')); } };

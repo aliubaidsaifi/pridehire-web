@@ -41,7 +41,7 @@ const UI = [
   ['Agree the scope', 'نتفق على النطاق', 'Step 2 title (new, in code)'], ['We reply with the next step and agree the scope with you in writing before work starts.', 'نرد بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء العمل.', 'Step 2 text (new)'],
   ['Remote delivery', 'تسليم عن بُعد', 'Step 3 title (new, in code)'], ['Our team in India delivers the work remotely.', 'يُنفَّذ العمل عن بُعد بواسطة فريقنا في الهند.', 'Step 3 text (new)'],
     ['Guides and articles', 'أدلة ومقالات', 'Blog heading'], ['Read this guide', 'اقرأ الدليل', 'Card link'],
-].map(([e, a, w]) => `<tr><td dir="ltr">${esc(e)}</td><td dir="rtl" lang="ar">${esc(a)}</td><td>${esc(w)}</td></tr>`).join('');
+].concat(require('../lib/sa-home-copy.js').reviewRows()).map(([e, a, w]) => `<tr><td dir="ltr">${esc(e)}</td><td dir="rtl" lang="ar">${esc(a)}</td><td>${esc(w)}</td></tr>`).join('');
 const css = (fs.readFileSync(path.join(__dirname, 'build-batch-a.js'), 'utf8').match(/<style>[\s\S]*?<\/style>/) || [''])[0];
 const html = `<title>Arabic Review Package</title>
 <meta name="claude:viewport-fit-sides" content="cover">

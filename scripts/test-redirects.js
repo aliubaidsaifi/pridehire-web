@@ -1,6 +1,6 @@
 /**
  * Redirect regression test for the Saudi English move /sa -> /sa/en (Phase 1). Read-only: it only sends GET requests.
- *   node scripts/test-redirects.js [baseUrl]        (default http://localhost:3000)
+ *   node scripts/test-redirects.js [baseUrl]        (default: PREVIEW_URL from scripts/config.js, http://localhost:3134)
  * Checks, with redirects NOT followed automatically:
  *   - every old Saudi URL answers a real 301, in ONE hop, straight to the final URL, and that URL answers 200 (no chain, no loop)
  *   - trailing-slash variants of old and new URLs go straight to the final no-slash URL
@@ -8,7 +8,7 @@
  *   - unknown /sa/... URLs are a proper 404 (no catch-all), Arabic routes are not redirected by the Saudi rules
  *   - the NZ-to-home redirects and the global trailing-slash rule behave as expected (301 to the home page, one hop; the slash rule stays 308)
  */
-const BASE = (process.argv[2] || 'http://localhost:3000').replace(/\/$/, '');
+const BASE = (process.argv[2] || require('./config').PREVIEW_URL).replace(/\/$/, '');
 const strip = (loc) => (loc ? loc.replace(/^https?:\/\/[^/]+/, '') : null);
 
 async function get(path) {

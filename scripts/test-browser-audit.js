@@ -13,7 +13,7 @@
  */
 const { spawn } = require('child_process');
 const fs = require('fs');
-const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http://localhost:3134').slice(6));
+const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=' + require('./config').PREVIEW_URL).slice(6));
 const ONLY = ((process.argv.find((a) => a.startsWith('--only=')) || '').slice(7) || '').split(',').filter(Boolean);
 const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');

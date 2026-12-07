@@ -11,7 +11,7 @@ export default function HomeFaqList({ faqs }) {
         <div key={f.q} className="border-b border-line first:border-t">
           <button type="button" onClick={() => setOpen(open === i ? -1 : i)} aria-expanded={open === i} aria-controls={`hfaq-${i}`} className="flex w-full items-center justify-between gap-4 py-5 text-start">
             <span className="font-display text-lg font-semibold text-ink">{f.q}</span>
-            <span className={`grid h-8 w-8 shrink-0 place-items-center rounded-full border border-line transition-transform duration-300 ${open === i ? 'rotate-45 bg-ink text-white' : 'text-ink'}`} aria-hidden>
+            <span className={`grid h-8 w-8 shrink-0 place-items-center rounded-pill border border-line transition-transform duration-300 ${open === i ? 'rotate-45 bg-ink text-white' : 'text-ink'}`} aria-hidden>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="h-4 w-4"><path d="M12 5v14M5 12h14" strokeLinecap="round" /></svg>
             </span>
           </button>

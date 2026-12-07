@@ -41,6 +41,7 @@ module.exports = {
           DEFAULT: cssVarColor('--accent'), hover: cssVarColor('--accent-dark'), dark: cssVarColor('--accent-dark'), soft: cssVarColor('--accent-soft'),
           ink: cssVarColor('--accent-ink'), 'ink-dark': cssVarColor('--accent-ink-dark'),
         },
+        whatsapp: cssVarColor('--rgb-whatsapp'),
         danger: cssVarColor('--rgb-danger'),
         success: cssVarColor('--rgb-success'),
         // DEPRECATED (design decision 2026-12-05): the logo colours below and their -ink variants (teal, blue, purple, coral) are retired as UI colours. Not removed yet:
@@ -59,7 +60,7 @@ module.exports = {
       letterSpacing: { tightest: 'var(--ls-display)' },
       // `container` keeps its legacy 78rem (DEPRECATED) so existing pages do not reflow in this step; `site` is the 1200px container (+ gutters) of the new system.
       maxWidth: { container: 'var(--container-legacy)', site: 'calc(var(--container) + 2 * var(--gutter))' },
-      boxShadow: { soft: 'var(--shadow-soft)', lift: 'var(--shadow-lift)' },
+      boxShadow: { soft: 'var(--shadow-soft)', md: 'var(--shadow-md)', lift: 'var(--shadow-lift)' },
       // sm 8 / md 14 / lg 20 / pill. 2xl is the same 20px as lg; xl (12px), 3xl and 4xl are legacy sizes (DEPRECATED) kept so existing pages do not change.
       borderRadius: { sm: 'var(--radius-sm)', md: 'var(--radius-md)', lg: 'var(--radius-lg)', pill: 'var(--radius-pill)', '2xl': 'var(--radius-lg)', '3xl': '1.75rem', '4xl': '2.25rem' },
       // one easing, three durations (duration-300 / duration-500 etc. still work)

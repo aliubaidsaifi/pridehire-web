@@ -34,17 +34,37 @@
   .container-site { width: 100%; max-width: calc(var(--container) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
   .section { padding-block: var(--section-y); }
 
+  /* ===== Buttons: ONE system. Same height (48px), padding (24px) and type for every button; three looks. ===== */
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold;
-    transition: transform 0.5s var(--ease-out-expo), box-shadow 0.5s var(--ease-out-expo), background-color 0.3s ease;
+    display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); box-sizing: border-box;
+    min-height: 48px; padding: 0 var(--space-6); border: 1px solid transparent; border-radius: var(--radius-pill);
+    font-size: var(--fs-sm); line-height: var(--lh-sm); font-weight: var(--fw-semibold); text-align: center;
+    transition: transform var(--dur-slow) var(--ease), box-shadow var(--dur-slow) var(--ease), background-color var(--dur-base) var(--ease), border-color var(--dur-base) var(--ease);
     will-change: transform;
   }
   .btn:hover { transform: translateY(-2px) scale(1.02); }
   .btn:active { transform: translateY(0) scale(0.98); }
-.btn-primary { @apply btn bg-accent-ink text-white shadow-lift hover:bg-accent-ink-dark; }
-  .btn-ghost { @apply btn border border-line bg-white text-ink hover:border-ink/25; }
+  .btn-primary { @apply btn bg-accent-ink text-white shadow-lift hover:bg-accent-ink-dark; } /* coral: accessible coral fill, white text 4.9:1 */
+  .btn-dark { @apply btn bg-ink text-white hover:bg-ink-800; }
+  .btn-ghost { @apply btn border-line bg-white text-ink hover:border-ink/25; }
 
-  .card { @apply rounded-3xl border border-line bg-white shadow-soft; }
+  /* ===== Cards: radius lg (20), border ink-200, soft shadow; .card-hover lifts 2px with the md shadow. `translate` (not transform) so it composes with GSAP transforms. ===== */
+  .card { @apply rounded-lg border border-line bg-white shadow-soft; }
+  .card-hover { transition: box-shadow var(--dur-base) var(--ease), translate var(--dur-base) var(--ease); }
+  .card-hover:hover, .group:hover .card-hover { box-shadow: var(--shadow-md); translate: 0 -2px; }
+
+  /* ===== SectionHeader (components/SectionHeader.js): eyebrow -> title 16px, title -> lead 24px, header -> content 48px. ===== */
+  .section-header { max-width: 48rem; margin-bottom: var(--space-12); text-align: start; }
+  .section-header.is-center { margin-inline: auto; text-align: center; }
+  .section-header .sh-title { margin-top: var(--space-4); }
+  .section-header .sh-eyebrow:first-child + .sh-title { margin-top: var(--space-4); }
+  .section-header > .sh-title:first-child { margin-top: 0; }
+  .section-header .sh-lead { margin-top: var(--space-6); max-width: 36rem; }
+  .section-header.is-center .sh-lead { margin-inline: auto; }
+  .section-header .sh-accent { color: rgb(var(--accent)); }
+  .bg-paper .sh-accent { color: rgb(var(--accent-ink)); } /* coral on the warm background needs the accessible coral (3:1 for large text) */
+  .on-dark .sh-title, .on-dark .eyebrow { color: var(--ink-0); }
+  .on-dark .sh-lead { color: rgb(var(--rgb-ink-0) / 0.7); }
 
   .link-underline { @apply relative inline-block; }
   .link-underline::after {
@@ -73,8 +93,8 @@
   .text-balance { text-wrap: balance; }
   .text-pretty { text-wrap: pretty; }
   .mask-fade-x {
-    -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
-    mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, var(--ink-900) 8%, var(--ink-900) 92%, transparent);
+    mask-image: linear-gradient(to right, transparent, var(--ink-900) 8%, var(--ink-900) 92%, transparent);
   }
   .ease-expo { transition-timing-function: var(--ease-out-expo); }
 
@@ -145,10 +165,59 @@ main:focus{outline:none}
 
 /* ---- Shared layout tokens for the India / global pages (section rhythm, display type, premium cards). The Saudi pages keep their own scoped system in sa-home.css,
    which uses the same radii, content width (78rem) and the accessible coral. ---- */
-.ph-section { @apply py-16 sm:py-24; }
-.ph-section-alt { @apply border-y border-line bg-paper py-16 sm:py-24; }
-.ph-head { @apply max-w-2xl; }
-.ph-head h2 { @apply mt-4 text-balance font-display text-3xl font-semibold leading-tight tracking-tightest text-ink sm:text-5xl; }
-.ph-head p.ph-sub { @apply mt-4 max-w-xl text-pretty text-lg leading-relaxed text-muted; }
 .ph-numeral { font-variant-numeric: tabular-nums; color: rgb(var(--accent-ink)); } /* solid, not outlined: transparent text cannot pass a contrast check (4.9:1 on white) */
-.ph-tile { position: relative; overflow: hidden; border-radius: 1.75rem; isolation: isolate; }
+.ph-tile { position: relative; overflow: hidden; border-radius: var(--radius-lg); isolation: isolate; }
+
+/* =====================================================================================================================================================
+   India home page redesign (2026-12-06): icon chips, reveal-on-scroll, animated hero background, marquee, carousel, floating WhatsApp button.
+   Tokens only; logical properties (RTL-safe); every animation is switched off for prefers-reduced-motion.
+   ===================================================================================================================================================== */
+@layer components {
+  /* icon chip: 40px soft-coral square with a coral line icon */
+  .icon-chip { display: inline-grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: var(--radius-md); background-color: rgb(var(--rgb-accent-soft)); color: rgb(var(--accent-ink)); }
+
+  /* reveal on scroll: fade + 12px rise, once (see components/Reveal.js) */
+  .reveal { opacity: 0; transform: translateY(12px); transition: opacity var(--dur-slow) var(--ease), transform var(--dur-slow) var(--ease); }
+  .reveal.is-in { opacity: 1; transform: none; }
+
+  /* hero: centred layout on a soft animated gradient (CSS only) */
+  .hero-bg { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: linear-gradient(180deg, var(--bg-warm) 0%, rgb(var(--rgb-bg-warm)) 70%, var(--ink-0) 100%); }
+  .hero-blob { position: absolute; border-radius: var(--radius-pill); filter: blur(90px); will-change: transform; animation: hero-drift 22s ease-in-out infinite alternate; }
+  .hero-blob.b1 { width: 36rem; height: 36rem; top: -10rem; inset-inline-start: 4%; background: rgb(var(--accent) / 0.26); }
+  .hero-blob.b2 { width: 32rem; height: 32rem; top: 2rem; inset-inline-end: 2%; background: rgb(var(--rgb-accent-soft)); opacity: 0.95; animation-duration: 28s; animation-delay: -6s; }
+  .hero-blob.b3 { width: 26rem; height: 26rem; bottom: -6rem; inset-inline-start: 38%; background: rgb(var(--accent) / 0.14); animation-duration: 34s; animation-delay: -12s; }
+  @keyframes hero-drift { from { transform: translate3d(-2%, -1%, 0) scale(1); } to { transform: translate3d(4%, 3%, 0) scale(1.12); } }
+  .hero .section-header { max-width: none; }
+  .hero .sh-lead { max-width: 40rem; }
+  .hero .sh-accent { color: rgb(var(--rgb-accent-hover)); } /* coral that still passes 3:1 for large text on the warm background */
+  .hero .sh-eyebrow { padding: var(--space-2) var(--space-4); border: 1px solid var(--ink-200); border-radius: var(--radius-pill); background-color: rgb(var(--rgb-ink-0) / 0.8); backdrop-filter: blur(8px); }
+
+  /* client marquee */
+  .marquee { overflow: hidden; mask-image: linear-gradient(to right, transparent, var(--ink-900) 8%, var(--ink-900) 92%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, var(--ink-900) 8%, var(--ink-900) 92%, transparent); }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+
+  /* insights carousel */
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .carousel-card { flex: none; width: min(84%, 22.5rem); scroll-snap-align: start; }
+  @media (min-width: 1024px) { .carousel-card { width: calc((100% - 2 * var(--space-6)) / 3); } }
+
+  /* floating WhatsApp button: bottom-end, 56px, hidden while the mobile menu is open */
+  .wa-float { position: fixed; z-index: 40; inset-block-end: var(--space-5); inset-inline-end: var(--space-5); display: grid; place-items: center; width: 56px; height: 56px; border-radius: var(--radius-pill); background-color: rgb(var(--rgb-whatsapp)); color: var(--ink-0); box-shadow: var(--shadow-lift); transition: transform var(--dur-base) var(--ease); }
+  .wa-float:hover { transform: translateY(-2px) scale(1.05); }
+  html[data-menu-open] .wa-float { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-blob, .marquee-track { animation: none !important; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .btn, .card-hover, .wa-float { transition: none; }
+  .btn:hover, .card-hover:hover, .group:hover .card-hover, .wa-float:hover { transform: none; translate: none; }
+}
+@layer components {
+  /* showcase card + service card: coral gradients from tokens */
+  .showcase-panel { background: linear-gradient(135deg, rgb(var(--accent)) 0%, rgb(var(--rgb-accent-soft)) 100%); }
+  .service-card::before { content: ''; position: absolute; inset: 0; background: radial-gradient(120% 80% at 90% 0%, rgb(var(--accent) / 0.45), transparent 60%); }
+}
+@layer components {
+  .on-dark .sh-accent { color: rgb(var(--accent)); } /* on a dark panel the bright coral is the accessible one (declared after the .bg-paper rule) */
+}

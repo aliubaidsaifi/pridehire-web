@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Regression check for the global / India-facing pages after the shared-shell changes: every non-Saudi URL in the sitemap answers 200, has exactly one H1,
 // a self-referencing canonical, parseable JSON-LD, a title and description, no horizontal-overflow hint in the markup, and the shared scripts are not in the
-// initial HTML (GTM / gtag are injected after interaction). Read-only.  node scripts/test-global-regression.js --url=http://localhost:3132
-const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http://localhost:3132').slice(6));
+// initial HTML (GTM / gtag are injected after interaction). Read-only.  node scripts/test-global-regression.js --url=http://localhost:3134
+const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=' + require('./config').PREVIEW_URL).slice(6));
 (async () => {
   const sm = await (await fetch(BASE + '/sitemap.xml')).text();
   const urls = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace('https://www.pridehire.com', '')).filter((u) => !u.startsWith('/sa'));

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Visits EVERY Saudi route (all content pages, English and Arabic) at 390 px and 1440 px in headless Edge and reports facts. Read-only.
- *   node scripts/test-route-sweep.js --url=http://localhost:3132 [--shots=<dir>]   (--shots also saves a full-page PNG per route and width)
+ *   node scripts/test-route-sweep.js --url=http://localhost:3134 [--shots=<dir>]   (--shots also saves a full-page PNG per route and width)
  * Per route and width: HTTP result via the page itself, lang/dir, exactly one H1, no horizontal overflow, no uncaught error or console error, no broken image,
  * canonical = the page, og:image present, internal links known, WhatsApp link (wa.me/966...), quote CTA present, hreflang pair (only when the Arabic locale is live).
  */
@@ -10,7 +10,7 @@ const fs = require('fs');
 const C = require('../lib/content-review.js');
 const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const arg = (n, d) => { const a = process.argv.find((x) => x.startsWith(n + '=')); return a ? a.slice(n.length + 1) : d; };
-const BASE = arg('--url', 'http://localhost:3132'), SHOTS = arg('--shots', '');
+const BASE = arg('--url', require('./config').PREVIEW_URL), SHOTS = arg('--shots', '');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const ids = C.listPageIds('sa').filter((x) => x !== 'footer');
 const known = new Set(); const routes = [];

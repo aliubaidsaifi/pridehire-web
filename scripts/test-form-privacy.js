@@ -17,7 +17,7 @@
  */
 const { spawn } = require('child_process');
 const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
-const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http://localhost:3134').slice(6));
+const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=' + require('./config').PREVIEW_URL).slice(6));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let pass = 0, fail = 0;
 const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } else { fail++; console.log('FAIL  ' + n + (x ? '  [' + String(x).slice(0, 600) + ']' : '')); } };
@@ -34,6 +34,7 @@ const PAGES = [
   { path: '/contact', events: ['Contact', 'SubmitForm'] },
   { path: '/free-audit', events: ['AuditRequest', 'SubmitForm'] },
   { path: '/lp/website-development', events: ['Lead', 'SubmitForm'] },
+  { path: '/', events: ['Lead', 'SubmitForm'] }, // home page: the inline lead form in the closing panel
 ];
 
 const START = 'bash scripts/rc-preview.sh   (then re-run this test)';

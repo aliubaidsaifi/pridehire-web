@@ -11,7 +11,7 @@
  */
 const fs = require('fs');
 const path = require('path');
-const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http://localhost:3134').slice(6));
+const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=' + require('./config').PREVIEW_URL).slice(6));
 const root = path.join(__dirname, '..');
 let fails = 0; const ok = (n, c, x = '') => { if (c) console.log('PASS  ' + n); else { fails++; console.log('FAIL  ' + n + (x ? '  [' + String(x).slice(0, 220) + ']' : '')); } };
 const text = (h) => h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#x27;|&apos;/g, "'").replace(/\s+/g, ' ');
@@ -42,7 +42,7 @@ const text = (h) => h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[
   ok('A: Modora Elan is labelled "Our own brand" (once, on its tile) and no other tile has a label', tiles === 1 && /Modora Elan[\s\S]*?<\/h3>/.test(ul) && ul.indexOf('Our own brand') < ul.indexOf('Heatlands'), 'labels: ' + tiles);
   const md = (ph.match(/<meta name="description" content="([^"]*)"/) || [])[1];
   ok('A: the /portfolio meta description says "Websites, automation and design projects by Pride Hire." and implies no results', md === 'Websites, automation and design projects by Pride Hire.', md);
-  const hh = await (await fetch(BASE + '/')).text(); const strip = (hh.match(/Selected clients and projects[\s\S]*?<\/ul>/) || [''])[0];
+  const hh = await (await fetch(BASE + '/')).text(); const strip = (hh.match(/Projects we(?:'|&#x27;|&apos;|\u2019)ve worked on[\s\S]*?<\/ul>/) || [''])[0];
   ok('A: the home strip lists the three confirmed names (Modora Elan marked as our own brand) and nothing else', NAMES.every((n) => strip.includes(n)) && /Our own brand/.test(strip) && !/Honey Bagh|Adynext|Shahi|Waleed/.test(strip), text(strip).slice(0, 160));
   // excluded projects must not appear anywhere public
   const exAll = []; for (const u of [...urls, '/this-page-does-not-exist']) { const t = text(await (await fetch(BASE + u)).text()); for (const e of EXCLUDED) if (t.includes(e)) exAll.push(`${u}: ${e}`); }

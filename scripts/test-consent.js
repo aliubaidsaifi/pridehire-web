@@ -2,13 +2,13 @@
 /**
  * Browser test of the consent wiring (lib/consent.js) in headless Edge against a running build. It never sends a lead: calls to /api/contact, /api/audit and
  * /api/capi are replaced inside the page by a recorder that returns {ok:true}. Analytics requests are real network requests, observed through the DevTools protocol.
- *   node scripts/test-consent.js --url=http://localhost:3150
+ *   node scripts/test-consent.js --url=http://localhost:3134
  * Policy under test: Decline = no non-essential tag, no server-side Meta conversion, ever; Saudi pages are opt-in (nothing until Accept); other markets keep
  * loading analytics after the first interaction until a choice is made; form delivery and market attribution never depend on consent.
  */
 const { spawn } = require('child_process');
 const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
-const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http://localhost:3150').slice(6));
+const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=' + require('./config').PREVIEW_URL).slice(6));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let pass = 0, fail = 0;
 const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } else { fail++; console.log('FAIL  ' + n + (x ? '  [' + String(x).slice(0, 400) + ']' : '')); } };

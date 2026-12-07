@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import SaHomeV3 from '@/components/SaHomeV3';
+import SaHomePage from '@/components/SaHomePage';
 import { loadRenderablePage, pageView, homeView } from '@/lib/market-pages';
 import { buildMetadata } from '@/lib/seo';
 
@@ -17,5 +17,5 @@ export default function Page() {
   if (!page) notFound(); // not approved, or not allowed to render here
   const view = homeView(page, 'ar'); // strict parse of the homepage fields
   if (!view) notFound(); // any required homepage field missing or malformed: fail closed
-  return <SaHomeV3 view={view} locale="ar-SA" />;
+  return <SaHomePage view={view} lang="ar" />;
 }

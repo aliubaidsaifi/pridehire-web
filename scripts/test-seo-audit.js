@@ -5,7 +5,7 @@
  * og:title / og:description / og:image, images with alt, valid JSON-LD, and no Service schema on About / Blog / Contact pages. Across the site: every internal link
  * resolves (200, or a single 301 hop), no sitemap page is an orphan (linked from at least one other page), no duplicate titles or descriptions.
  */
-const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=http://localhost:3134').slice(6));
+const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=' + require('./config').PREVIEW_URL).slice(6));
 const HOST = 'https://www.pridehire.com';
 let fails = 0; const bad = (m) => { fails++; console.log('FAIL  ' + m); };
 const get = async (p, manual = false) => { const r = await fetch(BASE + p, { redirect: manual ? 'manual' : 'follow', signal: AbortSignal.timeout(120000) }); return { status: r.status, loc: r.headers.get('location'), text: await r.text() }; };

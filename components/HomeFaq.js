@@ -1,16 +1,26 @@
-import SectionHeading from '@/components/SectionHeading';
+import SectionHeader from '@/components/SectionHeader';
+import { toneBg } from '@/lib/tone';
 import HomeFaqList from '@/components/HomeFaqList';
+import WhatsAppLink from '@/components/WhatsAppLink';
 import { FaqSchema } from '@/components/Schema';
 import { HOME_FAQS } from '@/lib/site';
+import { waLink } from '@/lib/markets';
 
-// Home page FAQs (visible text and FAQ schema come from the same list, so they always match).
-export default function HomeFaq() {
+const INDIA = { eyebrow: 'FAQ', title: 'Straight answers', lead: 'The questions business owners ask us first.', ask: 'Still have questions?', wa: 'WhatsApp us' };
+
+// Home page FAQs (visible text and FAQ schema come from the same list, so they always match). Two columns on desktop: heading + WhatsApp button, accordion.
+// The Saudi homes pass their own questions (from content/sa/hub.json), labels and WhatsApp link; the FAQPage schema is built from whatever list is shown.
+export default function HomeFaq({ tone, faqs = HOME_FAQS, labels = INDIA, whatsappHref = waLink('global') }) {
   return (
-    <section className="ph-section" aria-labelledby="faq-title">
-      <FaqSchema faqs={HOME_FAQS.map((f) => ({ q: f.q, a: f.a }))} />
-      <div className="container-px grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16">
-        <SectionHeading id="faq-title" eyebrow="FAQ" title="Straight answers" sub="The questions business owners ask us first." />
-        <HomeFaqList faqs={HOME_FAQS} />
+    <section className={`section ${toneBg(tone)}`} aria-labelledby="faq-title">
+      <FaqSchema faqs={faqs.map((f) => ({ q: f.q, a: f.a }))} />
+      <div className="container-site grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+        <div>
+          <SectionHeader id="faq-title" eyebrow={labels.eyebrow} title={labels.title} lead={labels.lead} className="!mb-8" />
+          {labels.ask && <p className="mb-4 text-sm font-semibold text-ink">{labels.ask}</p>}
+          <WhatsAppLink href={whatsappHref} location="home_faq" className="btn-ghost">{labels.wa}</WhatsAppLink>
+        </div>
+        <HomeFaqList faqs={faqs} />
       </div>
     </section>
   );
