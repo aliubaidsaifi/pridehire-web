@@ -3,6 +3,8 @@ import Logo from '@/components/Logo';
 import { SITE } from '@/lib/site';
 import { PHONES, waLink } from '@/lib/markets';
 import CookieSettingsLink from '@/components/CookieSettingsLink';
+import { copyFor } from '@/lib/sa-home-copy';
+import FooterFrame, { FooterHeading, footerLink } from '@/components/FooterFrame';
 
 // Saudi footer: same structure, spacing and sizes as the India Footer (brand + CTA, Explore, Contact, Follow us, bottom bar), but
 // - every label comes from content/sa/footer.json in the page language (so Arabic pages get an Arabic footer),
@@ -18,56 +20,52 @@ export default function SaFooter({ nav, strings = {} }) {
   const year = new Date().getFullYear();
   // Company, the four approved categories (when their hubs render; else the individual services), Blog, Contact
   const links = [nav.company, nav.services, ...(nav.categories && nav.categories.length ? nav.categories : nav.items), nav.blog, nav.contact].filter(Boolean);
-  const col = 'font-display text-xs font-semibold uppercase tracking-wider text-ink';
-  const link = 'text-sm text-muted transition-colors hover:text-accent';
-  return (
-    <footer className="border-t border-line bg-white">
-      <div className="container-px py-10 sm:py-12">
-        <div className="grid gap-8 sm:grid-cols-2 lg:flex lg:justify-between lg:gap-10">
-          <div className="flex flex-col items-start">
-            <Logo href={nav.homeHref} />
-            {nav.cta && <Link href={nav.cta.href} className="btn-primary mt-4 whitespace-nowrap !px-5 !py-2.5 !text-sm !shadow-none">{nav.cta.label}</Link>}
-          </div>
-
-          <div>
-            <p className={col}>{S('footer.explore', 'Explore')}</p>
-            <ul className="mt-4 space-y-2.5">
-              {links.map((l) => <li key={l.href}><Link href={l.href} className={link}>{l.label}</Link></li>)}
-            </ul>
-          </div>
-
-          <div className="space-y-3">
-            <p className={col}>{S('footer.contact', 'Contact')}</p>
-            <a href={`mailto:${SITE.contactEmail}`} className="link-underline block text-sm text-ink">{SITE.contactEmail}</a>
-            <p className="text-sm text-muted">
-              <span className="text-xs font-semibold uppercase tracking-wider text-ink">{S('footer.phone', 'Saudi Arabia')}</span>
-              <br />
-              <a href={`tel:${PHONES.SA.e164}`} dir="ltr" className="link-underline inline-block text-ink">{PHONES.SA.display}</a>
-            </p>
-          </div>
-
-          <div>
-            <p className={col}>{S('footer.follow', 'Follow us')}</p>
-            <div className="mt-4 flex gap-2">
-              {SOCIAL.map((s) => (
-                <a key={s.label} href={s.label === 'WhatsApp' ? waLink('sa') : s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}
-                  className="grid h-9 w-9 place-items-center rounded-full border border-line text-ink transition-colors hover:bg-ink hover:text-white">
-                  <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">{s.icon}</svg>
-                </a>
-              ))}
-            </div>
-          </div>
-        </div>
-
-        <div className="mt-8 flex flex-col items-start justify-between gap-2 border-t border-line pt-5 text-xs text-muted sm:flex-row sm:items-center">
-          <p><span dir="ltr" className="inline-block">© {year} {SITE.name}.</span> {S('footer.rights', 'All rights reserved.')}</p>
-          <div className="flex gap-5">
-            <Link href="/privacy" className="link-underline hover:text-ink">{S('footer.privacy', 'Privacy')}</Link>
-            <Link href="/terms" className="link-underline hover:text-ink">{S('footer.terms', 'Terms')}</Link>
-            <CookieSettingsLink label={String(nav.homeHref || '').startsWith('/sa/ar') ? 'إعدادات ملفات تعريف الارتباط' : 'Cookie settings'} />
-          </div>
+  const legal = 'link-underline hover:text-white';
+  // Same dark shell and heading band as the global footer (FooterFrame).
+  const columns = (
+    <>
+      <div className="flex flex-col items-start">
+        <Logo href={nav.homeHref} dark />
+        {nav.cta && <Link href={nav.cta.href} className="btn-primary mt-6 whitespace-nowrap">{nav.cta.label}</Link>}
+      </div>
+      <nav aria-label={S('footer.explore', 'Explore')}>
+        <FooterHeading>{S('footer.explore', 'Explore')}</FooterHeading>
+        <ul className="mt-3 space-y-3">{links.map((l) => <li key={l.href}><Link href={l.href} className={footerLink}>{l.label}</Link></li>)}</ul>
+      </nav>
+      <div className="space-y-3">
+        <FooterHeading>{S('footer.contact', 'Contact')}</FooterHeading>
+        <a href={`mailto:${SITE.contactEmail}`} className="link-underline mt-2 block text-sm text-white">{SITE.contactEmail}</a>
+        <p className="text-sm text-white/70">
+          <span className="text-xs font-semibold uppercase tracking-wider text-white">{S('footer.phone', 'Saudi Arabia')}</span>
+          <br />
+          <a href={`tel:${PHONES.SA.e164}`} dir="ltr" className="link-underline inline-block text-white">{PHONES.SA.display}</a>
+        </p>
+      </div>
+      <div>
+        <FooterHeading>{S('footer.follow', 'Follow us')}</FooterHeading>
+        <div className="mt-5 flex gap-2">
+          {SOCIAL.map((s) => (
+            <a key={s.label} href={s.label === 'WhatsApp' ? waLink('sa') : s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}
+              className="grid h-9 w-9 place-items-center rounded-pill border border-white/25 text-white transition-colors hover:bg-white hover:text-ink">
+              <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4" aria-hidden>{s.icon}</svg>
+            </a>
+          ))}
         </div>
       </div>
-    </footer>
+    </>
   );
+  const bottom = (
+    <>
+      <p><span dir="ltr" className="inline-block">© {year} {SITE.name}.</span> {S('footer.rights', 'All rights reserved.')}</p>
+      <div className="flex flex-wrap gap-x-5 gap-y-2">
+        <Link href="/privacy" className={legal}>{S('footer.privacy', 'Privacy')}</Link>
+        <Link href="/terms" className={legal}>{S('footer.terms', 'Terms')}</Link>
+        <CookieSettingsLink label={String(nav.homeHref || '').startsWith('/sa/ar') ? 'إعدادات ملفات تعريف الارتباط' : 'Cookie settings'} />
+      </div>
+    </>
+  );
+  const ar = String(nav.homeHref || '').startsWith('/sa/ar');
+  const C = copyFor(ar ? 'ar' : 'en'); // the heading band's Arabic is a DRAFT (needs native review; listed in the Arabic review package via lib/sa-home-copy.js)
+  const top = nav.cta ? { heading: C.footHeading, accent: C.footAccent, primary: nav.cta, whatsapp: { href: waLink('sa'), label: C.footWa } } : null;
+  return <FooterFrame top={top} columns={columns} bottom={bottom} />;
 }

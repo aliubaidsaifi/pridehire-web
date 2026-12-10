@@ -5,12 +5,12 @@
  *   node scripts/test-shared-shell.js --url=http://localhost:3134
  * Checks per page: tracking events are queued in dataLayer from the start (with the market attribute), GTM and GA are NOT loaded before the first interaction,
  * both ARE loaded after a scroll (global pages) or only after Accept (Saudi pages, opt-in), the cookie banner appears (not at once) and Accept stores the same consent value as before, a reload does not show the banner
- * again, no page errors are thrown, and Lenis loads as its own chunk after interaction.
+ * again, no page errors are thrown,.
  */
 const { spawn } = require('child_process');
 const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=' + require('./config').PREVIEW_URL).slice(6));
-const PAGES = ['/', '/about', '/services/seo', '/sa/en', '/sa/ar', '/sa/en/google-ads', '/sa/en/contact'];
+const PAGES = ['/', '/about', '/services/marketing/seo', '/sa/en', '/sa/ar', '/sa/en/google-ads', '/sa/en/contact'];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let pass = 0, fail = 0;
 const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } else { fail++; console.log('FAIL  ' + n + (x ? '  [' + x + ']' : '')); } };

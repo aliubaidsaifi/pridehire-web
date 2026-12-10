@@ -1,0 +1,41 @@
+// India service page: Graphic Design (hub). Data only; rendered by components/ServicePage.js.
+// Sub-pages (visiting cards, flex, logo design, ...) are NOT created yet: content needed (see the tracker).
+module.exports = {
+  path: '/services/graphic-design',
+  kind: 'hub',
+  menuTitle: 'Graphic Design',
+  menuColumn: 'Graphic Design',
+  title: 'Graphic Design',
+  metaTitle: 'Graphic Design, Logos and Brand Visuals',
+  description: 'Logos, brand kits, ad creatives and marketing materials that make small businesses look established. Pride Hire delivers print-ready and web-ready files.',
+  icon: 'palette',
+  outcome: 'Logos, brand identity and creative design that builds trust.',
+  eyebrow: 'Graphic design',
+  h1: 'Design that makes you',
+  accent: 'look established',
+  answer: 'Graphic design is the visual side of your business: your logo, colours, social posts, ads and printed material. Pride Hire designs consistent, professional visuals for small and growing businesses, so customers recognise you and trust you before they read a word, and delivers every file in the formats you need.',
+  deliverables: [
+    { id: 'visiting-cards', icon: 'badge', title: 'Visiting cards', body: 'Clean, memorable cards with your details laid out so they are easy to read and to keep.' },
+    { id: 'flex-banners', icon: 'megaphone', title: 'Flex & banners', body: 'Large-format designs for shopfronts and events. We design the artwork and coordinate printing with a print partner.' },
+    { id: 'brochures', icon: 'plan', title: 'Brochures', body: 'Folded and flat brochures and flyers that explain your offer clearly.' },
+    { id: 'social-media-posts', icon: 'target', title: 'Social posts', body: 'Posts and stories in your brand style, sized for each platform.' },
+    { id: 'menu-cards', icon: 'restaurant', title: 'Menu cards', body: 'Printed and digital menus that are easy to read and match your place.' },
+    { icon: 'design', title: 'Posters', body: 'Eye-catching posters for offers, launches and events.' },
+  ],
+  audienceTitle: 'Design for businesses that want to look the part',
+  steps: [
+    { icon: 'listen', step: 'Brand discovery', body: 'We learn your business, your customers and the look you want.' },
+    { icon: 'design', step: 'Concepts', body: 'We present design directions for you to react to.' },
+    { icon: 'plan', step: 'Refinement', body: 'We refine the chosen direction with your feedback.' },
+    { icon: 'launch', step: 'Delivery', body: 'You receive final files in every format you need.' },
+  ],
+  faqs: [
+    { q: 'What do I get at the end?', a: 'Final design files in the formats you need, such as print-ready and web-ready versions, so you can use them straight away.' },
+    { q: 'Do I own the designs?', a: 'Yes. You own your logo and brand files, and there is no lock-in contract.' },
+    { q: 'Can you match my existing brand?', a: 'Yes. Share your logo, colours and fonts and we design new material that matches them.' },
+    { q: 'Can design be done together with my website and ads?', a: 'Yes. Doing it together keeps your site, ads and social media looking like one business.' },
+    { q: 'How much does design cost?', a: 'It depends on what you need. You get a clear quote up front, with no hidden fees.' },
+  ],
+  subs: [],
+  related: ['/services/branding', '/services/web-development', '/services/marketing/meta-ads'],
+};

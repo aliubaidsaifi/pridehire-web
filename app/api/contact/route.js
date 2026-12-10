@@ -22,9 +22,11 @@ export async function POST(request) {
       if (typeof v !== 'string' || v.length > LIMITS[k]) return NextResponse.json({ ok: false, error: 'Some details are too long or not valid text.' }, { status: 400 });
     }
 
-    // Validation (lib/lead-validation.js, the same rules the forms use): name and message required, at least one of email / phone, and every value given must be valid.
+    // Validation (lib/lead-validation.js, the same rules the forms use): name and message required, phone required (India / global) or phone-or-email (Saudi), and every value given must be valid.
     // Invalid input is refused here with 400, before anything is sent to the email service.
-    const check = validateLead({ name, email, phone, message }, { requireMessage: true });
+    // India / global enquiries need a phone number (email is optional but validated when given); Saudi enquiries keep "phone or email".
+    const market = marketFromRequest(request, data.market);
+    const check = validateLead({ name, email, phone, message }, { requireMessage: true, requirePhone: market !== 'sa' });
     if (!check.ok) return NextResponse.json({ ok: false, error: firstError(check.errors), errors: check.errors }, { status: 400 });
 
     const apiKey = process.env.BREVO_API_KEY;
@@ -33,7 +35,6 @@ export async function POST(request) {
       return NextResponse.json({ ok: false, error: 'Email service isn’t configured yet.' }, { status: 503 });
     }
 
-    const market = marketFromRequest(request, data.market);
     const html = `
       <div style="font-family:Inter,Arial,sans-serif;font-size:15px;color:#0e0e12;line-height:1.6">
         <h2 style="margin:0 0 16px">New project enquiry</h2>

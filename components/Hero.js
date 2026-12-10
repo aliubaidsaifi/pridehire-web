@@ -4,17 +4,18 @@ import Icon from '@/components/Icons';
 import HomeShowcase from '@/components/HomeShowcase';
 import WhatsAppLink from '@/components/WhatsAppLink';
 import { CtaLink } from '@/components/SaTracked';
+import BRAND from '@/lib/brand';
 
 // Home hero: CENTRED layout on a soft animated gradient (CSS only, see .hero-bg in globals.css). One h1. No stock photo. Showcase card directly under the buttons.
 // Server component. The India home uses the defaults; the Saudi homes pass their own text, buttons and trust line (same layout, other content).
 // `ctas` = [{ label, href, kind: 'dark' | 'ghost' | 'whatsapp', tracked }]; `trust` = [{ icon, label }].
 const INDIA = {
-  eyebrow: 'Digital agency · India & Saudi Arabia',
+  eyebrow: BRAND.heroEyebrow,
   title: <>Websites and marketing that<br className="hidden md:block" /></>,
   accent: 'bring you customers.',
   lead: 'Websites, design, ads and automation — everything you need to get found, look premium and win more customers.',
-  ctas: [{ label: 'Start a project', href: '/contact', kind: 'dark' }, { label: 'See our work', href: '/portfolio', kind: 'ghost' }],
-  trust: [{ icon: 'clock', label: 'Free audit in 24h' }, { icon: 'shield', label: 'No long contracts' }, { icon: 'chat', label: 'WhatsApp support' }],
+  ctas: [{ label: BRAND.cta.primary, href: '/contact', kind: 'dark' }, { label: BRAND.cta.secondary, href: '/portfolio', kind: 'ghost' }],
+  trust: [{ icon: 'clock', label: BRAND.facts[0] }, { icon: 'shield', label: BRAND.facts[1] }, { icon: 'chat', label: BRAND.facts[2] }],
 };
 
 function Cta({ c }) {

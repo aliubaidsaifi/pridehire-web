@@ -25,7 +25,7 @@ const url = (p) => pathToFileURL(path.join(root, p)).href;
   for (const v of ['', ' ', '   ', '\t\n', null, undefined, 5]) ok(`name ${JSON.stringify(v)} refused`, !V.validateLead({ ...good, name: v }).ok);
   ok('one-letter name refused', !V.validateLead({ ...good, name: 'A' }).ok);
   for (const v of ['abc', '123', '12345', '1234567890123456', '0000000', '1111111', '+', '++9190000', '90000a0000', '(((()))', ' ']) ok(`phone ${JSON.stringify(v)} refused when given`, v === ' ' ? V.validateLead({ ...good, email: '', phone: v }).errors.contact : !V.validPhone(v));
-  for (const v of ['+91 90000 00000', '9000000000', '(011) 2345-6789', '+966 53 523 9163', '0091.90000.00000', '+٩٦٦ ٥٣ ٥٢٣ ٩١٦٣', '1234567', '123456789012345']) ok(`phone ${v} accepted`, V.validPhone(v), v);
+  for (const v of ['+91 90000 00000', '9000000000', '(011) 2345-6789', '+966 55 188 1213', '0091.90000.00000', '+٩٦٦ ٥٥ ١٨٨ ١٢١٣', '1234567', '123456789012345']) ok(`phone ${v} accepted`, V.validPhone(v), v);
   for (const v of ['not provided', 'a@b', '@x.com', 'a b@c.com', 'plain']) ok(`email ${JSON.stringify(v)} refused`, !V.validEmail(v));
   ok('email with spaces around it is accepted (trimmed)', V.validEmail('  a@b.co  '));
   ok('no email and no phone is refused (contact)', V.validateLead({ name: 'Asha Rao', message: 'x' }).errors.contact === V.MESSAGES.contact);
@@ -52,7 +52,7 @@ const url = (p) => pathToFileURL(path.join(root, p)).href;
   const origLog = console.warn; console.warn = () => {}; const origErr = console.error; console.error = () => {};
   for (const route of ['contact', 'audit']) {
     const POST = await load(route);
-    const base = route === 'contact' ? { name: 'Asha Rao', email: 'asha@example.com', phone: '', company: '', projectType: 'SEO', budget: '', message: 'Hello there', website: '', market: 'in' } : { name: 'Asha Rao', email: 'asha@example.com', phone: '', businessName: 'Rao Traders', service: 'SEO', message: '', website: '', market: 'in' };
+    const base = route === 'contact' ? { name: 'Asha Rao', email: 'asha@example.com', phone: '+91 90000 00000', company: '', projectType: 'SEO', budget: '', message: 'Hello there', website: '', market: 'in' } : { name: 'Asha Rao', email: 'asha@example.com', phone: '', businessName: 'Rao Traders', service: 'SEO', message: '', website: '', market: 'in' };
     const refuse = async (label, body, raw) => { const r = await call(POST, body, raw); ok(`${route}: ${label} -> 400 and nothing sent`, r.status === 400 && r.sends === 0 && r.json.ok === false && !!r.json.error, `status ${r.status}, sends ${r.sends}, ${JSON.stringify(r.json).slice(0, 120)}`); return r; };
     await refuse('empty object', {});
     await refuse('whitespace-only name', { ...base, name: '   ' });
@@ -68,9 +68,12 @@ const url = (p) => pathToFileURL(path.join(root, p)).href;
     if (route === 'contact') {
       await refuse('blank message', { ...base, message: '   ' });
       await refuse('neither email nor phone', { ...base, email: '', phone: '' });
+      await refuse('India / global: email only (phone is required)', { ...base, phone: '' });
+      const sa = await call(POST, { ...base, phone: '', market: 'sa' });
+      ok('contact: Saudi keeps phone-or-email (email only is accepted)', sa.status === 200 && sa.sends === 1, JSON.stringify(sa).slice(0, 160));
       const r = await call(POST, { ...base, email: '', phone: '+91 90000 00000' });
       ok('contact: phone only (no email) is accepted, sent once, and has no reply-to', r.status === 200 && r.sends === 1 && !r.first.body.replyTo && /Phone/.test(r.first.body.htmlContent) && /\+91 90000 00000/.test(r.first.body.htmlContent), JSON.stringify(r).slice(0, 200));
-      const ar = await call(POST, { ...base, email: '', phone: '+٩٦٦ ٥٣ ٥٢٣ ٩١٦٣' });
+      const ar = await call(POST, { ...base, email: '', phone: '+٩٦٦ ٥٥ ١٨٨ ١٢١٣' });
       ok('contact: Arabic-digit Saudi phone is accepted', ar.status === 200 && ar.sends === 1, JSON.stringify(ar).slice(0, 160));
     } else {
       await refuse('phone only (the audit report needs an email)', { ...base, email: '', phone: '9000000000' });

@@ -18,9 +18,12 @@
   --rgb-ink-100: 242 239 233;  /* #F2EFE9  subtle fills */
   --rgb-ink-0: 255 255 255;    /* #FFFFFF */
   --rgb-bg-warm: 250 247 242;  /* #FAF7F2  warm page / section background */
+  --nav-h: 81px;                /* navbar height: 80px bar + 1px border. The sticky sub-nav sticks at this offset. */
+  --rgb-line-warm: 234 223 210; /* #EADFD2  warm cream border: cards and hairlines on the service pages (white and warm sections) */
 
   --rgb-accent: 238 106 82;        /* #EE6A52  coral: large text, icons, fills carrying dark text */
-  --rgb-accent-hover: 217 85 62;   /* #D9553E */
+  --rgb-accent-hover: 217 85 62;   /* #D9553E  button hover */
+  --rgb-accent-heading: 232 85 61; /* #E8553D  vibrant coral for large headings (>=24px, 700): 3.6:1 on white, 3.4:1 on #FAF7F2 */
   --rgb-accent-soft: 253 238 234;  /* #FDEEEA */
   --rgb-accent-ink: 197 69 45;       /* #C5452D  accessible coral for small text / button fills (white on it 4.9:1) */
   --rgb-accent-ink-dark: 173 59 38;  /* #AD3B26  its hover (white on it 6.1:1) */
@@ -38,6 +41,7 @@
   --ink-100: rgb(var(--rgb-ink-100));
   --ink-0: rgb(var(--rgb-ink-0));
   --bg-warm: rgb(var(--rgb-bg-warm));
+  --line-warm: rgb(var(--rgb-line-warm));
   --danger: rgb(var(--rgb-danger));
   --success: rgb(var(--rgb-success));
 
@@ -123,6 +127,7 @@
 :root {
   --accent: var(--rgb-accent);               /* RGB triplets, consumed by tailwind's accent colours */
   --accent-dark: var(--rgb-accent-hover);
+  --accent-heading: var(--rgb-accent-heading);
   --accent-soft: var(--rgb-accent-soft);
   --accent-ink: var(--rgb-accent-ink);
   --accent-ink-dark: var(--rgb-accent-ink-dark);
@@ -157,4 +162,4 @@
   --container-legacy: 78rem; /* the old 1248px container (tailwind max-w-container, .container-px). New pages use --container (1200px) via .container-site. */
 }
 /* Saudi root layouts put .sa-brand on <html>: the separate Saudi coral (DEPRECATED, see above). It already passes contrast, so ink = accent there. */
-.sa-brand { --accent: 206 70 57; --accent-dark: 184 58 48; --accent-soft: 253 238 236; --accent-ink: 206 70 57; --accent-ink-dark: 184 58 48; }
+.sa-brand { --accent-heading: 214 74 56; --accent: 206 70 57; --accent-dark: 184 58 48; --accent-soft: 253 238 236; --accent-ink: 206 70 57; --accent-ink-dark: 184 58 48; }

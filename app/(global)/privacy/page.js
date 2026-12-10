@@ -1,7 +1,9 @@
 import { SITE } from '@/lib/site';
+import LegalPage from '@/components/page/LegalPage';
 import { buildMetadata } from '@/lib/seo';
+import BRAND from '@/lib/brand';
 
-export const metadata = buildMetadata({ title: 'Privacy Policy', description: 'How Pride Hire collects, uses and protects your personal information.', path: '/privacy' });
+export const metadata = buildMetadata({ title: 'Privacy Policy | How We Handle Your Data | Pride Hire', description: 'How Pride Hire collects, uses and protects the details you share through our forms. We never sell your data or send marketing emails you did not ask for.', path: '/privacy', absoluteTitle: true });
 
 const UPDATED = 'July 2026';
 
@@ -48,53 +50,8 @@ const SECTIONS = [
 
 export default function PrivacyPage() {
   return (
-    <>
-      <section className="relative overflow-hidden pt-28 sm:pt-36">
-        <div aria-hidden className="bg-grid bg-grid-fade pointer-events-none absolute inset-x-0 top-0 h-[360px]" />
-        <div className="container-px relative pb-8">
-          <span className="eyebrow">Legal</span>
-          <h1 className="mt-4 max-w-3xl font-display text-4xl font-semibold leading-[1.05] tracking-tightest text-ink sm:text-6xl">
-            Privacy Policy
-          </h1>
-          <p className="mt-5 text-sm text-muted">Last updated: {UPDATED}</p>
-        </div>
-      </section>
-
-      <section className="py-12 sm:py-16">
-        <div className="container-px">
-          <div className="max-w-3xl space-y-12">
-            {SECTIONS.map((s, i) => (
-              <div key={s.h} className="border-t border-line pt-8">
-                <div className="grid gap-4 sm:grid-cols-[48px_1fr] sm:gap-8">
-                  <span className="font-display text-sm font-semibold text-accent-ink">{String(i + 1).padStart(2, '0')}</span>
-                  <div>
-                    <h2 className="font-display text-xl font-semibold tracking-tight text-ink sm:text-2xl">{s.h}</h2>
-                    {s.p.map((t) => (
-                      <p key={t} className="mt-3 text-pretty leading-relaxed text-muted">{t}</p>
-                    ))}
-                    {s.list && (
-                      <ul className="mt-4 space-y-2">
-                        {s.list.map((t) => (
-                          <li key={t} className="flex items-start gap-3 text-muted">
-                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />{t}
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-                  </div>
-                </div>
-              </div>
-            ))}
-
-            <div className="rounded-3xl border border-line bg-paper p-7">
-              <h2 className="font-display text-lg font-semibold text-ink">Questions about your data?</h2>
-              <p className="mt-2 text-pretty text-muted">
-                Email us at <a href={`mailto:${SITE.contactEmail}`} className="link-underline font-semibold text-ink">{SITE.contactEmail}</a> and we&apos;ll get back to you within one business day.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-    </>
+    <LegalPage title="Privacy Policy" updated={UPDATED} sections={SECTIONS} boxTitle="Questions about your data?">
+      <>Email us at <a href={`mailto:${SITE.contactEmail}`} className="link-underline font-semibold text-ink">{SITE.contactEmail}</a> and we&apos;ll get back to you {BRAND.replyTime}.</>
+    </LegalPage>
   );
 }

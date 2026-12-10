@@ -10,8 +10,14 @@ import PageTracking from '@/components/PageTracking';
 import AiReferrerTracking from '@/components/AiReferrerTracking';
 import MarketBeacon from '@/components/MarketBeacon';
 import { getLocale, getMarket, contactFor, waLink, ORG } from '@/lib/markets';
-import { NAV, SERVICES } from '@/lib/site';
+import { NAV } from '@/lib/site';
+import S from '@/content/in/services';
 import { saNav, saFooterStrings } from '@/lib/sa-nav';
+import BRAND from '@/lib/brand';
+import SiteWhatsApp from '@/components/SiteWhatsApp';
+
+// Page names for the floating WhatsApp message: the service pages by path (other pages use the document title).
+const WA_NAMES = Object.fromEntries(S.LIST.map((p) => [p.path, p.menuTitle || p.title]));
 
 /**
  * The <html> document shared by every root layout. lang and dir come from lib/markets.js, so a locale's
@@ -24,8 +30,8 @@ export default function RootShell({ market = 'global', locale = 'en', fontClass 
   const contact = contactFor(market);
   // Arabic hours line: wording needs the native review (listed in the master tracker). English comes from lib/markets.js.
   const hours = locale === 'ar' ? 'الأحد–الخميس 9–6 بتوقيت السعودية' : (mk.hoursLabel || getMarket('global').hoursLabel);
-  const barLabels = { linkedin: locale === 'ar' ? 'لينكدإن' : 'LinkedIn' };
-  const linkedin = ORG.sameAs.find((u) => u.includes('linkedin.com')) || null;
+  const ar = locale === 'ar'; // Arabic labels for Facebook / Instagram are DRAFT (native review)
+  const socials = [['linkedin', ar ? 'لينكدإن' : 'LinkedIn'], ['facebook', ar ? 'فيسبوك' : 'Facebook'], ['instagram', ar ? 'إنستغرام' : 'Instagram']].filter(([k]) => BRAND.social[k]).map(([k, label]) => ({ key: k, label, href: BRAND.social[k] })); // filled URLs only
   const footerStrings = market === 'sa' ? saFooterStrings(locale) : null; // Saudi footer + cookie banner labels, in the page language
   return (
     <html lang={loc.lang} dir={loc.dir} className={fontClass} style={{ '--font-display': 'var(--font-body)' }}>
@@ -42,10 +48,11 @@ export default function RootShell({ market = 'global', locale = 'en', fontClass 
         <SmoothScroll>
           <OrganizationSchema />
           <WebsiteSchema inLanguage={market === 'sa' ? loc.lang : 'en'} />
-          <UtilityBar phone={contact.phone} phoneDisplay={contact.display} email={ORG.email} hours={hours} linkedin={linkedin} labels={barLabels} />
-          <Navbar market={market} whatsappHref={waLink(market)} saNav={nav} nav={NAV} services={SERVICES.map((s) => ({ slug: s.slug, title: s.title, outcome: s.outcome }))} ctaLabel="Get Free Audit" />
+          <UtilityBar phone={contact.phone} phoneDisplay={contact.display} email={ORG.email} hours={hours} socials={socials} />
+          <Navbar market={market} whatsappHref={waLink(market)} saNav={nav} nav={NAV} serviceColumns={S.MENU} ctaLabel={BRAND.cta.nav} />
           <main id="main" tabIndex={-1}>{children}</main>
           {nav ? <SaFooter nav={nav} strings={footerStrings} /> : <Footer market={market} locale={locale} saNav={nav} />}
+          {market === 'global' && <SiteWhatsApp base={`https://wa.me/${contact.whatsapp}`} names={WA_NAMES} />}
           <CookieConsent strings={footerStrings} />
         </SmoothScroll>
       </body>

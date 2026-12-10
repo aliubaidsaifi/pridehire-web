@@ -22,7 +22,7 @@ const ok = (n, c, x = '') => { if (c) pass++; else { fail++; console.log('FAIL  
     ok(`${s}: 200`, r.status === 200, r.status);
     ok(`${s}: noindex robots tag`, /<meta name="robots" content="noindex/.test(html));
     ok(`${s}: one H1`, (html.match(/<h1[\s>]/g) || []).length === 1);
-    ok(`${s}: the lead form is on the page twice (hero and closing band)`, (html.match(/Get My Free Quote/g) || []).length === 2);
+    ok(`${s}: the lead form is on the page twice (hero and closing band)`, (html.match(/Get my free quote/g) || []).length === 2);
     ok(`${s}: phone, email and WhatsApp links`, /href="tel:/.test(html) && /href="mailto:/.test(html) && /href="https:\/\/wa\.me\//.test(html));
     ok(`${s}: FAQ schema`, /"@type":"FAQPage"/.test(html));
     ok(`${s}: no testimonial or review markup (quotes, reviewer cards, star ratings, review schema)`, !/<blockquote|Testimonials|What (our )?clients say|out of 5 stars|\u2605\u2605|"@type":"Review"|aggregateRating/.test(html.replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/g, '')));

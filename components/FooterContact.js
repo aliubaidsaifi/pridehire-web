@@ -12,7 +12,9 @@ const LINES = {
   SA: { label: 'Saudi Arabia', phone: PHONES.SA },
 };
 
-export default function FooterContact({ inHref = null, saHref = null }) {
+export default function FooterContact({ inHref = null, saHref = null, dark = false }) {
+  const muted = dark ? 'text-white/70' : 'text-muted';
+  const strong = dark ? 'text-white' : 'text-ink';
   const market = marketFromPath(usePathname() || '/');
   const show = market === 'sa' ? ['SA'] : market === 'in' ? ['IN'] : ['IN', 'SA'];
   const switchLink = market === 'sa' && inHref ? { href: inHref, text: 'In India? See our India services' }
@@ -20,13 +22,13 @@ export default function FooterContact({ inHref = null, saHref = null }) {
   return (
     <>
       {show.map((k) => (
-        <p key={k} className="text-sm text-muted">
-          <span className="text-xs font-semibold uppercase tracking-wider text-ink">{LINES[k].label}</span>
+        <p key={k} className={`text-sm ${muted}`}>
+          <span className={`text-xs font-semibold uppercase tracking-wider ${strong}`}>{LINES[k].label}</span>
           <br />
-          <a href={`tel:${LINES[k].phone.e164}`} dir="ltr" className="link-underline text-ink">{LINES[k].phone.display}</a>
+          <a href={`tel:${LINES[k].phone.e164}`} dir="ltr" className={`link-underline ${strong}`}>{LINES[k].phone.display}</a>
         </p>
       ))}
-      {switchLink && <p className="text-xs text-muted"><a href={switchLink.href} className="link-underline hover:text-ink">{switchLink.text}</a></p>}
+      {switchLink && <p className={`text-xs ${muted}`}><a href={switchLink.href} className="link-underline hover:text-white">{switchLink.text}</a></p>}
     </>
   );
 }

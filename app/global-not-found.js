@@ -1,3 +1,4 @@
+import './tokens.css'; // design tokens first, as in the root layouts
 import './globals.css';
 import RootShell from '@/components/RootShell';
 import NotFoundContent from '@/components/NotFoundContent';

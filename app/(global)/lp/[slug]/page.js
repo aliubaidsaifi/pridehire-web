@@ -4,6 +4,10 @@ import LeadForm from '@/components/LeadForm';
 import { LANDING, SERVICE_DETAILS, TRUST_BADGES, SITE } from '@/lib/site';
 import { contactFor, waLink, telLink } from '@/lib/markets';
 import { FaqSchema } from '@/components/Schema';
+import Icon from '@/components/Icons';
+import Reveal from '@/components/Reveal';
+import SectionHeader from '@/components/SectionHeader';
+import { Sec } from '@/components/service/Sections';
 
 
 export function generateStaticParams() {
@@ -29,112 +33,89 @@ export default async function LandingPage({ params }) {
 
   return (
     <>
-     <FaqSchema faqs={lp.faqs} />
+      <FaqSchema faqs={lp.faqs} />
       <LpNav />
 
-      <section className="relative overflow-hidden pt-14 sm:pt-20">
-        <div aria-hidden className="bg-grid bg-grid-fade pointer-events-none absolute inset-x-0 top-0 h-[520px]" />
-        <div aria-hidden className="pointer-events-none absolute -end-32 top-10 h-[380px] w-[420px] rounded-full bg-accent/[0.08] blur-[120px]" />
-        <div className="container-px relative grid items-start gap-12 pb-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16 lg:pb-20">
-          <div className="lg:pt-8">
-            <span className="eyebrow">{lp.badge}</span>
-            <h1 className="mt-5 text-balance font-display text-4xl font-semibold leading-[1.05] tracking-tightest text-ink sm:text-6xl">{lp.hero}</h1>
-            <p className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-muted">{lp.sub}</p>
-            <div className="mt-8 flex flex-wrap gap-2.5">
+      <section className="svc-hero pb-14 pt-12 sm:pt-16 lg:pb-20">
+        <div className="container-site grid items-start gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+          <div className="lg:pt-6">
+            <p className="eyebrow">{lp.badge}</p>
+            <h1 className="svc-h1 mt-5 text-balance text-ink">{lp.hero}</h1>
+            <p className="lead mt-6 max-w-xl">{lp.sub}</p>
+            <ul className="mt-8 flex flex-wrap gap-2.5">
               {lp.benefits.slice(0, 3).map((b) => (
-                <span key={b.title} className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold text-ink">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" className="h-3.5 w-3.5 text-accent"><path d="M5 12l5 5L20 7" strokeLinecap="round" strokeLinejoin="round" /></svg>
-                  {b.title}
-                </span>
+                <li key={b.title} className="inline-flex items-center gap-2 rounded-pill border border-line-warm bg-white px-4 py-2 text-sm font-semibold text-ink">
+                  <Icon name="check" className="h-3.5 w-3.5 text-accent-ink" />{b.title}
+                </li>
               ))}
-            </div>
-            <div className="mt-8 flex items-center gap-4 text-sm text-muted">
-              {TRUST_BADGES.join(' · ')}
-            </div>
+            </ul>
+            <p className="mt-8 text-sm text-muted">{TRUST_BADGES.join(' · ')}</p>
           </div>
           <div className="lg:sticky lg:top-24" id="quote"><LeadForm service={lp.badge} /></div>
         </div>
       </section>
 
       {detail && (
-        <section className="border-t border-line py-12 sm:py-16">
-          <div className="container-px">
-            <div className="max-w-3xl">
-              <span className="eyebrow">What we do</span>
-              <h2 className="mt-4 font-display text-3xl font-semibold tracking-tightest text-ink sm:text-5xl">{detail.heroTitle}</h2>
-              <p className="mt-5 text-pretty text-lg leading-relaxed text-muted">{detail.intro}</p>
-            </div>
+        <Sec tone="white" id="what" labelledby="what-title">
+          <div className="max-w-3xl">
+            <SectionHeader id="what-title" eyebrow="What we do" title={detail.heroTitle.split(' ').slice(0, -2).join(' ')} accent={detail.heroTitle.split(' ').slice(-2).join(' ')} lead={detail.intro} className="!mb-0 !max-w-none" />
           </div>
-        </section>
+        </Sec>
       )}
 
-      <section className="border-t border-line bg-paper py-12 sm:py-16">
-        <div className="container-px">
-          <div className="max-w-2xl">
-            <span className="eyebrow">Why choose us</span>
-            <h2 className="mt-4 font-display text-3xl font-semibold tracking-tightest text-ink sm:text-5xl">The benefits you get</h2>
-          </div>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {lp.benefits.map((b) => (
-              <div key={b.title} className="rounded-3xl border border-line bg-white p-7">
-                <span className="grid h-11 w-11 place-items-center rounded-2xl bg-accent/10 text-accent">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" className="h-5 w-5"><path d="M5 12l5 5L20 7" strokeLinecap="round" strokeLinejoin="round" /></svg>
-                </span>
-                <h3 className="mt-5 font-display text-lg font-semibold tracking-tight text-ink">{b.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted">{b.body}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Sec tone={detail ? 'warm' : 'white'} id="benefits" labelledby="benefits-title">
+        <SectionHeader id="benefits-title" align="center" eyebrow="Why choose us" title="The benefits" accent="you get." />
+        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {lp.benefits.map((b, i) => (
+            <Reveal as="li" key={b.title} delay={(i % 3) * 80} className="svc-card svc-card-hover p-6">
+              <span className="icon-chip"><Icon name="check" className="h-5 w-5" /></span>
+              <h3 className="mt-5 text-lg font-semibold text-ink">{b.title}</h3>
+              <p className="mt-2 text-sm text-muted">{b.body}</p>
+            </Reveal>
+          ))}
+        </ul>
+      </Sec>
 
       {/* Replaces the former "Results we've delivered" and testimonial sections (owner decision, 2026-12-02): only confirmed facts, no names, ratings or figures. */}
-      <section className="border-t border-line bg-paper py-12 sm:py-16">
-        <div className="container-px">
-          <div className="max-w-2xl">
-            <span className="eyebrow">How to get started</span>
-            <h2 className="mt-4 font-display text-3xl font-semibold tracking-tightest text-ink sm:text-5xl">Tell us what you need</h2>
-            <p className="mt-5 text-pretty text-lg leading-relaxed text-muted">
-              Send your details with the form on this page, call, email or message us on WhatsApp. We reply with the next step.
-            </p>
-          </div>
+      <Sec tone={detail ? 'white' : 'warm'} id="start" labelledby="start-title">
+        <div className="max-w-3xl">
+          <SectionHeader id="start-title" eyebrow="How to get started" title="Tell us" accent="what you need." lead="Send your details with the form on this page, call, email or message us on WhatsApp. We reply with the next step." className="!mb-0 !max-w-none" />
         </div>
-      </section>
+      </Sec>
 
-      <section className="border-t border-line py-12 sm:py-16">
-        <div className="container-px grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+      <Sec tone={detail ? 'warm' : 'white'} id="faq" labelledby="faq-title">
+        <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
           <div>
-            <span className="eyebrow">FAQ</span>
-            <h2 className="mt-4 font-display text-3xl font-semibold tracking-tightest text-ink sm:text-4xl">Common questions</h2>
-            <p className="mt-4 text-muted">Still unsure? Message us on WhatsApp — we reply fast.</p>
-            <a href={waLink()} target="_blank" rel="noopener noreferrer" className="btn-ghost mt-6">Ask on WhatsApp</a>
+            <SectionHeader id="faq-title" eyebrow="FAQ" title="Common" accent="questions." lead="Still unsure? Message us on WhatsApp, we reply fast." className="!mb-8" />
+            <a href={waLink()} target="_blank" rel="noopener noreferrer" className="btn-ghost">Ask on WhatsApp</a>
           </div>
-          <div className="divide-y divide-line border-y border-line">
+          <div className="divide-y divide-line-warm border-y border-line-warm">
             {lp.faqs.map((item) => (
               <details key={item.q} className="group py-5">
-                <summary className="flex cursor-pointer items-center justify-between gap-4 font-display text-lg font-semibold text-ink marker:content-none">
+                <summary className="flex cursor-pointer items-center justify-between gap-4 text-lg font-semibold text-ink marker:content-none">
                   {item.q}
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="h-5 w-5 shrink-0 text-accent transition-transform duration-300 group-open:rotate-45"><path d="M12 5v14M5 12h14" strokeLinecap="round" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="h-5 w-5 shrink-0 text-accent-ink transition-transform duration-base group-open:rotate-45" aria-hidden><path d="M12 5v14M5 12h14" strokeLinecap="round" /></svg>
                 </summary>
-                <p className="mt-3 text-pretty leading-relaxed text-muted">{item.a}</p>
+                <p className="mt-3 text-pretty text-muted">{item.a}</p>
               </details>
             ))}
           </div>
         </div>
-      </section>
+      </Sec>
 
-      <section className="border-t border-line bg-ink py-16 text-white sm:py-24">
-        <div className="container-px grid items-center gap-12 lg:grid-cols-[1fr_0.9fr] lg:gap-16">
-          <div>
-            <h2 className="font-display text-3xl font-semibold tracking-tightest sm:text-5xl">Ready to grow your business?</h2>
-            <p className="mt-5 max-w-md text-pretty text-lg leading-relaxed text-white/70">Get a free quote today. No obligation, no pressure — just honest advice on what will actually work for you.</p>
-            <div className="mt-8 space-y-3 text-sm text-white/80">
-              <a href={telLink()} className="flex items-center gap-3 hover:text-white"><span className="text-accent">Phone</span> {contactFor().display}</a>
-              <a href={`mailto:${SITE.contactEmail}`} className="flex items-center gap-3 hover:text-white"><span className="text-accent">Email</span> {SITE.contactEmail}</a>
-              <a href={waLink()} className="flex items-center gap-3 hover:text-white"><span className="text-accent">WhatsApp</span> Chat with us</a>
+      <section className="section bg-white" aria-labelledby="cta-title">
+        <div className="container-site">
+          <div className="svc-cta grid items-center gap-12 rounded-lg px-6 py-14 text-ink sm:px-12 lg:grid-cols-[1fr_0.9fr] lg:gap-16">
+            <div>
+              <SectionHeader id="cta-title" title="Ready to" accent="grow your business?" lead="Get a free quote today. No obligation, no pressure, just honest advice on what will actually work for you." className="!mb-8 !max-w-none" />
+              <div className="space-y-3 text-sm font-semibold text-ink">
+                <a href={telLink()} className="flex items-center gap-3 hover:underline"><Icon name="phone" className="h-4 w-4" />{contactFor().display}</a>
+                <a href={`mailto:${SITE.contactEmail}`} className="flex items-center gap-3 hover:underline"><Icon name="mail" className="h-4 w-4" />{SITE.contactEmail}</a>
+                <a href={waLink()} className="flex items-center gap-3 hover:underline"><Icon name="whatsapp" className="h-4 w-4" />Chat with us on WhatsApp</a>
+              </div>
             </div>
+            <LeadForm service={lp.badge} />
           </div>
-          <LeadForm service={lp.badge} />
         </div>
       </section>
     </>

@@ -1,7 +1,8 @@
 import { SITE } from '@/lib/site';
+import LegalPage from '@/components/page/LegalPage';
 import { buildMetadata } from '@/lib/seo';
 
-export const metadata = buildMetadata({ title: 'Terms of Service', description: 'The terms that apply when you use the Pride Hire website and our services.', path: '/terms' });
+export const metadata = buildMetadata({ title: 'Terms of Service | Websites, SEO & Ads Work | Pride Hire', description: 'The terms for using the Pride Hire website and our services: clear written quotes, no lock-in, you own your website, and what we can and cannot promise.', path: '/terms', absoluteTitle: true });
 
 const UPDATED = 'July 2026';
 
@@ -20,42 +21,8 @@ const SECTIONS = [
 
 export default function TermsPage() {
   return (
-    <>
-      <section className="relative overflow-hidden pt-28 sm:pt-36">
-        <div aria-hidden className="bg-grid bg-grid-fade pointer-events-none absolute inset-x-0 top-0 h-[360px]" />
-        <div className="container-px relative pb-8">
-          <span className="eyebrow">Legal</span>
-          <h1 className="mt-4 max-w-3xl font-display text-4xl font-semibold leading-[1.05] tracking-tightest text-ink sm:text-6xl">
-            Terms of Service
-          </h1>
-          <p className="mt-5 text-sm text-muted">Last updated: {UPDATED}</p>
-        </div>
-      </section>
-
-      <section className="py-12 sm:py-16">
-        <div className="container-px">
-          <div className="max-w-3xl space-y-12">
-            {SECTIONS.map((s, i) => (
-              <div key={s.h} className="border-t border-line pt-8">
-                <div className="grid gap-4 sm:grid-cols-[48px_1fr] sm:gap-8">
-                  <span className="font-display text-sm font-semibold text-accent-ink">{String(i + 1).padStart(2, '0')}</span>
-                  <div>
-                    <h2 className="font-display text-xl font-semibold tracking-tight text-ink sm:text-2xl">{s.h}</h2>
-                    {s.p.map((t) => <p key={t} className="mt-3 text-pretty leading-relaxed text-muted">{t}</p>)}
-                  </div>
-                </div>
-              </div>
-            ))}
-
-            <div className="rounded-3xl border border-line bg-paper p-7">
-              <h2 className="font-display text-lg font-semibold text-ink">Questions?</h2>
-              <p className="mt-2 text-pretty text-muted">
-                Email <a href={`mailto:${SITE.contactEmail}`} className="link-underline font-semibold text-ink">{SITE.contactEmail}</a> — we&apos;ll explain anything in plain English.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-    </>
+    <LegalPage title="Terms of Service" updated={UPDATED} sections={SECTIONS} boxTitle="Questions?">
+      <>Email <a href={`mailto:${SITE.contactEmail}`} className="link-underline font-semibold text-ink">{SITE.contactEmail}</a> — we&apos;ll explain anything in plain English.</>
+    </LegalPage>
   );
 }

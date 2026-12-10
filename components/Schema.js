@@ -64,7 +64,7 @@ export function WebsiteSchema({ inLanguage = 'en' } = {}) {
   });
 }
 
-export function ServiceSchema({ name, description, slug }) {
+export function ServiceSchema({ name, description, slug, path }) {
   const served = servedCountries();
   return ld({
     '@context': 'https://schema.org',
@@ -73,7 +73,7 @@ export function ServiceSchema({ name, description, slug }) {
     description,
     provider: { '@id': `${BASE}/#organization` },
     areaServed: served.length ? served : undefined,
-    url: absoluteUrl(`/services/${slug}`),
+    url: absoluteUrl(path || `/services/${slug}`),
   });
 }
 
@@ -126,5 +126,39 @@ export function BreadcrumbSchema({ items = [] }) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: absoluteUrl(it.path) })),
+  });
+}
+
+/** One team member (About page). jobTitle + worksFor Pride Hire; image and LinkedIn only when supplied. */
+export function PersonSchema({ member }) {
+  return ld(dropNulls({
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: member.name,
+    jobTitle: member.role,
+    description: member.bio,
+    image: member.photo ? `${BASE}${member.photo}` : undefined,
+    sameAs: member.linkedin ? [member.linkedin] : undefined,
+    worksFor: { '@type': 'Organization', '@id': `${BASE}/#organization`, name: ORG.name },
+  }));
+}
+
+/** /pricing: one Service whose offers are the plans, each an Offer with a priceSpecification (minPrice, priceCurrency). */
+export function PricingSchema({ plans, currency, path = '/pricing' }) {
+  return ld({
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${BASE}${path}#service`,
+    name: 'Websites, e-commerce stores and monthly marketing',
+    provider: { '@type': 'Organization', '@id': `${BASE}/#organization`, name: ORG.name },
+    areaServed: 'IN',
+    url: absoluteUrl(path),
+    offers: plans.map((p) => ({
+      '@type': 'Offer',
+      name: p.name,
+      url: absoluteUrl(path),
+      priceCurrency: currency,
+      priceSpecification: { '@type': 'PriceSpecification', minPrice: p.from, priceCurrency: currency, description: p.per ? `Starting price per ${p.per}` : 'Starting price, one-time' },
+    })),
   });
 }

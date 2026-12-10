@@ -8,7 +8,7 @@ import Icon from '@/components/Icons';
 
 // Services: numbered accordion on the left, sticky card on the right that follows the open item (desktop only; on mobile the accordion stands alone).
 // Every panel stays in the HTML (closed ones are `invisible`, so they are not focusable), so every service page link is always present for crawlers.
-export default function HomeServices({ groups, tone, eyebrow = 'Services', title = 'Everything you need to get more customers', lead = 'Websites, design, ads and automation from one team. Open a service to see what is included.', learn = 'Learn more', serviceLabel = 'Service' }) {
+export default function HomeServices({ groups, tone, eyebrow = 'Services', title, accent, lead = 'Websites, design, ads and automation from one team. Open a service to see what is included.', learn = 'Learn more', serviceLabel = 'Service', warm = false }) {
   const [active, setActive] = useState(0);
   const g = groups[active];
   const small = tone === 'warm' ? 'text-accent-ink-dark' : 'text-accent-ink'; // small coral text needs the darker coral on the warm background (4.5:1)
@@ -16,7 +16,7 @@ export default function HomeServices({ groups, tone, eyebrow = 'Services', title
   return (
     <section id="services" className={`section ${toneBg(tone)}`} aria-labelledby="services-title">
       <div className="container-site">
-        <SectionHeader id="services-title" eyebrow={eyebrow} title={title} lead={lead} />
+        <SectionHeader id="services-title" eyebrow={eyebrow} title={title === undefined ? 'Everything you need' : title} accent={title === undefined ? 'to get more customers.' : accent} lead={lead} />
         <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
           <div className="border-t border-line">
             {groups.map((s, i) => {
@@ -53,6 +53,23 @@ export default function HomeServices({ groups, tone, eyebrow = 'Services', title
             })}
           </div>
 
+          {warm ? (
+            // India home: a warm card (cream, warm border) with the selected service's hero illustration, its title and three links. No dark block on the page.
+            <div className="hidden lg:block">
+              <div className="sticky top-32">
+                <div className="rounded-lg border border-line-warm bg-paper p-8 shadow-soft">
+                  <p className="eyebrow">{serviceLabel} {pad(active + 1)} / {pad(groups.length)}</p>
+                  <div className="mt-6">{g.art}</div>
+                  <p className="h3 mt-2 text-ink"><Link href={g.href} className="hover:text-accent-ink">{g.title}</Link></p>
+                  <ul className="mt-4 flex flex-wrap gap-2">
+                    {(g.links || []).map((l) => (
+                      <li key={l.href}><Link href={l.href} className="inline-flex rounded-pill border border-line-warm bg-white px-4 py-2 text-sm font-semibold text-ink transition-colors hover:border-accent-ink hover:text-accent-ink">{l.label}</Link></li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          ) : (
           <div aria-hidden className="hidden lg:block">
             <div className="sticky top-32">
               <div className="service-card relative flex aspect-[4/5] flex-col justify-between overflow-hidden rounded-lg bg-ink-900 p-8 text-ink-0">
@@ -64,6 +81,7 @@ export default function HomeServices({ groups, tone, eyebrow = 'Services', title
               </div>
             </div>
           </div>
+          )}
         </div>
       </div>
     </section>

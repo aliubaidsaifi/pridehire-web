@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { PORTFOLIO_PROJECTS } from '@/lib/site';
 import SectionHeader from '@/components/SectionHeader';
+import BRAND from '@/lib/brand';
 
 // Selected work, names only (owner-confirmed selection). The artwork is a neutral, abstract brand-colour composition, deliberately not a screenshot or logo:
 // it implies no project work. When the owner supplies logos and project screenshots with permission, they replace the artwork tile by tile.
@@ -38,7 +39,7 @@ export default function PortfolioShowcase({ variant = 'page' }) {
       <div className={home ? 'container-site' : 'container-px'}>
         {home && (
           <div className="flex flex-wrap items-end justify-between gap-6 pb-12">
-            <SectionHeader id="work-title" eyebrow="Selected work" title="Projects we have worked on" lead="A selection of our projects." className="!mb-0" />
+            <SectionHeader id="work-title" eyebrow="Selected work" title="Projects we have" accent="worked on." lead="A selection of our projects." className="!mb-0" />
             <Link href="/portfolio" className="btn-ghost">See all projects</Link>
           </div>
         )}
@@ -48,7 +49,7 @@ export default function PortfolioShowcase({ variant = 'page' }) {
           <li>
             <Link href="/free-audit" className="ph-tile card-hover group flex aspect-[4/3] flex-col justify-between bg-accent-ink p-3.5 text-white shadow-soft transition-colors hover:bg-accent-ink-dark sm:p-5">
               <span className="font-display text-sm font-semibold text-white">Your project</span>
-              <span className="font-display text-lg font-bold leading-tight tracking-tight sm:text-h3">Get a free website audit <span aria-hidden className="inline-block transition-transform duration-slow ease-brand group-hover:translate-x-1 rtl:rotate-180">→</span></span>
+              <span className="font-display text-lg font-bold leading-tight tracking-tight sm:text-h3">{BRAND.cta.nav} <span aria-hidden className="inline-block transition-transform duration-slow ease-brand group-hover:translate-x-1 rtl:rotate-180">→</span></span>
             </Link>
           </li>
         </ul>

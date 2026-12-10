@@ -70,10 +70,19 @@ async function expectStatus(name, path, status) {
   // 5) the New Zealand pages are gone: /nz URLs and the old top-level slugs go to the home page with one 301; the global trailing-slash rule is still 308
   for (const p of ['/nz', '/nz/', '/nz/seo-auckland', '/nz/web-design-auckland/', '/nz/anything/else']) await expectRedirect(`NZ gone ${p}`, p, '/', 301);
   for (const p of ['/seo-auckland', '/seo-auckland/', '/ecommerce-auckland']) await expectRedirect(`old NZ slug ${p}`, p, '/', 301);
-  await expectRedirect('unpublished article /blog/website-cost', '/blog/website-cost', '/blog', 301);
-  await expectRedirect('unpublished article /blog/website-cost/', '/blog/website-cost/', '/blog', 301);
-  await expectRedirect('global slash /services/seo/', '/services/seo/', '/services/seo', 308);
-  await expectStatus('India page unchanged /services/seo', '/services/seo', 200);
+  await expectRedirect('old article /blog/website-cost', '/blog/website-cost', '/blog/website-cost-small-business-india', 301);
+  await expectRedirect('old article /blog/website-cost/', '/blog/website-cost/', '/blog/website-cost-small-business-india', 301);
+  // India services moved into hubs (2026-12-07): real 301s, one hop, with and without a trailing slash; the new URLs answer 200; the generic slash rule stays 308
+  const IN_MOVED = { '/services/website-development': '/services/web-development', '/services/business-automation': '/services/web-development/business-automation', '/services/seo': '/services/marketing/seo', '/services/google-ads': '/services/marketing/google-ads', '/services/meta-ads': '/services/marketing/meta-ads' };
+  for (const [from, to] of Object.entries(IN_MOVED)) {
+    await expectRedirect(`India moved ${from}`, from, to, 301);
+    await expectRedirect(`India moved ${from}/`, `${from}/`, to, 301);
+    await expectStatus(`India new URL ${to}`, to, 200);
+  }
+  await expectRedirect('global slash /services/marketing/seo/', '/services/marketing/seo/', '/services/marketing/seo', 308);
+  await expectStatus('India hub /services/marketing', '/services/marketing', 200);
+  await expectStatus('India sub-page that does not exist is a 404', '/services/branding/visiting-cards', 404);
+  await expectStatus('unknown hub is a 404', '/services/nope', 404);
 
   const failed = results.filter((r) => !r.ok);
   console.log(`\n${results.length - failed.length}/${results.length} passed${failed.length ? `, ${failed.length} FAILED` : ''}`);

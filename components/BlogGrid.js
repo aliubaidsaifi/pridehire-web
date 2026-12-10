@@ -2,70 +2,62 @@
 
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
+import Icon from '@/components/Icons';
+import BlogCover from '@/components/BlogCover';
 
-const TINTS = [
-  'from-accent/20 to-accent/5',
-  'from-[#DDEBFF] to-[#DDEBFF]/30',
-  'from-[#EADFff] to-[#EADFff]/30',
-  'from-ink/[0.10] to-paper',
-];
+// Blog index: category chips, the newest post as a wide featured card, then a three-column grid. Every post gets the branded CSS cover (components/BlogCover.js).
 
-function Card({ p, i }) {
+const Meta = ({ p }) => (
+  <p className="flex flex-wrap items-center gap-x-3 text-xs font-semibold uppercase tracking-wider">
+    <span className="text-accent-ink-dark">{p.category}</span><span className="text-muted">{p.dateLabel || p.date}</span><span className="text-muted">{p.readTime}</span>
+  </p>
+);
+
+function Featured({ p }) {
+  return (
+    <Link href={`/blog/${p.slug}`} className="svc-card svc-card-hover group grid overflow-hidden lg:grid-cols-2">
+      <BlogCover category={p.category} cover={p.cover || p.slug} large className="aspect-[16/10] lg:aspect-auto lg:min-h-[20rem]" />
+      <div className="flex flex-col justify-center p-6 sm:p-10">
+        <Meta p={p} />
+        <h2 className="h2 mt-4 text-balance text-ink group-hover:text-accent-ink-dark">{p.title}</h2>
+        {p.excerpt && <p className="mt-4 text-pretty text-muted">{p.excerpt}</p>}
+        <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-accent-ink-dark">Read the article<Icon name="arrow" className="h-4 w-4 rtl:-scale-x-100" /></span>
+      </div>
+    </Link>
+  );
+}
+
+function Card({ p }) {
   return (
     <Link href={`/blog/${p.slug}`} className="group block">
-      <div className="relative aspect-[16/11] overflow-hidden rounded-[1.75rem] border border-line">
-        <div className={`absolute inset-0 bg-gradient-to-br ${TINTS[i % TINTS.length]}`} />
-        {p.image && (
-          <img src={p.image} alt={p.title} loading="lazy"
-            className="absolute inset-0 h-full w-full object-cover transition-transform duration-[900ms] ease-expo group-hover:scale-[1.04]" />
-        )}
-        <span className="absolute end-5 top-5 grid h-11 w-11 translate-y-1 place-items-center rounded-full bg-white text-ink opacity-0 shadow-soft transition-all duration-500 ease-expo group-hover:translate-y-0 group-hover:opacity-100">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-4 w-4"><path d="M7 17L17 7M9 7h8v8" strokeLinecap="round" strokeLinejoin="round" /></svg>
-        </span>
-      </div>
-
+      <BlogCover category={p.category} cover={p.cover || p.slug} className="aspect-[16/10] rounded-lg" />
       <div className="mt-5">
-        <span className="text-xs font-semibold uppercase tracking-[0.16em] text-accent-ink">{p.category}</span>
-        <h2 className="mt-2.5 text-balance font-display text-2xl font-semibold leading-tight tracking-tight text-ink transition-colors duration-300 group-hover:text-accent sm:text-3xl">
-          {p.title}
-        </h2>
-        <p className="mt-3 text-sm text-muted">{p.dateLabel || p.date} · {p.readTime}</p>
+        <Meta p={p} />
+        <h2 className="h3 mt-3 text-balance text-ink group-hover:text-accent-ink-dark">{p.title}</h2>
+        {p.excerpt && <p className="mt-2 text-sm text-muted">{p.excerpt}</p>}
       </div>
     </Link>
   );
 }
 
 export default function BlogGrid({ posts = [] }) {
-  const [active, setActive] = useState('All Posts');
-
-  const categories = useMemo(() => {
-    const set = [...new Set(posts.map((p) => p.category).filter(Boolean))];
-    return ['All Posts', ...set];
-  }, [posts]);
-
-  const items = useMemo(
-    () => (active === 'All Posts' ? posts : posts.filter((p) => p.category === active)),
-    [active, posts]
-  );
+  const [active, setActive] = useState('All posts');
+  const categories = useMemo(() => ['All posts', ...new Set(posts.map((p) => p.category).filter(Boolean))], [posts]);
+  const items = useMemo(() => (active === 'All posts' ? posts : posts.filter((p) => p.category === active)), [active, posts]);
+  const [first, ...rest] = items;
 
   return (
     <>
-      {categories.length > 1 && (
-        <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 border-b border-line pb-6">
+      {categories.length > 2 && (
+        <div role="group" aria-label="Filter by category" className="mb-10 flex flex-wrap items-center justify-center gap-2">
           {categories.map((c) => (
-            <button key={c} type="button" onClick={() => setActive(c)}
-              className={`relative font-display text-base font-semibold tracking-tight transition-colors sm:text-lg ${active === c ? 'text-ink' : 'text-muted hover:text-ink'}`}>
-              {c}
-              <span className={`absolute -bottom-[7px] start-0 h-0.5 w-full ltr:origin-left rtl:origin-right rounded-full bg-accent transition-transform duration-500 ease-expo ${active === c ? 'scale-x-100' : 'scale-x-0'}`} />
-            </button>
+            <button key={c} type="button" onClick={() => setActive(c)} aria-pressed={active === c}
+              className={`rounded-pill border px-4 py-2 text-sm font-semibold transition-colors ${active === c ? 'border-transparent bg-ink text-white' : 'border-line-warm bg-white text-ink hover:border-ink/30'}`}>{c}</button>
           ))}
         </div>
       )}
-
-      <div key={active} className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2">
-        {items.map((p, i) => <Card key={p.slug} p={p} i={i} />)}
-      </div>
-
+      {first && <Featured p={first} />}
+      {rest.length > 0 && <div className="mt-10 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">{rest.map((p) => <Card key={p.slug} p={p} />)}</div>}
       {items.length === 0 && <p className="py-16 text-center text-muted">No articles in this category yet.</p>}
     </>
   );

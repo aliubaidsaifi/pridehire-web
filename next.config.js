@@ -24,6 +24,12 @@ const SA_REDIRECTS = [
   { source: '/sa/en/:path+/', destination: '/sa/en/:path+', statusCode: 301 },
 ];
 
+// India services moved into hubs (2026-12-07). Real 301s, one hop to the final URL, with and without a trailing slash. The map lives with the content (content/in/services/index.js).
+const IN_SERVICE_REDIRECTS = Object.entries(require('./content/in/services').MOVED).flatMap(([from, to]) => [
+  { source: from, destination: to, statusCode: 301 },
+  { source: `${from}/`, destination: to, statusCode: 301 },
+]);
+
 const nextConfig = {
   reactStrictMode: true,
   images: { formats: ['image/avif', 'image/webp'] },
@@ -55,12 +61,13 @@ const nextConfig = {
         { source: `/${slug}`, destination: '/', statusCode: 301 },
       ]),
       ...SA_REDIRECTS,
+      ...IN_SERVICE_REDIRECTS,
       // No project case-study pages are published (names only on /portfolio): any old /portfolio/<slug> URL goes to the portfolio in one 301 hop.
       { source: '/portfolio/:path+/', destination: '/portfolio', statusCode: 301 },
       { source: '/portfolio/:path+', destination: '/portfolio', statusCode: 301 },
-      // Unpublished article (draft until real INR prices are supplied and it is rewritten): its URL goes to the blog index.
-      { source: '/blog/website-cost/', destination: '/blog', statusCode: 301 },
-      { source: '/blog/website-cost', destination: '/blog', statusCode: 301 },
+      // The old draft article URL goes to its replacement (published 2026-12): the small business website cost guide.
+      { source: '/blog/website-cost/', destination: '/blog/website-cost-small-business-india', statusCode: 301 },
+      { source: '/blog/website-cost', destination: '/blog/website-cost-small-business-india', statusCode: 301 },
       { source: '/:path+/', destination: '/:path+', permanent: true }, // trailing-slash normalisation (must stay last)
     ];
   },

@@ -1,118 +1,107 @@
 import Link from 'next/link';
-import AuditCTA from '@/components/AuditCTA';
-import { WHY } from '@/lib/site';
-import CompanyMedia from '@/components/CompanyMedia';
+import SectionHeader from '@/components/SectionHeader';
+import ProcessSteps from '@/components/ProcessSteps';
+import Reveal from '@/components/Reveal';
+import Icon from '@/components/Icons';
+import { Sec } from '@/components/service/Sections';
+import TeamSection from '@/components/TeamSection';
+import TEAM from '@/lib/team';
+import { CollageArt } from '@/components/page/PageArts';
+import { WebPageSchema } from '@/components/Schema';
 import { buildMetadata } from '@/lib/seo';
 
-export const metadata = buildMetadata({ title: 'Company', description: 'Pride Hire is a small, honest digital team helping businesses grow with high-converting websites, SEO and Google Ads.', path: '/about' });
+export const metadata = buildMetadata({ title: 'About Pride Hire | Web & Marketing Agency, India', description: 'Pride Hire is a small digital team in India building websites, design and marketing for local businesses, with honest advice and no lock-in contracts.', path: '/about', absoluteTitle: true });
+
+const STORY = [
+  'Pride Hire started in 2025. We had seen local businesses pay agencies for websites that looked good but brought no customers, then get locked into contracts they could not leave.',
+  'So we built the opposite: a small team where you work directly with the people doing the work, with honest advice and a clear quote before anything starts.',
+  'We are based in India and work remotely with businesses in India and Saudi Arabia, over WhatsApp, phone and email.',
+];
+
+const VALUES = [
+  { title: 'Honest advice', body: 'We tell you what you need and what you do not, even when that means a smaller project.' },
+  { title: 'Built to bring leads', body: 'Every page, ad and design is judged by one thing: does it help a customer call, message or book?' },
+  { title: 'One team', body: 'You talk to the people doing the work. Design, build and marketing sit together, so nothing gets lost between agencies.' },
+  { title: 'We stay after launch', body: 'Launch is the start. We keep improving, fixing and reporting, and you own everything we build.' },
+];
+
+const DONT = [
+  'We do not publish made-up testimonials or ratings.',
+  'We do not use lock-in contracts. You can stop whenever you want.',
+  'We do not guarantee search rankings. Nobody honestly can.',
+  'We do not hide fees. You get a clear quote before work starts.',
+  'We do not keep your website, domain or accounts. Once invoices are paid, they are yours.',
+];
+
+const Cross = () => <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className="h-3.5 w-3.5" aria-hidden><path d="M7 7l10 10M17 7L7 17" /></svg>;
 
 export default function CompanyPage() {
+  const t = TEAM.visibleMembers().length > 0; // the team section (warm) shifts the white / warm rhythm of the sections after it
+  const [a, b] = t ? ['white', 'warm'] : ['warm', 'white'];
   return (
     <>
-      <section className="relative overflow-hidden pt-28 sm:pt-36">
-        <div aria-hidden className="bg-grid bg-grid-fade pointer-events-none absolute inset-x-0 top-0 h-[420px]" />
-        <div className="container-px relative text-center">
-          <span className="eyebrow justify-center">Company</span>
-          <h1 className="mx-auto mt-5 max-w-4xl text-balance font-display text-5xl font-semibold leading-[1.02] tracking-tightest text-ink sm:text-7xl">
-            Honest work,{' '}<br />real <span className="text-accent">results.</span>
-          </h1>
-        </div>
+      <WebPageSchema path="/about" name="About Pride Hire" description="Pride Hire is a small, honest digital team helping businesses grow with high-converting websites, SEO and Google Ads." type="AboutPage" />
 
-        <div className="container-px mt-14">
-          <CompanyMedia src="/about/team.webp" alt="The Pride Hire team" ratio="aspect-[4/3] sm:aspect-[16/8]" tint="from-[#0f172a] to-[#334155]" />
-        </div>
-      </section>
-
-      <section className="py-14 sm:py-20">
-        <div className="container-px grid gap-8 sm:grid-cols-[220px_1fr] sm:gap-16">
-          <span className="font-display text-xs font-semibold uppercase tracking-[0.16em] text-muted">Our goal</span>
-          <p className="max-w-2xl text-pretty text-xl leading-relaxed text-ink sm:text-2xl">
-            From the day we started, our goal has been simple: help local businesses find honest, effective
-            solutions that actually bring more customers. We build websites, SEO and campaigns that work —
-            and we tell you the truth about what you do and don&apos;t need.
-          </p>
-        </div>
-      </section>
-
-      <section className="pb-8">
-        <div className="container-px grid gap-6 sm:grid-cols-2 sm:gap-8">
-          <CompanyMedia src="/about/culture-1.webp" alt="Working at Pride Hire" ratio="aspect-[4/3]" tint="from-accent to-[#f5a58f]" />
-          <CompanyMedia src="/about/culture-2.webp" alt="The team collaborating" ratio="aspect-[4/3]" tint="from-[#7c3aed] to-[#c084fc]" className="sm:mt-16" />
-        </div>
-      </section>
-
-      <section className="py-14 sm:py-20">
-        <div className="container-px">
-          <h2 className="max-w-4xl text-balance font-display text-4xl font-semibold leading-[1.05] tracking-tightest text-ink sm:text-6xl">
-            Simply put, we tell you the <span className="text-accent">truth.</span>
-          </h2>
-          <div className="mt-10 max-w-3xl">
-            <div className="space-y-5 text-pretty text-lg leading-relaxed text-muted">
-              <p>
-                We&apos;re a small, senior team who love what we do. Every project matters to us — because when
-                you&apos;re small, your reputation is everything. We&apos;d rather do fewer projects brilliantly
-                than churn out work we&apos;re not proud of.
-              </p>
-              <p>
-                No fake promises, no lock-in contracts, no jargon to hide behind. Just honest advice, quality
-                work, and results you can measure. That&apos;s the whole deal.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="pb-2">
-        <div className="container-px">
-          <CompanyMedia src="/about/office-wide.webp" alt="Pride Hire workspace" ratio="aspect-[4/3] sm:aspect-[16/7]" tint="from-[#111113] to-[#3f3f46]" />
-        </div>
-      </section>
-
-     <section className="py-20 sm:py-10">
-        <div className="container-px grid gap-8 sm:grid-cols-[220px_1fr] sm:gap-16">
-          <span className="font-display text-xs font-semibold uppercase tracking-[0.16em] text-muted">Get to know us</span>
+      <section className="svc-hero pb-16 pt-32 lg:pb-24 lg:pt-44">
+        <div className="container-site grid items-center gap-12 lg:grid-cols-2 lg:gap-12">
           <div>
-            <h2 className="max-w-2xl font-display text-3xl font-semibold tracking-tightest text-ink sm:text-5xl">
-              Why we started Pride Hire
-            </h2>
-
-            <div className="mt-10 grid gap-8 sm:grid-cols-[1fr_260px] sm:items-start sm:gap-12">
-              <div className="space-y-5 text-pretty text-lg leading-relaxed text-muted">
-                <p>
-                  We&apos;d seen too many businesses burned by agencies — paying for websites that looked nice but
-                  brought no customers, locked into contracts they couldn&apos;t leave, billed for work they never
-                  understood.
-                </p>
-                <p>
-                  So we built the opposite. A team where you work directly with the people doing the work, with
-                  honest advice and fair pricing. Today we help businesses grow with websites, SEO, ads and
-                  automation — and we earn our clients&apos; trust every single month.
-                </p>
-              </div>
-
+            <p className="eyebrow">About us</p>
+            <h1 className="svc-h1 mt-5 text-ink">
+              <span className="line">A small team that{' '}</span>
+              <span className="line">builds for{' '}</span>
+              <span className="line accent">growing businesses.</span>
+            </h1>
+            <p className="lead mt-6 max-w-xl">Websites, design and digital marketing for local businesses, with honest advice and a team that replies on WhatsApp.</p>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <Link href="/free-audit" className="btn-dark">Get a free audit<Icon name="arrow" className="h-4 w-4 rtl:-scale-x-100" /></Link>
+              <Link href="/portfolio" className="btn-ghost">See our work</Link>
             </div>
           </div>
+          <CollageArt />
         </div>
       </section>
 
-      <section className="border-t border-line bg-paper py-16 sm:py-20">
-        <div className="container-px">
-          <h2 className="max-w-2xl font-display text-4xl font-semibold leading-[1.05] tracking-tightest text-ink sm:text-6xl">
-            Benefits of{' '}<br />working with us
-          </h2>
-          <div className="mt-16 divide-y divide-line border-y border-line">
-            {WHY.map((w, i) => (
-              <div key={w.title} className="grid gap-4 py-8 sm:grid-cols-[64px_1fr_1.2fr] sm:items-start sm:gap-8 sm:py-10">
-                <span className="font-display text-sm font-semibold text-accent-ink">{String(i + 1).padStart(2, '0')}</span>
-                <h3 className="font-display text-xl font-semibold text-ink sm:text-2xl">{w.title}</h3>
-                <p className="text-pretty leading-relaxed text-muted">{w.body}</p>
-              </div>
-            ))}
+      <Sec tone="white" id="story" labelledby="story-title">
+        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+          <div className="lg:sticky lg:top-[calc(var(--nav-h)+2rem)] lg:self-start">
+            <SectionHeader id="story-title" eyebrow="Our story" title="Why Pride Hire" accent="exists." className="!mb-0" />
+          </div>
+          <div className="space-y-6 text-lg text-muted">
+            {STORY.map((t) => <p key={t} className="text-pretty">{t}</p>)}
           </div>
         </div>
-      </section>
+      </Sec>
 
-      <AuditCTA />
+      <TeamSection tone="warm" />
+
+      <Sec tone={a} id="values" labelledby="values-title">
+        <SectionHeader id="values-title" align="split" eyebrow="What we believe" title="Four things" accent="we hold to." lead="The rules we work by, whatever the size of the project." />
+        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {VALUES.map((v, i) => (
+            <Reveal as="li" key={v.title} delay={(i % 4) * 80} className="svc-card svc-card-hover p-6">
+              <span className="svc-numeral block text-h1" aria-hidden>{String(i + 1).padStart(2, '0')}</span>
+              <h3 className="mt-6 text-lg font-semibold text-ink">{v.title}</h3>
+              <p className="mt-2 text-sm text-muted">{v.body}</p>
+            </Reveal>
+          ))}
+        </ul>
+      </Sec>
+
+      <ProcessSteps tone={b} />
+
+      <Sec tone={a} id="dont" labelledby="dont-title">
+        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+          <SectionHeader id="dont-title" eyebrow="Our promises" title="What we" accent="don’t do." lead="The things that make agencies hard to trust, and that we leave out on purpose." className="!mb-0" />
+          <ul className="divide-y divide-line-warm border-y border-line-warm">
+            {DONT.map((t) => (
+              <li key={t} className="flex items-start gap-4 py-5">
+                <span className="mt-0.5 grid h-7 w-7 flex-none place-items-center rounded-pill bg-accent-soft text-accent-ink"><Cross /></span>
+                <span className="text-base font-semibold text-ink">{t}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Sec>
     </>
   );
 }

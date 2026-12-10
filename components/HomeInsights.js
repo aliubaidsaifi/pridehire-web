@@ -34,7 +34,7 @@ export default function HomeInsights({ posts }) {
     <section className="section bg-white" aria-labelledby="insights-title">
       <div className="container-site">
         <div className="flex flex-wrap items-end justify-between gap-6 pb-12">
-          <SectionHeader id="insights-title" eyebrow="Insights" title="Latest articles" lead="Practical guides on websites, SEO and ads, written for business owners, not marketers." className="!mb-0" />
+          <SectionHeader id="insights-title" eyebrow="Insights" title="Latest" accent="articles." lead="Practical guides on websites, SEO and ads, written for business owners, not marketers." className="!mb-0" />
           <div className="flex items-center gap-3">
             <button type="button" onClick={() => go(-1)} disabled={edge.start} className={round} aria-label="Previous articles"><Icon name="chevronLeft" className="h-5 w-5 rtl:-scale-x-100" /></button>
             <button type="button" onClick={() => go(1)} disabled={edge.end} className={round} aria-label="Next articles"><Icon name="chevronRight" className="h-5 w-5 rtl:-scale-x-100" /></button>

@@ -1,4 +1,4 @@
-import { SERVICES } from '@/lib/site';
+import S from '@/content/in/services';
 import { getAllPosts } from '@/lib/blog';
 import { absoluteUrl } from '@/lib/markets';
 import { hreflangFor } from '@/lib/seo';
@@ -30,8 +30,9 @@ function entry({ path, priority, freq, market = 'global', locale = 'en', images 
 
 export default function sitemap() {
   const staticPages = STATIC_PAGES.map((r) => entry(r));
-  const servicePages = SERVICES.map((s) => entry({ path: `/services/${s.slug}`, priority: 0.8, freq: 'monthly' }));
-  const blogPosts = getAllPosts().map((p) => entry({ path: `/blog/${p.slug}`, priority: 0.6, freq: 'monthly', images: p.image ? [absoluteUrl(p.image)] : undefined }));
+  // every India service page except the overview (that one is in STATIC_PAGES): hubs and sub-pages from content/in/services
+  const servicePages = S.LIST.filter((p) => p.kind !== 'overview').map((p) => entry({ path: p.path, priority: p.kind === 'hub' ? 0.8 : 0.7, freq: 'monthly' }));
+  const blogPosts = getAllPosts().map((p) => entry({ path: `/blog/${p.slug}`, priority: 0.6, freq: 'monthly' }));
   // Gated market pages (content/sa, content/in): only those whose locale is switched live AND whose text is approved. Empty until then.
   const marketPages = liveMarketPages().map((p) => entry({ path: p.path, priority: 0.8, freq: 'monthly', market: p.market, locale: 'en' }));
   // Arabic Saudi pages: listed only when the Arabic locale is switched live AND the page is fully approved in Arabic (empty until the Arabic release).

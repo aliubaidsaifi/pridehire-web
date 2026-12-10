@@ -1,27 +1,42 @@
-import AuditCTA from '@/components/AuditCTA';
-import PortfolioShowcase from '@/components/PortfolioShowcase';
+import Link from 'next/link';
+import SectionHeader from '@/components/SectionHeader';
+import PortfolioFilter from '@/components/page/PortfolioFilter';
+import Icon from '@/components/Icons';
+import { Sec } from '@/components/service/Sections';
+import { PORTFOLIO_PROJECTS } from '@/lib/site';
+import PORTFOLIO from '@/lib/portfolio';
 import { buildMetadata } from '@/lib/seo';
 
-export const metadata = buildMetadata({ title: 'Portfolio', description: 'Websites, automation and design projects by Pride Hire.', path: '/portfolio' });
+export const metadata = buildMetadata({ title: 'Our Work | Websites & Design Projects | Pride Hire', description: 'See websites and brands built by Pride Hire, including Modora Élan, Heatlands Construction and The IT Guys. Start your own project with a free audit.', path: '/portfolio', absoluteTitle: true });
 
 export default function PortfolioPage() {
   return (
     <>
-      <section className="relative overflow-hidden pt-28 sm:pt-36">
-        <div aria-hidden className="bg-grid bg-grid-fade pointer-events-none absolute inset-x-0 top-0 h-[420px]" />
-       <div className="container-px relative pb-12 text-center sm:pb-16">
-          <span className="eyebrow justify-center">Portfolio</span>
-          <h1 className="mx-auto mt-5 max-w-4xl font-display text-6xl font-semibold leading-[0.98] tracking-tightest text-ink sm:text-8xl lg:text-[7rem]">
-            Our projects
+      <section className="svc-hero pb-16 pt-32 text-center lg:pb-20 lg:pt-44">
+        <div className="container-site">
+          <p className="eyebrow justify-center">Portfolio</p>
+          <h1 className="svc-h1 mt-5 text-ink">
+            <span className="line">Work we&apos;re{' '}</span>
+            <span className="line accent">proud of.</span>
           </h1>
-          <p className="mx-auto mt-6 max-w-xl text-pretty text-center text-lg leading-relaxed text-muted">
-            We help bring ideas to life and create digital products that work.
-          </p>
+          <p className="lead mx-auto mt-6 max-w-xl">A selection of the websites and brands we have worked on.</p>
         </div>
       </section>
 
-      <PortfolioShowcase variant="page" />
-      <AuditCTA />
+      <Sec tone="white" id="projects" labelledby="projects-title">
+        <h2 id="projects-title" className="sr-only">Selected projects</h2>
+        <PortfolioFilter projects={PORTFOLIO.featured(PORTFOLIO_PROJECTS.length)} />
+      </Sec>
+
+      <Sec tone="warm" id="your-project" labelledby="your-project-title">
+        <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end">
+          <SectionHeader id="your-project-title" eyebrow="Your turn" title="Want your project" accent="here?" lead="Start with a free audit of your website and Google presence." className="!mb-0" />
+          <div className="flex flex-wrap items-center gap-3">
+            <Link href="/free-audit" className="btn-primary">Get a free audit</Link>
+            <Link href="/contact" className="btn-ghost">Talk to us<Icon name="arrow" className="h-4 w-4 rtl:-scale-x-100" /></Link>
+          </div>
+        </div>
+      </Sec>
     </>
   );
 }

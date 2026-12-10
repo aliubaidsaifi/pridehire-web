@@ -34,6 +34,7 @@ module.exports = {
         // aliases (existing names)
         muted: cssVarColor('--rgb-ink-500'),
         line: cssVarColor('--rgb-ink-200'),
+        'line-warm': cssVarColor('--rgb-line-warm'),
         canvas: cssVarColor('--rgb-ink-0'),
         paper: cssVarColor('--rgb-bg-warm'), // now #FAF7F2
         // the one accent. `dark` and `hover` are the same token; Saudi pages still override --accent-* in .sa-brand (DEPRECATED, see tokens.css)

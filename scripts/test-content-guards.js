@@ -197,7 +197,7 @@ try {
   t('T13c control: full mode DOES fail on a pre-existing-style content error (word count) on this fixture', run('check-content.js', []).status === 1);
   r = run('check-content.js', ['--guards']);
   t('T13d --guards ignores such content-quality errors, so existing pages cannot break the build', ORIGINAL ? true : r.status === 0 && /no stale-Arabic problems/.test(r.stdout));
-  t('T13e package.json prebuild runs check-lastmod first, then check-content --guards', /"prebuild":\s*"node scripts\/check-lastmod\.js && node scripts\/check-content\.js --guards"/.test(PKG), true);
+  t('T13e package.json prebuild runs check-lastmod first, then check-content --guards, then the sample-team guard', /"prebuild":\s*"node scripts\/check-lastmod\.js && node scripts\/check-content\.js --guards && node scripts\/check-team-samples\.js"/.test(PKG), true);
   if (!ORIGINAL) {
     const npmRun = () => spawnSync('npm run prebuild', { cwd: REPO, env: ENV, encoding: 'utf8', shell: true });
     put({ staleFull, normal: mkPage('normal') });

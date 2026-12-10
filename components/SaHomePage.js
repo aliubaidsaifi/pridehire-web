@@ -15,6 +15,7 @@ import WhatsAppFloat from '@/components/WhatsAppFloat';
 import { WebPageSchema } from '@/components/Schema';
 import { PHONES, waLink, pricingReady } from '@/lib/markets';
 import { copyFor } from '@/lib/sa-home-copy';
+import { SA_PORTFOLIO_PROJECTS } from '@/lib/site';
 
 // Saudi homepages (/sa/en and /sa/ar): the SAME layout and components as the India home (components/Hero, HomeServices, ...), with Saudi content and, in Arabic, right-to-left.
 // This file only assembles them: every sentence comes from the content file via homeView() (title, meta, H1, answer, categories, FAQ, why, closing, button labels) or from
@@ -48,13 +49,13 @@ export default function SaHome({ view, lang = 'en' }) {
   const faqs = view.faq.items.map((f) => ({ q: f.heading, a: f.answer }));
 
   const sections = [
-    <ClientStrip key="clients" eyebrow={c.clientsEyebrow} ownBrand={c.ownBrand} />,
+    <ClientStrip key="clients" eyebrow={c.clientsEyebrow} ownBrand={c.ownBrand} projects={SA_PORTFOLIO_PROJECTS} />,
     <HomeServices key="services" groups={groups} eyebrow={view.servicesLabel || undefined} title={view.categories.title} lead={view.categories.intro} serviceLabel={c.serviceLabel} />,
     <HomeRestaurants key="restaurants" eyebrow={c.restEyebrow} title={c.restTitle} accent={c.restAccent} lead={c.restLead} checks={[{ label: c.restCheck1 }, { label: c.restCheck2 }, { label: c.restCheck3 }, { label: c.restCheck4, href: SFDA_PATH[lang] }]} button={c.restButton} href={REST_PATH[lang]} />,
     <HomeIndustries key="industries" eyebrow={c.indEyebrow} title={c.indTitle} lead={c.indLead} items={industries} />,
-    <HomeWork key="work" href={null} eyebrow={c.workEyebrow} title={c.workTitle} lead={c.workLead} ownBrand={c.ownBrand} />,
+    <HomeWork key="work" href={null} eyebrow={c.workEyebrow} title={c.workTitle} lead={c.workLead} ownBrand={c.ownBrand} projects={SA_PORTFOLIO_PROJECTS} />,
     <HomeWhy key="why" eyebrow={view.why.label} title={view.why.title} lead={view.why.lead} items={why} />,
-    pricingReady('sa') ? <HomePricing key="pricing" market="sa" quoteHref={quote.href} /> : null,
+    pricingReady('sa') && lang === 'en' ? <HomePricing key="pricing" market="sa" lang={lang} quoteHref={quote.href} /> : null,
     <ProcessSteps key="process" eyebrow={c.procEyebrow} title={c.procTitle} lead={c.procLead} steps={steps} stepWord={c.stepWord} />,
     <HomeAreas key="areas" market="sa" areas={[c.area1, c.area2, c.area3]} eyebrow={c.areasEyebrow} title={c.areasTitle} lead={c.areasLead} />,
     <HomeFaq key="faq" faqs={faqs} whatsappHref={wa} labels={{ eyebrow: view.faq.label, title: view.faq.title, lead: view.faq.side, ask: c.askMore, wa: view.cta.whatsapp.text }} />,

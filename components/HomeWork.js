@@ -19,16 +19,16 @@ const Wrap = ({ href, children }) => (href
   ? <Link href={href} className="card card-hover group block overflow-hidden">{children}</Link>
   : <div className="card block overflow-hidden">{children}</div>);
 
-export default function HomeWork({ tone, href = '/portfolio', eyebrow = 'Selected work', title = 'Projects we have worked on', lead = 'A selection of our projects.', seeAll = 'See all projects', ownBrand }) {
+export default function HomeWork({ tone, href = '/portfolio', eyebrow = 'Selected work', title, accent, lead = 'A selection of our projects.', seeAll = 'See all projects', ownBrand, projects = PORTFOLIO_PROJECTS }) {
   return (
     <section className={`section ${toneBg(tone)}`} aria-labelledby="work-title">
       <div className="container-site">
         <div className="flex flex-wrap items-end justify-between gap-6 pb-12">
-          <SectionHeader id="work-title" eyebrow={eyebrow} title={title} lead={lead} className="!mb-0" />
+          <SectionHeader id="work-title" eyebrow={eyebrow} title={title === undefined ? 'Projects we have' : title} accent={title === undefined ? 'worked on.' : accent} lead={lead} className="!mb-0" />
           {href && <Link href={href} className="btn-ghost">{seeAll}</Link>}
         </div>
         <ul className="grid gap-5 md:grid-cols-3">
-          {PORTFOLIO_PROJECTS.map((p, i) => (
+          {projects.map((p, i) => (
             <Reveal as="li" key={p.name} delay={i * 80}>
               <Wrap href={href}>
                 <div className="relative aspect-[4/3] overflow-hidden" style={{ background: ART[i % ART.length] }}>

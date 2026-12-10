@@ -1,0 +1,42 @@
+// India service page: Branding (hub, new and short). Data only; rendered by components/ServicePage.js.
+// Sub-pages (brand identity, brand kit, ...) are NOT created yet: content needed (see the tracker).
+module.exports = {
+  path: '/services/branding',
+  kind: 'hub',
+  menuTitle: 'Branding',
+  menuColumn: 'Branding',
+  title: 'Branding',
+  metaTitle: 'Branding: Brand Identity and Brand Kits',
+  description: 'A clear brand identity and brand kit so your website, social media, ads and print all look like one business. Pride Hire delivers every file you need.',
+  icon: 'badge',
+  outcome: 'The same premium look across your site, socials, ads and print.',
+  eyebrow: 'Branding',
+  h1: 'One brand,',
+  accent: 'the same look everywhere',
+  answer: 'Branding is the set of choices that make your business recognisable: your name, logo, colours, fonts and the way you present yourself. Pride Hire builds a brand identity and a simple brand kit, so your website, social media, ads and print all look like one trustworthy business, and hands over every file.',
+  deliverables: [
+    { id: 'logo-design', icon: 'badge', title: 'Logo', body: 'A logo that works small and large, in colour and in one colour.' },
+    { id: 'brand-identity', icon: 'palette', title: 'Colour & type', body: 'A colour palette and fonts chosen for your business and easy to apply.' },
+    { icon: 'listen', title: 'Brand guidelines', body: 'A short guide showing how to use the logo, colours and fonts.' },
+    { icon: 'building', title: 'Stationery', body: 'Business cards, letterhead and invoices in your style.' },
+    { icon: 'grid', title: 'Social templates', body: 'Editable templates so every post looks like it comes from you.' },
+    { id: 'packaging', icon: 'bag', title: 'Packaging', body: 'Labels and packaging designs that carry your brand to the customer.' },
+    { id: 'company-profile', icon: 'plan', title: 'Company profile', body: 'A designed profile that introduces your business clearly to customers and partners.' },
+  ],
+  audienceTitle: 'Branding for businesses building recognition',
+  steps: [
+    { icon: 'listen', step: 'Discover', body: 'We learn about your business, customers and the feeling you want to create.' },
+    { icon: 'design', step: 'Explore', body: 'We present identity directions for you to react to.' },
+    { icon: 'plan', step: 'Refine', body: 'We refine the chosen direction and build the brand kit.' },
+    { icon: 'launch', step: 'Deliver', body: 'You receive the brand kit and every final file.' },
+  ],
+  faqs: [
+    { q: 'What is the difference between branding and graphic design?', a: 'Branding sets the identity: logo, colours, fonts and guidelines. Graphic design uses that identity for posts, ads, brochures and other material.' },
+    { q: 'What is a brand kit?', a: 'A brand kit gathers your logo, colours, fonts and usage rules in one place, so everything you publish looks consistent.' },
+    { q: 'Do I own my brand files?', a: 'Yes. You own your logo and brand files, and there is no lock-in contract.' },
+    { q: 'Can you update my existing brand instead of starting again?', a: 'Yes. We can refresh and organise what you already have, if that serves you better.' },
+    { q: 'How much does branding cost?', a: 'It depends on what you need. You get a clear quote up front, with no hidden fees.' },
+  ],
+  subs: [],
+  related: ['/services/graphic-design', '/services/web-development', '/services/marketing'],
+};

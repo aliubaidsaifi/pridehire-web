@@ -7,7 +7,7 @@
     "dev:clean": "node -e \"require('fs').rmSync('.next', { recursive: true, force: true })\" && next dev",
     "build": "next build",
     "start": "next start",
-    "prebuild": "node scripts/check-lastmod.js && node scripts/check-content.js --guards",
+    "prebuild": "node scripts/check-lastmod.js && node scripts/check-content.js --guards && node scripts/check-team-samples.js",
     "lastmod:seed": "node scripts/lastmod.js --seed",
     "lastmod:staged": "node scripts/lastmod.js --staged",
     "hooks:install": "git config core.hooksPath .githooks",
@@ -19,7 +19,6 @@
   "dependencies": {
     "gray-matter": "^4.0.3",
     "gsap": "^3.12.7",
-    "lenis": "^1.1.18",
     "marked": "^18.0.6",
     "next": "^16.4.6",
     "react": "19.0.0",
