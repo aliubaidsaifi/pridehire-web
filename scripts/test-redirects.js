@@ -23,7 +23,8 @@ const MAP = [
   ['/sa', '/sa/en'],
   ['/sa/web-development', '/sa/en/web-development'],
   ['/sa/graphic-design', '/sa/en/graphic-design'],
-  ['/sa/restaurant-digital-menu', '/sa/en/restaurant-menu-design'],
+  ['/sa/restaurant-digital-menu', '/sa/en/restaurant-digital-menu'],
+  ['/sa/en/restaurant-menu-design', '/sa/en/restaurant-digital-menu'], // one slug in both languages (owner, 2026-12)
   ['/sa/business-automation', '/sa/en/business-automation'],
   ['/sa/about', '/sa/en/about'],
   ['/sa/blog', '/sa/en/blog'],
@@ -60,7 +61,7 @@ async function expectStatus(name, path, status) {
   await expectRedirect('301 slash /sa/en/about/', '/sa/en/about/', '/sa/en/about', 301);
   // 3) query strings preserved
   await expectRedirect('query kept /sa?utm_source=x&a=1', '/sa?utm_source=x&a=1', '/sa/en?utm_source=x&a=1', 301);
-  await expectRedirect('query kept /sa/restaurant-digital-menu?ref=g', '/sa/restaurant-digital-menu?ref=g', '/sa/en/restaurant-menu-design?ref=g', 301);
+  await expectRedirect('query kept /sa/restaurant-digital-menu?ref=g', '/sa/restaurant-digital-menu?ref=g', '/sa/en/restaurant-digital-menu?ref=g', 301);
   // 4) unknown Saudi URLs stay proper 404s (no catch-all); Arabic is not touched by the Saudi rules
   for (const p of ['/sa/this-does-not-exist', '/sa/en/this-does-not-exist', '/sa/ar/this-does-not-exist', '/sa/services/seo']) await expectStatus(`404 ${p}`, p, 404);
   for (const p of ['/sa/ar', '/sa/ar/web-development']) {

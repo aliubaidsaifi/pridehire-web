@@ -573,11 +573,11 @@
       "kind": "related",
       "en": {
         "text": "Looking for a website or business automation? See what we offer businesses in [Saudi Arabia](/sa/en).",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:08.989Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -597,6 +597,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:06:00.702Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:08.989Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },

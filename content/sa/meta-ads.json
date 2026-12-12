@@ -19,14 +19,22 @@
       "kind": "heading",
       "en": {
         "text": "Meta Ads for Businesses in Saudi Arabia",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "إعلانات ميتا للشركات في السعودية",
@@ -46,11 +54,11 @@
       "kind": "text",
       "en": {
         "text": "Meta Ads (Facebook and Instagram) for businesses in Saudi Arabia: audience planning, ad design, campaign management and tracking, in Arabic and English.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -65,6 +73,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -99,14 +114,22 @@
       "kind": "heading",
       "en": {
         "text": "Meta Ads (Facebook and Instagram) for businesses in Saudi Arabia",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "إعلانات ميتا (فيسبوك وإنستغرام) للشركات في المملكة العربية السعودية",
@@ -126,14 +149,22 @@
       "kind": "answer",
       "en": {
         "text": "Meta Ads places your business in front of people on Facebook and Instagram while they browse. We plan audiences, design the ads, run the campaigns and track the enquiries for businesses in Saudi Arabia, in Arabic and English, without promising specific results.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تضع إعلانات ميتا نشاطك أمام الناس على فيسبوك وإنستغرام أثناء تصفحهم. نخطط الجمهور ونصمم الإعلانات وندير الحملات ونتتبع الاستفسارات للشركات في السعودية، بالعربية والإنجليزية، دون وعود بنتائج محددة.",
@@ -153,14 +184,22 @@
       "kind": "heading",
       "en": {
         "text": "When are Meta Ads a good choice?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "متى تكون إعلانات ميتا خيارًا جيدًا؟",
@@ -184,14 +223,22 @@
       ],
       "en": {
         "text": "They suit businesses with something visual to show, such as products, menus or offers, and businesses that want people to hear about them before they search. They work differently from search ads, so the message and the picture matter most.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تناسب الأنشطة التي لديها ما تعرضه بصريًا، مثل المنتجات والقوائم والعروض، والأنشطة التي تريد أن يسمع الناس عنها قبل أن يبحثوا. وهي تعمل بطريقة مختلفة عن إعلانات البحث، لذا تهم الرسالة والصورة أكثر.",
@@ -211,14 +258,22 @@
       "kind": "heading",
       "en": {
         "text": "How do you choose the audience?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف تختارون الجمهور؟",
@@ -242,11 +297,11 @@
       ],
       "en": {
         "text": "We start with who your customers are: where they live, their interests, and what they respond to. We then test a small number of audiences and ads and keep what brings enquiries, instead of spreading the budget thinly. We agree the audience with you before anything runs.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -261,6 +316,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -295,14 +357,22 @@
       "kind": "heading",
       "en": {
         "text": "Do you design the ads too?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "هل تصممون الإعلانات أيضًا؟",
@@ -326,11 +396,11 @@
       ],
       "en": {
         "text": "Ad images and ad text are part of what we can prepare, in the languages you need, and we agree this in the scope. Our [graphic design](/sa/en/graphic-design) service can help the ads match your brand. Tell us which languages the ads need, and we confirm in writing what we will deliver before anything runs.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -345,6 +415,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -379,11 +456,11 @@
       "kind": "heading",
       "en": {
         "text": "How do you measure the campaigns?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -398,6 +475,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -436,11 +520,11 @@
       ],
       "en": {
         "text": "Where tracking is part of the agreed scope, it shows which enquiries came in and where they came from. The advertising budget itself is spent on Meta. We do not promise a number of leads. We explain what is and is not measured, in plain language.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -455,6 +539,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -489,14 +580,22 @@
       "kind": "heading",
       "en": {
         "text": "Who needs Meta Ads?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "من يحتاج إلى إعلانات ميتا؟",
@@ -520,14 +619,22 @@
       ],
       "en": {
         "text": "Businesses with something visual to show, such as a restaurant, a shop, a salon, a property or a new product, and businesses that want people to discover them before they search. Facebook and Instagram let you reach people by location and interest.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "الأنشطة التي لديها ما تعرضه بصريًا، مثل مطعم أو محل أو صالون أو عقار أو منتج جديد، والأنشطة التي تريد أن يتعرف عليها الناس قبل أن يبحثوا. وتتيح فيسبوك وإنستغرام الوصول إلى الناس بحسب الموقع والاهتمام.",
@@ -547,14 +654,22 @@
       "kind": "text",
       "en": {
         "text": "Get your free website audit",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "احصل على تدقيق مجاني لموقعك",
@@ -574,14 +689,22 @@
       "kind": "text",
       "en": {
         "text": "Need a page for the ads to lead to? See [landing pages](/sa/en/landing-pages).",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تحتاج صفحة توجه إليها الإعلانات؟ تعرّف على [صفحات الهبوط](/sa/ar/landing-pages).",
@@ -601,14 +724,22 @@
       "kind": "text",
       "en": {
         "text": "Meta Ads",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "إعلانات ميتا",
@@ -628,14 +759,22 @@
       "kind": "heading",
       "en": {
         "text": "What do I receive?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ماذا أتسلم؟",
@@ -659,14 +798,22 @@
       ],
       "en": {
         "text": "The work agreed in writing, such as audience planning, ad images and text in Arabic or English, campaign set-up and tracking of the enquiries that follow. We do not promise a number of leads. The budget is paid by you directly to Meta.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "العمل المتفق عليه كتابةً، مثل تخطيط الجمهور وصور الإعلانات ونصوصها بالعربية أو الإنجليزية وإعداد الحملات وتتبع الاستفسارات التي تلي ذلك. ولا نعد بعدد معين من العملاء المحتملين. وتدفع أنت الميزانية مباشرة إلى ميتا.",
@@ -686,14 +833,22 @@
       "kind": "heading",
       "en": {
         "text": "What information do you need from me?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما المعلومات التي تحتاجونها مني؟",
@@ -717,14 +872,22 @@
       ],
       "en": {
         "text": "What you want to promote, who it is for, where they live and any images or videos you already have. We also need your Facebook page and, if you have one, your ad account. We explain what access is needed before we ask.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما تريد الترويج له ولمن وأين يعيشون وما لديك من صور أو مقاطع. ونحتاج كذلك إلى صفحتك على فيسبوك وإلى حسابك الإعلاني إن كان لديك. ونوضح الصلاحيات المطلوبة قبل أن نطلبها.",
@@ -744,14 +907,22 @@
       "kind": "heading",
       "en": {
         "text": "How do we work together?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف نعمل معًا؟",
@@ -775,11 +946,11 @@
       ],
       "en": {
         "text": "Contact us through the form or on WhatsApp with your goal. We reply with the next step and agree the scope with you in writing before any campaign runs. The work is delivered remotely. Tell us who your customers are and what you want to promote.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -794,6 +965,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -828,14 +1006,22 @@
       "kind": "heading",
       "en": {
         "text": "How do I start?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف أبدأ؟",
@@ -859,14 +1045,22 @@
       ],
       "en": {
         "text": "Request a [free website audit](/sa/en/free-audit) or [contact us](/sa/en/contact) with your goal. See also [Google Ads](/sa/en/google-ads) and [performance marketing and lead generation](/sa/en/performance-marketing-lead-generation). We reply with the next step and agree the scope with you in writing before any work begins. Tell us a little about your business, your customers and what you want to achieve.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:29.117Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:29.117Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit) أو [تواصل معنا](/sa/ar/contact) بهدفك. وتعرّف أيضًا على [إعلانات جوجل](/sa/ar/google-ads) و[التسويق بالأداء وتوليد العملاء](/sa/ar/performance-marketing-lead-generation). سنرد عليك بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي عمل. أخبرنا قليلًا عن نشاطك وعملائك وما تريد تحقيقه.",

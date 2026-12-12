@@ -19,14 +19,22 @@
       "kind": "heading",
       "en": {
         "text": "Google Ads Management for Saudi Businesses",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "إدارة إعلانات جوجل للشركات في السعودية",
@@ -46,11 +54,11 @@
       "kind": "text",
       "en": {
         "text": "Google Ads campaigns for businesses in Saudi Arabia, in Arabic and English: keyword research, ads, landing pages and conversion tracking.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -65,6 +73,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -99,14 +114,22 @@
       "kind": "heading",
       "en": {
         "text": "Google Ads management for businesses in Saudi Arabia",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "إدارة إعلانات جوجل للشركات في المملكة العربية السعودية",
@@ -126,11 +149,11 @@
       "kind": "answer",
       "en": {
         "text": "Google Ads shows your business to people at the moment they search for what you sell. We plan, set up and manage Google Ads campaigns for businesses in Saudi Arabia, in Arabic and English, with conversion tracking, and we promise no specific results.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -145,6 +168,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -179,14 +209,22 @@
       "kind": "heading",
       "en": {
         "text": "How do Google Ads work?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف تعمل إعلانات جوجل؟",
@@ -210,14 +248,22 @@
       ],
       "en": {
         "text": "You choose the searches you want to appear for, write ads and set a budget. When someone searches, Google shows relevant ads, and you pay according to the campaign settings. The skill is choosing the right searches and sending people to a useful page.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تختار عمليات البحث التي تريد الظهور فيها، وتكتب الإعلانات وتحدد ميزانية. وعندما يبحث أحدهم، تعرض جوجل الإعلانات المناسبة وتدفع بحسب إعدادات الحملة. والمهارة في اختيار عمليات البحث المناسبة وتوجيه الناس إلى صفحة تخدم حاجتهم.",
@@ -237,14 +283,22 @@
       "kind": "heading",
       "en": {
         "text": "Do you run Arabic and English campaigns?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "هل تديرون حملات بالعربية والإنجليزية؟",
@@ -268,14 +322,22 @@
       ],
       "en": {
         "text": "Yes. Saudi customers search in both languages, so we plan Arabic and English campaigns separately, with their own keywords and ad text. We check which language brings enquiries before shifting the budget. This lets you see which language and which words bring real enquiries.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "نعم. يبحث العملاء السعوديون باللغتين، فنخطط حملات عربية وأخرى إنجليزية كلٌّ بكلماتها ونصوص إعلاناتها. ونتحقق من اللغة التي تجلب استفسارات قبل نقل الميزانية. وهذا يتيح لك معرفة اللغة والكلمات التي تجلب استفسارات حقيقية.",
@@ -295,14 +357,22 @@
       "kind": "heading",
       "en": {
         "text": "What is included in the service?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ماذا تشمل الخدمة؟",
@@ -326,11 +396,11 @@
       ],
       "en": {
         "text": "Keyword research, campaign set-up, ad writing, a suitable landing page and conversion tracking. We agree the exact scope in writing before work starts. The advertising budget itself is spent on Google. Each service page explains what that service covers. Ask us if anything is unclear before you commit.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -345,6 +415,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -379,14 +456,22 @@
       "kind": "heading",
       "en": {
         "text": "How do you know the ads are working?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف تعرفون أن الإعلانات تعمل؟",
@@ -410,11 +495,11 @@
       ],
       "en": {
         "text": "Where tracking is part of the agreed scope, each form submission and WhatsApp click is recorded against its campaign, so you can see which enquiries came in. We do not claim results that cannot be measured. If something is not working, we say so and change it.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -429,6 +514,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -463,14 +555,22 @@
       "kind": "heading",
       "en": {
         "text": "Who needs Google Ads?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "من يحتاج إلى إعلانات جوجل؟",
@@ -494,14 +594,22 @@
       ],
       "en": {
         "text": "Businesses whose customers search on Google for what they sell, and that want to appear when they do: a service company, a clinic, a supplier or a shop. It also suits a new business that has no search visibility yet and wants enquiries sooner than SEO alone can bring.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "الأنشطة التي يبحث عملاؤها في جوجل عما تبيعه وتريد الظهور حين يبحثون: شركة خدمات أو عيادة أو مورد أو محل. وتناسب كذلك نشاطًا جديدًا ليس له ظهور في البحث بعد ويريد استفسارات أسرع مما يحققه السيو وحده.",
@@ -521,14 +629,22 @@
       "kind": "text",
       "en": {
         "text": "Get your free website audit",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "احصل على تدقيق مجاني لموقعك",
@@ -548,14 +664,22 @@
       "kind": "text",
       "en": {
         "text": "Looking for other channels too? See [Meta Ads](/sa/en/meta-ads).",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تبحث عن قنوات أخرى أيضًا؟ تعرّف على [إعلانات ميتا](/sa/ar/meta-ads).",
@@ -575,14 +699,22 @@
       "kind": "text",
       "en": {
         "text": "Google Ads",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "إعلانات جوجل",
@@ -602,14 +734,22 @@
       "kind": "heading",
       "en": {
         "text": "What do I receive?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ماذا أتسلم؟",
@@ -633,14 +773,22 @@
       ],
       "en": {
         "text": "The work agreed in writing, such as keyword research, campaign set-up, written ads, a suitable landing page and conversion tracking. We do not promise a number of enquiries or a cost per enquiry. The budget is paid by you directly to Google.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "العمل المتفق عليه كتابةً، مثل بحث الكلمات المفتاحية وإعداد الحملات وكتابة الإعلانات وصفحة هبوط مناسبة وتتبع التحويلات. ولا نعد بعدد معين من الاستفسارات ولا بتكلفة معينة للاستفسار. وتدفع أنت الميزانية مباشرة إلى جوجل.",
@@ -660,14 +808,22 @@
       "kind": "heading",
       "en": {
         "text": "What information do you need from me?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما المعلومات التي تحتاجونها مني؟",
@@ -691,14 +847,22 @@
       ],
       "en": {
         "text": "What you sell, the areas you serve, the languages your customers search in, and what a good enquiry looks like. We also need your website and, if you have one, access to your Google Ads account. We explain the access needed before we ask.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما تبيعه والمناطق التي تخدمها واللغات التي يبحث بها عملاؤك وما الذي يُعد استفسارًا جيدًا. ونحتاج كذلك إلى موقعك، وإلى الوصول إلى حساب إعلانات جوجل إن كان لديك. ونوضح الصلاحيات المطلوبة قبل أن نطلبها.",
@@ -718,14 +882,22 @@
       "kind": "heading",
       "en": {
         "text": "How do we work together?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف نعمل معًا؟",
@@ -749,11 +921,11 @@
       ],
       "en": {
         "text": "Contact us through the form or on WhatsApp. We reply with the next step and agree the scope with you in writing before any campaign starts. The work is done remotely by our team in India. Tell us your goal and the customers you want to reach.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -768,6 +940,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -802,14 +981,22 @@
       "kind": "heading",
       "en": {
         "text": "How do I start?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف أبدأ؟",
@@ -833,14 +1020,22 @@
       ],
       "en": {
         "text": "Request a [free website audit](/sa/en/free-audit) or [contact us](/sa/en/contact) with your goal. For the page the ads send people to, see [landing pages](/sa/en/landing-pages). We reply with the next step and agree the scope with you in writing before any work begins.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:20.523Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:20.523Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit) أو [تواصل معنا](/sa/ar/contact) بهدفك. وللصفحة التي توجه إليها الإعلانات، راجع [صفحات الهبوط](/sa/ar/landing-pages). سنرد عليك بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي عمل.",

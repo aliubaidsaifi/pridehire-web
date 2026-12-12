@@ -12,7 +12,7 @@ export default function UtilityBar({ phone, phoneDisplay, email, hours, socials 
     <div className="hidden h-10 bg-ink-900 text-xs text-white lg:block" data-utility-bar>
       <div className="container-site flex h-full items-center justify-between">
         <div className="flex items-center gap-6">
-          <a href={`tel:${phone}`} className={link} onClick={hit(trackPhone, 'phone')}><Icon name="phone" className="h-3.5 w-3.5 text-accent" />{phoneDisplay}</a>
+          <a href={`tel:${phone}`} className={link} onClick={hit(trackPhone, 'phone')}><Icon name="phone" className="h-3.5 w-3.5 text-accent" /><span dir="ltr">{phoneDisplay}</span></a>
           <a href={`mailto:${email}`} className={link} onClick={hit(trackEmail, 'email')}><Icon name="mail" className="h-3.5 w-3.5 text-accent" />{email}</a>
         </div>
         <div className="flex items-center gap-6">

@@ -1,22 +1,30 @@
 import Link from 'next/link';
+import Icon from '@/components/Icons';
+import { saNav } from '@/lib/sa-nav';
+import { copyFor } from '@/lib/sa-home-copy';
 
-export default function SaNotFoundContent() {
+// 404 for the Saudi pages (/sa/en/*, /sa/ar/*): same design as the India 404, but every link stays inside /sa/<lang>, labels are in the page language
+// (Arabic is a DRAFT from lib/sa-home-copy.js) and the shell around it carries the Saudi phone. Links to pages that cannot render here are dropped (saNav).
+export default function SaNotFoundContent({ lang = 'en' }) {
+  const c = copyFor(lang);
+  const nav = saNav(lang);
+  const home = nav.homeHref;
+  const extra = [nav.company, nav.blog, nav.contact].filter(Boolean);
   return (
-    <section className="grid min-h-[70vh] place-items-center px-6 py-32">
-      <div className="text-center">
-        <div className="font-display text-[7rem] font-semibold leading-none tracking-tightest text-accent sm:text-[10rem]">404</div>
-        <h1 className="mt-4 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Page not found</h1>
-        <p className="mx-auto mt-4 max-w-md text-pretty text-center text-muted">The page you&apos;re looking for doesn&apos;t exist or has moved. Let&apos;s get you back on track.</p>
+    <section className="svc-hero grid min-h-[70vh] place-items-center px-6 pb-20 pt-40 text-center">
+      <div>
+        <div aria-hidden dir="ltr" className="text-[7rem] font-bold leading-none tracking-tight text-ink-200 sm:text-[10rem]">404</div>
+        <h1 className="h1 mt-4 text-ink">{c.nfTitle}</h1>
+        <p className="lead mx-auto mt-4 max-w-md">{c.nfBody}</p>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-          <Link href="/" className="btn-primary">Back to home</Link>
-          <Link href="/contact" className="btn-ghost">Contact us</Link>
+          <Link href={home} className="btn-dark">{c.nfHome}<Icon name="arrow" className="h-4 w-4 rtl:-scale-x-100" /></Link>
+          {nav.services && <Link href={nav.services.href} className="btn-ghost">{c.nfServices}</Link>}
         </div>
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-muted">
-          <Link href="/services" className="link-underline hover:text-ink">Services</Link>
-          <Link href="/portfolio" className="link-underline hover:text-ink">Portfolio</Link>
-          <Link href="/blog" className="link-underline hover:text-ink">Blog</Link>
-          <Link href="/free-audit" className="link-underline hover:text-ink">Free Audit</Link>
-        </div>
+        {extra.length > 0 && (
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-muted">
+            {extra.map((l) => <Link key={l.href} href={l.href} className="link-underline hover:text-ink">{l.label}</Link>)}
+          </div>
+        )}
       </div>
     </section>
   );

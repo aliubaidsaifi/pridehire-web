@@ -6,7 +6,7 @@
     "ar": "/sa/ar"
   },
   "cluster": "Saudi Arabia (national digital-services hub)",
-  "notes": "Saudi Arabia-wide digital services only, delivered remotely by the India team, with a Saudi-based representative in Al Khobar (in-person meetings in Al Khobar only). Four equal categories: 1 Website & Software Development, 2 SEO & Digital Growth, 3 Performance Marketing & Lead Generation, 4 Creative & Branding Solutions. CONFIRMED capabilities only (owner list, 2026-11): business websites, landing pages, e-commerce, custom software, basic CRM setup, basic business automation, SEO (technical, on-page, local), AEO and AI visibility, Google Ads and Meta Ads, B2B lead generation, conversion tracking with GA4/GTM/Pixel, digital designing, logo/brand identity/guidelines, digital brochures/catalogues/presentations, digital restaurant menu design, static 3D-style menu design, QR codes linking to a client-hosted URL or PDF. NOT claimed: Saudi office/branch/legal entity or formal partnership; printing, physical products, installation or physical delivery; advanced CRM; Arabic website development; AI agents; WhatsApp automation or integration; guaranteed rankings, leads or sales; unconfirmed clients, awards or results. No proof or client counts; nothing on contracts, invoicing, VAT or ZATCA; no hours, response-time, timeline or pricing claims. The Arabic text predates the EN homepage V2 rewrite (arStale). Internal homepage links: only /sa/en/sfda-menu-labelling until the audited service pages are revised.",
+  "notes": "Saudi Arabia-wide digital services only, delivered remotely by the India team,; no in-person meetings. Four equal categories: 1 Website & Software Development, 2 SEO & Digital Growth, 3 Performance Marketing & Lead Generation, 4 Creative & Branding Solutions. CONFIRMED capabilities only (owner list, 2026-11): business websites, landing pages, e-commerce, custom software, basic CRM setup, basic business automation, SEO (technical, on-page, local), AEO and AI visibility, Google Ads and Meta Ads, B2B lead generation, conversion tracking with GA4/GTM/Pixel, digital designing, logo/brand identity/guidelines, digital brochures/catalogues/presentations, digital restaurant menu design, static 3D-style menu design, QR codes linking to a client-hosted URL or PDF. NOT claimed: Saudi office/branch/legal entity or formal partnership; printing, physical products, installation or physical delivery; advanced CRM; Arabic website development; AI agents; WhatsApp automation or integration; guaranteed rankings, leads or sales; unconfirmed clients, awards or results. No proof or client counts; nothing on contracts, invoicing, VAT or ZATCA; no hours, response-time, timeline or pricing claims. The Arabic text predates the EN homepage V2 rewrite (arStale). Internal homepage links: only /sa/en/sfda-menu-labelling until the audited service pages are revised.",
   "arStale": "EN homepage V2: the Arabic text predates the rewrite and must be corrected and re-reviewed before approval",
   "approvalLocked": "Approvals only via scripts/content-approve-manifest.js (hub-homepage-v2 manifest)",
   "ctaHref": "/sa/en/free-audit",
@@ -22,11 +22,11 @@
       "maxChars": 60,
       "en": {
         "text": "Pride Hire | Websites, SEO, Ads & Design for Saudi Businesses",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:31.247Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -53,6 +53,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:31.247Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -88,11 +95,11 @@
       "maxChars": 160,
       "en": {
         "text": "Pride Hire builds websites and software, improves search visibility, runs Google and Meta ads and designs brand material for businesses across Saudi Arabia.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:31.247Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -119,6 +126,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:31.247Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -153,11 +167,11 @@
       "kind": "heading",
       "en": {
         "text": "Websites, search, ads and design for businesses across Saudi Arabia.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:31.247Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -184,6 +198,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:31.247Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -218,26 +239,14 @@
       "kind": "answer",
       "en": {
         "text": "Pride Hire builds websites and software, improves search visibility, sets up Google and Meta ad campaigns, and designs brand material for businesses in Saudi Arabia. Our team works remotely from India, and everything we deliver is digital.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:31.247Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
-          {
-            "text": "Pride Hire is an Indian digital agency. We build websites and digital menus for restaurants, automate business workflows with custom AI agents, and do digital graphic design for businesses in Al Khobar, Dammam, Dhahran and the wider Eastern Province. We work remotely from India, and in-person meetings are available through our partner in Al Khobar.",
-            "replacedAt": "2026-11-30T06:40:14.400Z",
-            "by": "content-homepage-v2",
-            "previous": {
-              "reviewStatus": "approved",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-              "approvedAt": "2026-11-24T07:05:59.492Z"
-            }
-          },
           {
             "text": "Pride Hire helps businesses build their digital presence, attract customers and grow through technology, search visibility and creative solutions. We are an Indian digital agency, our team works completely remotely from India, and all of our services in Saudi Arabia are digital.",
             "replacedAt": "2026-11-30T17:58:38.977Z",
@@ -249,6 +258,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:31.247Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -259,22 +275,9 @@
         "reviewedAt": null,
         "approvedBy": null,
         "approvedAt": null,
-        "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team. Term for \"AI agent\": the draft uses «وكلاء الذكاء الاصطناعي». Unsure whether Saudi business owners say this, or «مساعدون أذكياء» / «روبوتات محادثة». Please choose.",
+        "reviewerNote": null,
         "sources": [],
-        "history": [
-          {
-            "text": "Pride Hire وكالة رقمية هندية. نبني المواقع الإلكترونية والقوائم الرقمية للمطاعم، ونؤتمت سير العمل بوكلاء ذكاء اصطناعي مخصصين، ونقدم التصميم الجرافيكي الرقمي للشركات في الخبر والدمام والظهران وبقية المنطقة الشرقية. نعمل عن بُعد من الهند، ويمكن ترتيب اللقاءات الحضورية عبر شريكنا في الخبر.",
-            "replacedAt": "2026-11-30T17:58:38.977Z",
-            "by": "content-homepage-v3",
-            "previous": {
-              "reviewStatus": "draft",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": null,
-              "approvedAt": null
-            }
-          }
-        ]
+        "history": []
       }
     },
     "sections.1.heading": {
@@ -283,11 +286,11 @@
       "kind": "heading",
       "en": {
         "text": "Which businesses in Saudi Arabia do you work with?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -302,6 +305,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.492Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -340,11 +350,11 @@
       ],
       "en": {
         "text": "We work with businesses across Saudi Arabia, in any city, because our services are digital and provided remotely by our team in India. Tell us where you are and what you need, and we will reply with the next step and how we would work together.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -354,7 +364,7 @@
             "by": "content-relink (link-only: /sa -> /sa/en)"
           },
           {
-            "text": "We do four things: [website development](/sa/en/web-development), [digital menus for restaurants](/sa/en/restaurant-menu-design), [business automation and AI agents](/sa/en/business-automation) and [digital graphic design](/sa/en/graphic-design). Websites include company sites and online stores, in English or Arabic. Design is digital only: we do not print. You can hire us for one service or combine them.",
+            "text": "We do four things: [website development](/sa/en/web-development), [digital menus for restaurants](/sa/en/restaurant-digital-menu), [business automation and AI agents](/sa/en/business-automation) and [digital graphic design](/sa/en/graphic-design). Websites include company sites and online stores, in English or Arabic. Design is digital only: we do not print. You can hire us for one service or combine them.",
             "replacedAt": "2026-11-30T06:40:14.400Z",
             "by": "content-homepage-v2",
             "previous": {
@@ -366,16 +376,11 @@
             }
           },
           {
-            "text": "We work with businesses across Saudi Arabia, in any city, because our services are digital and provided remotely by our team in India. In-person meetings are available in Al Khobar only. Tell us where you are and what you need, and we will explain how we would work together.",
-            "replacedAt": "2026-11-30T17:58:38.977Z",
-            "by": "content-homepage-v3",
-            "previous": {
-              "reviewStatus": "draft",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": null,
-              "approvedAt": null
-            }
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -410,11 +415,11 @@
       "kind": "heading",
       "en": {
         "text": "What does \"digital services only\" mean?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -429,6 +434,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.492Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -467,11 +479,11 @@
       ],
       "en": {
         "text": "Pride Hire provides digital services only in Saudi Arabia. We do not provide printing, physical products, hardware, installation or physical delivery. Everything we make is a digital service or file, such as a website, a campaign setup, a design file or a QR code.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -486,6 +498,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.493Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -520,11 +539,11 @@
       "kind": "heading",
       "en": {
         "text": "Can I combine services from different categories?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -539,6 +558,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.493Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -577,25 +603,20 @@
       ],
       "en": {
         "text": "Yes. You can hire us for one service or combine them, for example a website with SEO, or a logo with brand guidelines and a presentation. Tell us what you need and we will explain how the services fit together, and which should come first.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
           {
-            "text": "Remotely, by phone and WhatsApp. Our team works from India, and we agree the scope, deliverables and progress updates with you in writing before work starts. If you would rather meet in person, in-person meetings are available through our partner in Al Khobar.",
-            "replacedAt": "2026-11-30T06:40:14.400Z",
-            "by": "content-homepage-v2",
-            "previous": {
-              "reviewStatus": "approved",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-              "approvedAt": "2026-11-24T07:05:59.493Z"
-            }
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -606,22 +627,9 @@
         "reviewedAt": null,
         "approvedBy": null,
         "approvedAt": null,
-        "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team.",
+        "reviewerNote": null,
         "sources": [],
-        "history": [
-          {
-            "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند، ونتفق معك كتابةً على نطاق العمل والمخرجات وتحديثات التقدم قبل البدء. وإذا فضّلت اللقاء حضوريًا، فاللقاءات الحضورية متاحة عبر شريكنا في الخبر.",
-            "replacedAt": "2026-11-30T17:58:38.977Z",
-            "by": "content-homepage-v3",
-            "previous": {
-              "reviewStatus": "draft",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": null,
-              "approvedAt": null
-            }
-          }
-        ]
+        "history": []
       }
     },
     "sections.4.heading": {
@@ -630,11 +638,11 @@
       "kind": "heading",
       "en": {
         "text": "Should I start with SEO or advertising?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -649,6 +657,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.493Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -687,11 +702,11 @@
       ],
       "en": {
         "text": "SEO works on being found in search over time, while Google Ads and Meta Ads put your business in front of people through paid campaigns. The right starting point depends on your goals. Tell us about your business and we will recommend where to begin.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -711,6 +726,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.493Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -745,11 +767,11 @@
       "kind": "heading",
       "en": {
         "text": "How much do your services cost?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -764,6 +786,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.493Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -802,11 +831,11 @@
       ],
       "en": {
         "text": "We do not publish fixed prices. Every project is different, so we review what you need and prepare a custom quote. You can request a custom quote or a free consultation through the contact form, or message us on WhatsApp. Tell us about your business.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -826,6 +855,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.493Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -1205,11 +1241,11 @@
       "kind": "text",
       "en": {
         "text": "Request a Custom Quote",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:31.247Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -1224,6 +1260,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.493Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:31.247Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -1379,9 +1422,9 @@
         "sources": [],
         "history": [
           {
-            "text": "Digital services only. Our team works completely remotely from India, with a Saudi-based representative in Al Khobar.",
-            "replacedAt": "2026-11-30T17:58:38.978Z",
-            "by": "content-homepage-v3 (retired)",
+            "text": "(earlier wording removed: in-person meeting claim)",
+            "replacedAt": "2026-12-10T18:00:59.717Z",
+            "by": "sa-round3-dedupe",
             "previous": {
               "reviewStatus": "draft",
               "reviewedBy": null,
@@ -1410,25 +1453,20 @@
       "kind": "list",
       "en": {
         "text": "Digital services only\nRemote team in India\nEnglish and Arabic",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:31.247Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
           {
-            "text": "Digital services only\nRemote team in India\nSaudi-based representative in Al Khobar",
-            "replacedAt": "2026-11-30T17:58:38.977Z",
-            "by": "content-homepage-v3",
-            "previous": {
-              "reviewStatus": "draft",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": null,
-              "approvedAt": null
-            }
+            "event": "approved",
+            "at": "2026-12-12T13:17:31.247Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -1450,14 +1488,22 @@
       "kind": "text",
       "en": {
         "text": "Request a Free Consultation",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:31.247Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:31.247Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "اطلب استشارة مجانية",
@@ -1477,14 +1523,22 @@
       "kind": "text",
       "en": {
         "text": "Message us on WhatsApp",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:31.247Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:31.247Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "راسلنا على واتساب",
@@ -1504,14 +1558,22 @@
       "kind": "heading",
       "en": {
         "text": "Four ways we help your business grow",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "أربع طرق نساعد بها نشاطك على النمو",
@@ -1531,14 +1593,22 @@
       "kind": "text",
       "en": {
         "text": "Choose one service or combine them.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "اختر خدمة واحدة أو اجمع بين عدة خدمات.",
@@ -1558,14 +1628,22 @@
       "kind": "heading",
       "en": {
         "text": "Website & Software Development",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تطوير المواقع والبرمجيات",
@@ -1585,14 +1663,22 @@
       "kind": "text",
       "en": {
         "text": "Website development and digital business systems that help companies establish and improve their online operations.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تطوير المواقع وأنظمة الأعمال الرقمية التي تساعد الشركات على بناء حضورها وعملياتها عبر الإنترنت وتحسينها.",
@@ -1612,14 +1698,22 @@
       "kind": "list",
       "en": {
         "text": "Business websites | Company websites that present your business online.\nLanding pages | Focused pages built around a single offer or campaign.\nE-commerce websites | Online stores for listing and selling products.\nCustom software | Software built around a specific business process.\nBasic business automation | Support with automating straightforward, repetitive business tasks.\nBasic CRM setup | Setup of a basic CRM to organise customer information.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "مواقع الشركات | مواقع تعرّف بنشاطك على الإنترنت.\nصفحات الهبوط | صفحات مركّزة تُبنى حول عرض واحد أو حملة واحدة.\nالمتاجر الإلكترونية | متاجر على الإنترنت لعرض المنتجات وبيعها.\nالبرمجيات المخصصة | برمجيات تُبنى حول عملية محددة في نشاطك.\nأتمتة الأعمال الأساسية | مساعدة في أتمتة المهام البسيطة المتكررة.\nإعداد نظام عملاء مبسّط | إعداد نظام مبسّط لتنظيم بيانات العملاء.",
@@ -1639,14 +1733,22 @@
       "kind": "list",
       "en": {
         "text": "All website and software services | /sa/en/website-software-development",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "جميع خدمات المواقع والبرمجيات | /sa/ar/website-software-development",
@@ -1666,14 +1768,22 @@
       "kind": "heading",
       "en": {
         "text": "SEO & Digital Growth",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "السيو والنمو الرقمي",
@@ -1693,14 +1803,22 @@
       "kind": "text",
       "en": {
         "text": "Helping Saudi businesses improve search visibility, organic discovery and digital presence.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "مساعدة الشركات السعودية على تحسين الظهور في البحث والوصول العضوي وحضورها الرقمي.",
@@ -1720,14 +1838,22 @@
       "kind": "list",
       "en": {
         "text": "SEO services | A structured approach to being found in search.\nTechnical SEO | Helping search engines crawl, index and read your site.\nOn-page SEO | Titles, headings and content organised around what each page offers.\nLocal SEO | Visibility in local search, where your business is eligible.\nAEO | Content structured so that answer engines can find and quote it.\nAI visibility | Helping AI assistants reach and understand your pages.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "خدمات السيو | نهج منظم لتسهل رؤيتك في نتائج البحث.\nالسيو التقني | مساعدة محركات البحث على زحف موقعك وأرشفته وقراءته.\nسيو الصفحات | عناوين ومحتوى منظم حول ما تقدمه كل صفحة.\nالسيو المحلي | ظهور في البحث المحلي حيث يكون نشاطك مؤهلًا لذلك.\nتحسين الإجابات (AEO) | محتوى منظم ليجده محرك الإجابات ويقتبس منه.\nالظهور في الذكاء الاصطناعي | مساعدة مساعدات الذكاء الاصطناعي على الوصول إلى صفحاتك وفهمها.",
@@ -1747,14 +1873,22 @@
       "kind": "list",
       "en": {
         "text": "All SEO and digital growth services | /sa/en/seo-digital-growth",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "جميع خدمات السيو والنمو الرقمي | /sa/ar/seo-digital-growth",
@@ -1774,14 +1908,22 @@
       "kind": "heading",
       "en": {
         "text": "Performance Marketing & Lead Generation",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "التسويق بالأداء وتوليد العملاء المحتملين",
@@ -1801,14 +1943,22 @@
       "kind": "text",
       "en": {
         "text": "Helping businesses attract relevant prospects and improve marketing performance.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "مساعدة الشركات على جذب عملاء مهتمين وتحسين أداء تسويقها.",
@@ -1828,14 +1978,22 @@
       "kind": "list",
       "en": {
         "text": "Google Ads | Campaigns on Google to reach people searching for what you offer.\nMeta Ads | Facebook and Instagram campaigns to reach your audience.\nB2B lead generation | Lead-generation support for businesses selling to other businesses.\nConversion tracking | Measurement set up to show which actions follow an ad click.\nGA4, GTM and Pixel setup | Google Analytics 4, Google Tag Manager and ad pixels set up for your site.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "إعلانات جوجل | حملات على جوجل للوصول إلى من يبحثون عمّا تقدمه.\nإعلانات ميتا | حملات على فيسبوك وإنستغرام للوصول إلى جمهورك.\nتوليد العملاء للشركات | دعم في جلب عملاء محتملين للأنشطة التي تبيع لأنشطة أخرى.\nتتبع التحويلات | قياس يبين الإجراءات التي تلي النقر على الإعلان.\nإعداد GA4 وGTM والبكسل | إعداد تحليلات جوجل 4 ومدير وسوم جوجل وبكسلات الإعلانات لموقعك.",
@@ -1855,14 +2013,22 @@
       "kind": "list",
       "en": {
         "text": "All performance marketing services | /sa/en/performance-marketing-lead-generation",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "جميع خدمات التسويق بالأداء | /sa/ar/performance-marketing-lead-generation",
@@ -1882,14 +2048,22 @@
       "kind": "heading",
       "en": {
         "text": "Creative & Branding Solutions",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "الحلول الإبداعية والهوية البصرية",
@@ -1909,14 +2083,22 @@
       "kind": "text",
       "en": {
         "text": "Digital design and branding solutions that help businesses present a consistent identity across digital channels.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تصميم رقمي وحلول هوية تساعد الشركات على تقديم هوية متسقة عبر القنوات الرقمية.",
@@ -1936,14 +2118,22 @@
       "kind": "list",
       "en": {
         "text": "Digital designing | Digital designs created as files for use on screens.\nLogo, brand identity and guidelines | A logo, the colours and typography that go with it, and a guide to using them.\nDigital brochures, catalogues and presentations | Brochures, catalogues and corporate presentations designed as digital files.\nRestaurant menu design — digital design only | Menu layouts designed as digital files.\nStatic 3D-style menu design | Still 3D-style visuals for menus. Not interactive 3D.\nQR code generation | QR codes that link to a menu URL or PDF that you host.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "التصميم الرقمي | تصاميم رقمية تُسلَّم كملفات للاستخدام على الشاشات.\nالشعار والهوية والدليل | شعار والألوان والخطوط المرافقة له ودليل لاستخدامها.\nالبروشورات والكتالوجات والعروض | بروشورات وكتالوجات وعروض تقديمية للشركات مصممة كملفات رقمية.\nتصميم قوائم المطاعم — رقمي فقط | تخطيطات قوائم تُسلَّم كملفات رقمية.\nقوائم بمظهر ثلاثي الأبعاد ثابت | صور ثابتة بمظهر ثلاثي الأبعاد للقوائم، وليست تفاعلية.\nإنشاء رموز QR | رموز QR تقود إلى رابط قائمتك أو ملف PDF تستضيفه أنت.",
@@ -1963,11 +2153,11 @@
       "kind": "list",
       "en": {
         "text": "All creative and branding services | /sa/en/creative-branding\nSFDA menu labelling guide | /sa/en/sfda-menu-labelling",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:40.364Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -1982,6 +2172,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:40.364Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -2052,9 +2249,9 @@
         "sources": [],
         "history": [
           {
-            "text": "Digital services only | Pride Hire provides digital services only in Saudi Arabia. We do not provide printing, physical products, hardware, installation or physical delivery.\nA remote team in India | Pride Hire is an Indian digital agency. Our team works completely remotely from India and serves businesses across Saudi Arabia.\nA Saudi-based representative in Al Khobar | We have a Saudi-based representative in Al Khobar. In-person meetings are available in Al Khobar only.",
-            "replacedAt": "2026-11-30T17:58:38.978Z",
-            "by": "content-homepage-v3 (retired)",
+            "text": "(earlier wording removed: in-person meeting claim)",
+            "replacedAt": "2026-12-10T17:47:15.287Z",
+            "by": "sa-round3-dedupe",
             "previous": {
               "reviewStatus": "draft",
               "reviewedBy": null,
@@ -2110,14 +2307,22 @@
       "kind": "heading",
       "en": {
         "text": "Frequently asked questions",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "الأسئلة الشائعة",
@@ -2137,14 +2342,22 @@
       "kind": "heading",
       "en": {
         "text": "Tell us what you need.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:59.810Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:59.810Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "أخبرنا بما تحتاجه.",
@@ -2164,14 +2377,22 @@
       "kind": "text",
       "en": {
         "text": "Digital agency for Saudi businesses",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:31.247Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:31.247Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "وكالة رقمية للشركات السعودية",
@@ -2191,14 +2412,22 @@
       "kind": "text",
       "en": {
         "text": "Websites & software\nSearch visibility\nBrand & design",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:31.247Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:31.247Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "المواقع والبرمجيات\nالظهور في البحث\nالهوية والتصميم",
@@ -2218,14 +2447,22 @@
       "kind": "text",
       "en": {
         "text": "What we do",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:35.668Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:35.668Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما نقدمه",
@@ -2245,14 +2482,22 @@
       "kind": "text",
       "en": {
         "text": "One team for the digital side of your business.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:35.668Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:35.668Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "فريق واحد للجانب الرقمي من نشاطك.",
@@ -2272,14 +2517,22 @@
       "kind": "text",
       "en": {
         "text": "Coordinating a web developer, an SEO specialist, an ad account and a designer separately takes time. Pride Hire covers all four from one remote team, so you can start with the one thing you need most and add the rest when it makes sense. Everything we deliver is digital.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:35.668Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:35.668Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تنسيق العمل بين مطور مواقع ومختص سيو وحساب إعلانات ومصمم، كلٌّ على حدة، يستغرق وقتًا. تغطي Pride Hire هذه الجوانب الأربعة من فريق واحد يعمل عن بُعد، فتبدأ بما تحتاجه أكثر وتضيف الباقي حين يناسبك. وكل ما نسلمه رقمي.",
@@ -2299,14 +2552,22 @@
       "kind": "text",
       "en": {
         "text": "You need a website, or the one you have does not explain what you do.\nPeople searching for what you offer cannot find you.\nYou want paid ads to reach the right people, and to see what happens after the click.\nYour logo, menus and presentations do not look like one business.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:35.668Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:35.668Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تحتاج إلى موقع، أو أن موقعك الحالي لا يشرح ما تقدمه.\nمن يبحثون عمّا تقدمه لا يجدونك.\nتريد أن تصل إعلاناتك المدفوعة إلى الأشخاص المناسبين، وأن ترى ما يحدث بعد النقرة.\nشعارك وقوائمك وعروضك التقديمية لا تبدو كأنها لنشاط واحد.",
@@ -2326,14 +2587,22 @@
       "kind": "text",
       "en": {
         "text": "Use cases",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:45.776Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:45.776Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "أمثلة على الاستخدام",
@@ -2353,14 +2622,22 @@
       "kind": "text",
       "en": {
         "text": "Where our services fit",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:45.776Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:45.776Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "أين تناسب خدماتنا نشاطك",
@@ -2380,14 +2657,22 @@
       "kind": "text",
       "en": {
         "text": "A few examples of how businesses can combine what we offer.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:45.776Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:45.776Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "أمثلة قليلة على كيف يمكن للشركات الجمع بين ما نقدمه.",
@@ -2407,14 +2692,22 @@
       "kind": "text",
       "en": {
         "text": "Restaurants and cafés | Digital menu design, QR codes that link to your menu, and a brand identity to match. | Restaurant menu design; Static 3D-style menus; QR code generation; Logo & identity\nProfessional firms | A clear website, visibility in local search, and presentation material that looks like it belongs with them. | Business websites; Local SEO; Brochures & presentations\nStartups and new businesses | A landing page, a logo with brand guidelines, and ads to reach your first customers. | Landing pages; Logo, identity & guidelines; Google Ads & Meta Ads\nGrowing companies | Search visibility, paid ads, conversion tracking and a basic CRM to keep customer details in one place. | SEO services; Google Ads; GA4, GTM & Pixel; Basic CRM setup",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:45.776Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:45.776Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "المطاعم والمقاهي | تصميم قوائم رقمية، ورموز QR تقود إلى قائمتك، وهوية بصرية تنسجم معها. | تصميم قوائم المطاعم؛ قوائم ثلاثية الأبعاد ثابتة؛ إنشاء رموز QR؛ الشعار والهوية\nالشركات المهنية | موقع واضح، وظهور في البحث المحلي، ومواد عرض تليق بها. | مواقع الشركات؛ السيو المحلي؛ البروشورات والعروض\nالشركات الناشئة والجديدة | صفحة هبوط، وشعار مع دليل هوية، وإعلانات للوصول إلى أول عملائك. | صفحات الهبوط؛ الشعار والهوية والدليل؛ إعلانات جوجل وميتا\nالشركات النامية | ظهور في البحث، وإعلانات مدفوعة، وتتبع للتحويلات، ونظام عملاء مبسّط يجمع بياناتهم في مكان واحد. | خدمات السيو؛ إعلانات جوجل؛ GA4 وGTM والبكسل؛ إعداد نظام عملاء مبسّط",
@@ -2434,14 +2727,22 @@
       "kind": "text",
       "en": {
         "text": "Why Pride Hire",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:50.517Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:50.517Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "لماذا Pride Hire",
@@ -2461,14 +2762,22 @@
       "kind": "text",
       "en": {
         "text": "A clear way of working.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:50.517Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:50.517Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "طريقة عمل واضحة.",
@@ -2488,14 +2797,22 @@
       "kind": "text",
       "en": {
         "text": "We keep the scope, the language and the reporting simple.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:50.517Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:50.517Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "نُبقي النطاق واللغة والتقارير بسيطة.",
@@ -2515,14 +2832,22 @@
       "kind": "text",
       "en": {
         "text": "One team, four services | Websites, search, ads and design are handled by one team, so nothing falls between suppliers.\nDigital services only | We deliver websites, campaigns and design files. We do not provide printing, hardware, installation or delivery.\nArabic and English | We build websites and pages in Arabic, English or both, laid out correctly for each language.\nScope agreed in writing | We agree the scope with you in writing before work starts, and report in plain language.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:50.517Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:50.517Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "فريق واحد، أربع خدمات | المواقع والبحث والإعلانات والتصميم يتولاها فريق واحد، فلا يضيع شيء بين الموردين.\nخدمات رقمية فقط | نسلّم مواقع وحملات وملفات تصميم، ولا نوفر الطباعة ولا الأجهزة ولا التركيب ولا التوصيل.\nالعربية والإنجليزية | نبني المواقع والصفحات بالعربية أو الإنجليزية أو بهما، بتخطيط صحيح لكل لغة.\nنطاق مكتوب ومتفق عليه | نتفق معك كتابةً على النطاق قبل بدء العمل، ونقدم تقاريرنا بلغة واضحة.",
@@ -2542,14 +2867,22 @@
       "kind": "text",
       "en": {
         "text": "Questions",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "أسئلة",
@@ -2569,14 +2902,22 @@
       "kind": "text",
       "en": {
         "text": "Answers to the questions we hear most. If yours is not here, send us a message.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:55.002Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:55.002Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "إجابات عن الأسئلة التي نتلقاها أكثر. وإن لم تجد سؤالك هنا، فراسلنا.",
@@ -2596,14 +2937,22 @@
       "kind": "text",
       "en": {
         "text": "Request a custom quote or a free consultation, or message us on WhatsApp.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
+        "approvedAt": "2026-12-12T13:17:59.810Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:17:59.810Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "اطلب عرض سعر مخصصًا أو استشارة مجانية، أو راسلنا على واتساب.",

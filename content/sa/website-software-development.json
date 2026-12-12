@@ -19,14 +19,22 @@
       "kind": "heading",
       "en": {
         "text": "Website & Software Development for Saudi Businesses",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تطوير المواقع والبرمجيات للشركات في السعودية",
@@ -46,11 +54,11 @@
       "kind": "text",
       "en": {
         "text": "Website development for Saudi businesses: corporate and industrial websites, online stores, landing pages and business automation, in English or Arabic.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -65,6 +73,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -99,14 +114,22 @@
       "kind": "heading",
       "en": {
         "text": "Website and software development for businesses in Saudi Arabia",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تطوير المواقع والبرمجيات للشركات في المملكة العربية السعودية",
@@ -126,14 +149,22 @@
       "kind": "answer",
       "en": {
         "text": "Pride Hire builds corporate websites, industrial websites, online stores, landing pages and business automation for companies in Saudi Arabia, in English or Arabic. We work remotely from India and agree the scope with you in writing before work starts.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تبني Pride Hire مواقع الشركات والمواقع الصناعية والمتاجر الإلكترونية وصفحات الهبوط وأتمتة الأعمال للشركات في السعودية، بالعربية أو الإنجليزية. نعمل عن بُعد من الهند، ونتفق معك كتابةً على نطاق العمل قبل البدء.",
@@ -153,14 +184,22 @@
       "kind": "heading",
       "en": {
         "text": "Which website and software services do you offer?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما خدمات المواقع والبرمجيات التي تقدمونها؟",
@@ -184,14 +223,22 @@
       ],
       "en": {
         "text": "We offer five services: [corporate websites](/sa/en/web-development), [industrial websites](/sa/en/industrial-websites), [online stores](/sa/en/ecommerce-websites), [landing pages](/sa/en/landing-pages) and [business automation](/sa/en/business-automation). Each has its own page, so you can read only the part that fits your business. Each page explains what is included and what we need from you.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "نقدم خمس خدمات: [مواقع الشركات](/sa/ar/web-development) و[المواقع الصناعية](/sa/ar/industrial-websites) و[المتاجر الإلكترونية](/sa/ar/ecommerce-websites) و[صفحات الهبوط](/sa/ar/landing-pages) و[أتمتة الأعمال](/sa/ar/business-automation). لكل خدمة صفحة خاصة، لتقرأ ما يناسب نشاطك فقط. تشرح كل صفحة ما تشمله الخدمة وما نحتاجه منك.",
@@ -211,14 +258,22 @@
       "kind": "heading",
       "en": {
         "text": "Can the website be in Arabic, English or both?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "هل يمكن أن يكون الموقع بالعربية أو الإنجليزية أو بهما معًا؟",
@@ -242,11 +297,11 @@
       ],
       "en": {
         "text": "Yes. We build websites in English, in Arabic, or in both languages with a language switch. Arabic pages are laid out right to left, with Arabic headings and page titles, so they read naturally for Saudi visitors. Tell us which languages you need and we agree it with you in the scope.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -261,6 +316,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -295,14 +357,22 @@
       "kind": "heading",
       "en": {
         "text": "How do I choose between a website, a landing page and a store?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف أختار بين الموقع وصفحة الهبوط والمتجر؟",
@@ -326,14 +396,22 @@
       ],
       "en": {
         "text": "Choose a company website to present your business, a landing page to bring enquiries from one campaign, and an online store to sell products directly. Many businesses start with one and add the others later. We can help you decide when we talk.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "اختر موقع الشركة لتعريف الناس بنشاطك، وصفحة الهبوط لجلب الاستفسارات من حملة واحدة، والمتجر الإلكتروني لبيع المنتجات مباشرة. كثير من الشركات تبدأ بواحد ثم تضيف الباقي لاحقًا، ونساعدك على القرار عند التواصل.",
@@ -353,14 +431,22 @@
       "kind": "heading",
       "en": {
         "text": "Will my website be found on Google?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "هل سيظهر موقعي في نتائج جوجل؟",
@@ -384,14 +470,22 @@
       ],
       "en": {
         "text": "We build the technical basics that help search engines read your site, such as clean structure, fast pages and correct language tags. No one can promise a ranking, because it depends on competition. Our [SEO services](/sa/en/seo-digital-growth) cover the rest. We explain each step in plain language.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "نهيئ الأساسيات التقنية التي تساعد محركات البحث على قراءة موقعك، مثل البنية الواضحة وسرعة الصفحات ووسوم اللغة الصحيحة. لا أحد يستطيع الوعد بترتيب معين لأنه يعتمد على المنافسة. وتغطي [خدمات السيو](/sa/ar/seo-digital-growth) بقية الجوانب. ونشرح كل خطوة بلغة واضحة.",
@@ -411,14 +505,22 @@
       "kind": "heading",
       "en": {
         "text": "Who needs website and software development?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "من يحتاج إلى تطوير المواقع والبرمجيات؟",
@@ -442,14 +544,22 @@
       ],
       "en": {
         "text": "Any business that wants customers to understand what it does online: a company without a website, one whose site is out of date, a business that wants to sell products online, or one that wants to automate a repetitive task. You do not need technical knowledge to start.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كل نشاط يريد أن يفهم عملاؤه ما يقدمه على الإنترنت: شركة بلا موقع، أو موقعها قديم، أو نشاط يريد بيع منتجاته عبر الإنترنت، أو من يريد أتمتة مهمة متكررة. لا تحتاج إلى معرفة تقنية لتبدأ.",
@@ -469,14 +579,22 @@
       "kind": "text",
       "en": {
         "text": "Get your free website audit",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "احصل على تدقيق مجاني لموقعك",
@@ -496,14 +614,22 @@
       "kind": "text",
       "en": {
         "text": "Want customers to find the site? See [SEO and digital growth](/sa/en/seo-digital-growth).",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تريد أن يجدك العملاء؟ تعرّف على [السيو والنمو الرقمي](/sa/ar/seo-digital-growth).",
@@ -523,14 +649,22 @@
       "kind": "text",
       "en": {
         "text": "Website & software development",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تطوير المواقع والبرمجيات",
@@ -550,14 +684,22 @@
       "kind": "heading",
       "en": {
         "text": "What do I receive?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ماذا أتسلم؟",
@@ -581,14 +723,22 @@
       ],
       "en": {
         "text": "You receive the finished digital work for the service you chose, such as a website, a store or a landing page, together with a written scope that lists what is included. We deliver digital work only: no hardware, printing or installation is part of any service.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تتسلم العمل الرقمي المنجز للخدمة التي اخترتها، مثل موقع أو متجر أو صفحة هبوط، مع نطاق مكتوب يبين ما هو مشمول. نسلم أعمالًا رقمية فقط، ولا تشمل أي خدمة أجهزة أو طباعة أو تركيبًا.",
@@ -608,14 +758,22 @@
       "kind": "heading",
       "en": {
         "text": "What information do you need from me?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما المعلومات التي تحتاجونها مني؟",
@@ -639,14 +797,22 @@
       ],
       "en": {
         "text": "Tell us what your business does, who your customers are and what you want the website or system to achieve. If you have a logo, text, photos or an existing website, send them. If you do not, say so and we will explain what is needed.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "أخبرنا بما يقدمه نشاطك ومن هم عملاؤك وما الذي تريد أن يحققه الموقع أو النظام. وإذا كان لديك شعار أو نصوص أو صور أو موقع قائم فأرسلها، وإن لم يكن فأخبرنا وسنوضح المطلوب.",
@@ -666,14 +832,22 @@
       "kind": "heading",
       "en": {
         "text": "How do we work together?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف نعمل معًا؟",
@@ -697,11 +871,11 @@
       ],
       "en": {
         "text": "You contact us through the form or on WhatsApp. We reply with the next step and agree the scope with you in writing before any work begins. The work is delivered remotely by our team in India. Tell us what your business does and what you want the website or system to achieve.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -716,6 +890,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -750,14 +931,22 @@
       "kind": "heading",
       "en": {
         "text": "How do I get started?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف أبدأ؟",
@@ -781,14 +970,22 @@
       ],
       "en": {
         "text": "Request a [free website audit](/sa/en/free-audit) or [send us a message](/sa/en/contact) with a few lines about your business. We reply with the next step and agree the scope with you in writing before any work begins. Tell us a little about your business, your customers and what you want to achieve.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:46.454Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:46.454Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit) أو [راسلنا](/sa/ar/contact) بسطور قليلة عن نشاطك. سنرد عليك بالخطوة التالية، ونتفق معك كتابةً على نطاق العمل قبل أي بدء. أخبرنا قليلًا عن نشاطك وعملائك وما تريد تحقيقه.",

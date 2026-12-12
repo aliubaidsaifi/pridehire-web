@@ -256,7 +256,7 @@ main:focus{outline:none}
   .svc-h1 { font-size: clamp(1.875rem, 3.3vw, 2.875rem); line-height: var(--lh-h1); letter-spacing: var(--ls-h1); font-weight: var(--fw-bold); }
   .svc-h1-sm { font-size: clamp(1.75rem, 2.9vw, 2.5rem); }
   .svc-h1 .line { display: block; }
-  @media (min-width: 1024px) { .svc-h1 .line { white-space: nowrap; } }
+  @media (min-width: 1024px) { .svc-h1 .line { white-space: nowrap; } .svc-h1.wrap .line { white-space: normal; } } /* .wrap: long headings (the Saudi homes) may break inside a line */
   .svc-h1 .accent { color: rgb(var(--accent-heading)); } /* large text on #FAF7F2: 3.4:1 */
   @keyframes svc-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -6px; } }
   .svc-float { animation: svc-float 4s ease-in-out infinite; }

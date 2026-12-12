@@ -29,7 +29,7 @@ for (const f of fs.readdirSync(dir).filter((x) => /\.mdx?$/.test(x))) {
   ok(`${slug}: published (draft: false)`, data.draft === false);
   ok(`${slug}: no [CONFIRM] marker left in a published post`, !(body + JSON.stringify(faq)).includes('[CONFIRM]'));
   ok(`${slug}: 900-1400 words (${total})`, total >= 900 && total <= 1400, total);
-  const first = body.split(/\n\n/)[0]; const short = first.replace(/^\*\*Short answer:\*\*\s*/, '');
+  const first = body.replace(/\r\n/g, "\n").split(/\n\n/)[0]; const short = first.replace(/^\*\*Short answer:\*\*\s*/, '');
   ok(`${slug}: starts with a Short answer of 40-60 words (${words(short)})`, /^\*\*Short answer:\*\*/.test(first) && words(short) >= 40 && words(short) <= 60, words(short));
   ok(`${slug}: 3 FAQ items with answers`, faq.length === 3 && faq.every((x) => x.q && x.a));
   ok(`${slug}: at least 4 H2 sections`, (body.match(/^## /gm) || []).length >= 4);

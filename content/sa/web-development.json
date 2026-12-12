@@ -19,12 +19,12 @@
       "kind": "heading",
       "maxChars": 60,
       "en": {
-        "text": "Website Development in Saudi Arabia",
-        "reviewStatus": "draft",
+        "text": "Business Websites in Saudi Arabia",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:44.301Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -39,11 +39,30 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.847Z"
             }
+          },
+          {
+            "text": "Website Development in Saudi Arabia",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:44.301Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
       "ar": {
-        "text": "تطوير المواقع الإلكترونية في المملكة العربية السعودية",
+        "text": "مواقع الشركات في المملكة العربية السعودية",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -63,6 +82,18 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "text": "تطوير المواقع الإلكترونية في المملكة العربية السعودية",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
           }
         ]
       }
@@ -73,12 +104,12 @@
       "kind": "text",
       "maxChars": 160,
       "en": {
-        "text": "Website development for businesses in Saudi Arabia: business websites, landing pages and online stores, built in English or Arabic.",
-        "reviewStatus": "draft",
+        "text": "Business websites for companies in Saudi Arabia: clear pages, built mobile-first in English or Arabic. Landing pages and online stores have their own pages.",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:44.301Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -105,11 +136,30 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "text": "Website development for businesses in Saudi Arabia: business websites, landing pages and online stores, built in English or Arabic.",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:44.301Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
       "ar": {
-        "text": "تطوير المواقع للشركات في السعودية: مواقع شركات وصفحات هبوط ومتاجر إلكترونية، بالعربية أو الإنجليزية.",
+        "text": "مواقع الشركات في السعودية: صفحات واضحة تُبنى للجوال أولًا بالعربية أو الإنجليزية. ولصفحات الهبوط والمتاجر الإلكترونية صفحات خاصة بها.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -141,6 +191,18 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "text": "تطوير المواقع للشركات في السعودية: مواقع شركات وصفحات هبوط ومتاجر إلكترونية، بالعربية أو الإنجليزية.",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
           }
         ]
       }
@@ -150,12 +212,12 @@
       "required": true,
       "kind": "heading",
       "en": {
-        "text": "Website development for businesses in Saudi Arabia",
-        "reviewStatus": "draft",
+        "text": "Business websites for companies in Saudi Arabia",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:44.301Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -170,11 +232,30 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.848Z"
             }
+          },
+          {
+            "text": "Website development for businesses in Saudi Arabia",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:44.301Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
       "ar": {
-        "text": "تطوير المواقع الإلكترونية للشركات في المملكة العربية السعودية",
+        "text": "مواقع الشركات للأعمال في المملكة العربية السعودية",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -194,6 +275,18 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "text": "تطوير المواقع الإلكترونية للشركات في المملكة العربية السعودية",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
           }
         ]
       }
@@ -203,27 +296,15 @@
       "required": true,
       "kind": "answer",
       "en": {
-        "text": "Pride Hire designs and builds websites for businesses in Saudi Arabia: company sites, landing pages and online stores, in English or Arabic. We work remotely from India and agree the scope with you in writing before work starts. Tell us what your business does and who your customers are.",
-        "reviewStatus": "draft",
+        "text": "Pride Hire designs and builds business websites for companies in Saudi Arabia, in English or Arabic: your services, your story and a clear way for customers to contact you. We work remotely from India and agree the scope with you in writing before work starts. Landing pages, online stores and industrial sites have their own pages.",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:44.301Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
-          {
-            "text": "Pride Hire designs and builds websites for businesses in Al Khobar, Dammam and Dhahran: company sites, landing pages and online stores, in English or Arabic. We work remotely from India, with in-person meetings available through our partner in Al Khobar. We agree the scope with you in writing before work starts.",
-            "replacedAt": "2026-11-30T17:00:15.816Z",
-            "by": "content-remove-inperson",
-            "previous": {
-              "reviewStatus": "approved",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-              "approvedAt": "2026-11-24T07:05:59.848Z"
-            }
-          },
           {
             "text": "Pride Hire designs and builds websites for businesses in Al Khobar, Dammam and Dhahran: company sites, landing pages and online stores, in English or Arabic. We work remotely from India and agree the scope with you in writing before work starts. Tell us what your business does and who your customers are.",
             "replacedAt": "2026-11-30T19:09:48.522Z",
@@ -235,23 +316,11 @@
               "approvedBy": null,
               "approvedAt": null
             }
-          }
-        ]
-      },
-      "ar": {
-        "text": "تصمم Pride Hire وتبني مواقع إلكترونية للشركات في المملكة العربية السعودية: مواقع شركات وصفحات هبوط ومتاجر إلكترونية، بالعربية أو الإنجليزية. نعمل عن بُعد من الهند ونتفق معك كتابةً على نطاق العمل قبل البدء. أخبرنا بما يقدمه نشاطك ومن هم عملاؤك.",
-        "reviewStatus": "draft",
-        "reviewedBy": null,
-        "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
-        "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team.",
-        "sources": [],
-        "history": [
+          },
           {
-            "text": "تصمم Pride Hire وتبني مواقع إلكترونية للشركات في الخبر والدمام والظهران: مواقع شركات وصفحات هبوط ومتاجر إلكترونية، بالعربية أو الإنجليزية. نعمل عن بُعد من الهند، ويمكن ترتيب اللقاءات الحضورية عبر شريكنا في الخبر. ونتفق معك كتابةً على نطاق العمل قبل البدء.",
-            "replacedAt": "2026-11-30T17:00:15.816Z",
-            "by": "content-remove-inperson",
+            "text": "Pride Hire designs and builds websites for businesses in Saudi Arabia: company sites, landing pages and online stores, in English or Arabic. We work remotely from India and agree the scope with you in writing before work starts. Tell us what your business does and who your customers are.",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
             "previous": {
               "reviewStatus": "draft",
               "reviewedBy": null,
@@ -261,9 +330,40 @@
             }
           },
           {
+            "event": "approved",
+            "at": "2026-12-12T13:16:44.301Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "تصمم Pride Hire وتبني مواقع الشركات للأعمال في المملكة العربية السعودية، بالعربية أو الإنجليزية: خدماتك وقصتك وطريقة واضحة ليتواصل معك العملاء. نعمل عن بُعد من الهند ونتفق معك كتابةً على نطاق العمل قبل البدء. ولصفحات الهبوط والمتاجر الإلكترونية والمواقع الصناعية صفحات خاصة بها.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
             "text": "تصمم Pride Hire وتبني مواقع إلكترونية للشركات في الخبر والدمام والظهران: مواقع شركات وصفحات هبوط ومتاجر إلكترونية، بالعربية أو الإنجليزية. نعمل عن بُعد من الهند ونتفق معك كتابةً على نطاق العمل قبل البدء. أخبرنا بما يقدمه نشاطك ومن هم عملاؤك.",
             "replacedAt": "2026-11-30T19:09:48.523Z",
             "by": "content-rescope-national",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          },
+          {
+            "text": "تصمم Pride Hire وتبني مواقع إلكترونية للشركات في المملكة العربية السعودية: مواقع شركات وصفحات هبوط ومتاجر إلكترونية، بالعربية أو الإنجليزية. نعمل عن بُعد من الهند ونتفق معك كتابةً على نطاق العمل قبل البدء. أخبرنا بما يقدمه نشاطك ومن هم عملاؤك.",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
             "previous": {
               "reviewStatus": "draft",
               "reviewedBy": null,
@@ -280,18 +380,38 @@
       "required": true,
       "kind": "heading",
       "en": {
-        "text": "What does website development include?",
+        "text": "What does a business website include?",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.848Z",
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:44.301Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "What does website development include?",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.848Z"
+            }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:44.301Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
-        "text": "ماذا يشمل تطوير المواقع الإلكترونية؟",
+        "text": "ماذا يشمل موقع الشركة؟",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -299,7 +419,20 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "ماذا يشمل تطوير المواقع الإلكترونية؟",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.1.answer": {
@@ -311,18 +444,38 @@
         60
       ],
       "en": {
-        "text": "We design and build company websites, landing pages and online stores. Every site is built mobile-first and for fast loading, and structured so that search engines can read it clearly. We agree the pages, features and content with you at the start, so you know what is being built before work begins.",
+        "text": "We design and build the pages a company needs: services, about, contact and any others you agree with us. Every site is built mobile-first and for fast loading, and structured so that search engines can read it clearly. We agree the pages, features and content with you at the start, so you know what is being built before work begins.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.848Z",
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:44.301Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "We design and build company websites, landing pages and online stores. Every site is built mobile-first and for fast loading, and structured so that search engines can read it clearly. We agree the pages, features and content with you at the start, so you know what is being built before work begins.",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.848Z"
+            }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:44.301Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
-        "text": "نصمم وننفذ مواقع الشركات وصفحات الهبوط والمتاجر الإلكترونية. ويُبنى كل موقع للجوال أولًا وبسرعة تحميل عالية، ومهيّأ بحيث تقرأه محركات البحث بوضوح. ونتفق معك في البداية على الصفحات والمزايا والمحتوى، لتعرف ما سيُبنى قبل بدء العمل.",
+        "text": "نصمم وننفذ الصفحات التي تحتاجها الشركة: الخدمات ونبذة عنا والتواصل وأي صفحات أخرى نتفق عليها معك. ويُبنى كل موقع للجوال أولًا وبسرعة تحميل عالية، ومهيّأ بحيث تقرأه محركات البحث بوضوح. ونتفق معك في البداية على الصفحات والمزايا والمحتوى، لتعرف ما سيُبنى قبل بدء العمل.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -330,7 +483,20 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "نصمم وننفذ مواقع الشركات وصفحات الهبوط والمتاجر الإلكترونية. ويُبنى كل موقع للجوال أولًا وبسرعة تحميل عالية، ومهيّأ بحيث تقرأه محركات البحث بوضوح. ونتفق معك في البداية على الصفحات والمزايا والمحتوى، لتعرف ما سيُبنى قبل بدء العمل.",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.2.heading": {
@@ -544,26 +710,14 @@
       ],
       "en": {
         "text": "Remotely, by phone and WhatsApp. Our team works from India. Because the work is delivered online, it makes no difference to how we work wherever you are in Saudi Arabia. We agree the scope and the deliverables with you in writing before work starts.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:44.301Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
-          {
-            "text": "Remotely, by phone and WhatsApp. Our team works from India. If you would rather meet in person, in-person meetings are available through our partner in Al Khobar. Because the work is delivered online, it makes no difference to how we work whether you are in Al Khobar, Dammam, Dhahran or elsewhere in the Eastern Province.",
-            "replacedAt": "2026-11-30T17:00:15.815Z",
-            "by": "content-remove-inperson",
-            "previous": {
-              "reviewStatus": "approved",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-              "approvedAt": "2026-11-24T07:05:59.848Z"
-            }
-          },
           {
             "text": "Remotely, by phone and WhatsApp. Our team works from India. Because the work is delivered online, it makes no difference to how we work whether you are in Al Khobar, Dammam, Dhahran or elsewhere in the Eastern Province. We agree the scope and the deliverables with you in writing before work starts.",
             "replacedAt": "2026-11-30T19:09:48.523Z",
@@ -575,6 +729,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:44.301Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -585,21 +746,9 @@
         "reviewedAt": null,
         "approvedBy": null,
         "approvedAt": null,
-        "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team.",
+        "reviewerNote": null,
         "sources": [],
         "history": [
-          {
-            "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. وإذا فضّلت اللقاء حضوريًا، فاللقاءات الحضورية متاحة عبر شريكنا في الخبر. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا سواء كنت في الخبر أو الدمام أو الظهران أو في أي مكان آخر من المنطقة الشرقية.",
-            "replacedAt": "2026-11-30T17:00:15.815Z",
-            "by": "content-remove-inperson",
-            "previous": {
-              "reviewStatus": "draft",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": null,
-              "approvedAt": null
-            }
-          },
           {
             "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا سواء كنت في الخبر أو الدمام أو الظهران أو في أي مكان آخر من المنطقة الشرقية. ونتفق معك كتابةً على النطاق والمخرجات قبل بدء العمل.",
             "replacedAt": "2026-11-30T19:09:48.523Z",
@@ -770,11 +919,11 @@
       "kind": "text",
       "en": {
         "text": "Need a logo or brand identity as well? See [graphic design for businesses in Saudi Arabia](/sa/en/graphic-design).",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:44.301Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -794,6 +943,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.848Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:44.301Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -827,18 +983,38 @@
       "required": false,
       "kind": "text",
       "en": {
-        "text": "Website development",
+        "text": "Business websites",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-        "approvedAt": "2026-11-24T07:05:59.848Z",
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:44.301Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Website development",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "approved",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
+              "approvedAt": "2026-11-24T07:05:59.848Z"
+            }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:44.301Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
-        "text": "تطوير المواقع الإلكترونية",
+        "text": "مواقع الشركات",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -846,7 +1022,20 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "تطوير المواقع الإلكترونية",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     }
   }

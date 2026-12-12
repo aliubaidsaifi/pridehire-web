@@ -19,14 +19,22 @@
       "kind": "heading",
       "en": {
         "text": "QR Menus for Restaurants and Cafes in Saudi Arabia",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "قوائم QR للمطاعم والمقاهي في السعودية",
@@ -46,14 +54,22 @@
       "kind": "text",
       "en": {
         "text": "QR menus for restaurants and cafes in Saudi Arabia: a clear mobile menu, a QR code that opens it, in English, Arabic or both, delivered digitally.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "قوائم QR للمطاعم والمقاهي في السعودية: قائمة واضحة على الجوال ورمز QR يفتحها، بالعربية أو الإنجليزية أو بهما، وتُسلَّم رقميًا.",
@@ -73,14 +89,22 @@
       "kind": "heading",
       "en": {
         "text": "QR menus for restaurants and cafes in Saudi Arabia",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "قوائم QR للمطاعم والمقاهي في المملكة العربية السعودية",
@@ -100,14 +124,22 @@
       "kind": "answer",
       "en": {
         "text": "A QR menu lets guests scan a code with their phone and read your menu on screen. We design the menu page and the QR code for restaurants and cafes in Saudi Arabia, in English, Arabic or both. We deliver digital files only, with no printing or hardware.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تتيح قائمة QR للضيف أن يمسح رمزًا بهاتفه ويقرأ قائمتك على الشاشة. نصمم صفحة القائمة ورمز QR للمطاعم والمقاهي في السعودية، بالعربية أو الإنجليزية أو بهما. نسلم ملفات رقمية فقط، دون طباعة أو أجهزة.",
@@ -127,14 +159,22 @@
       "kind": "heading",
       "en": {
         "text": "What is a QR menu?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما قائمة QR؟",
@@ -158,14 +198,22 @@
       ],
       "en": {
         "text": "It is a menu page on the web that opens when a guest scans a QR code with their phone camera. It replaces or supports the printed menu, and it can be easier to read and to keep up to date.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "هي صفحة قائمة على الإنترنت تُفتح حين يمسح الضيف رمز QR بكاميرا هاتفه. وهي تحل محل القائمة المطبوعة أو تدعمها، وقد تكون أسهل في القراءة وفي التحديث.",
@@ -185,14 +233,22 @@
       "kind": "heading",
       "en": {
         "text": "What do I receive?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ماذا أتسلم؟",
@@ -216,14 +272,22 @@
       ],
       "en": {
         "text": "A designed mobile menu page with your dishes and categories, and the QR code as an image file. We agree the exact deliverables in writing first. We do not supply printed cards, stands, screens, installation or delivery. You approve the design before the menu goes live.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "صفحة قائمة مصممة للجوال بأطباقك وأقسامك، ورمز QR كملف صورة. نتفق معك كتابةً على المخرجات أولًا. لا نوفر بطاقات مطبوعة ولا حوامل ولا شاشات ولا تركيبًا ولا توصيلًا. وتوافق على التصميم قبل نشر القائمة.",
@@ -243,14 +307,22 @@
       "kind": "heading",
       "en": {
         "text": "Can the menu be in Arabic and English?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "هل يمكن أن تكون القائمة بالعربية والإنجليزية؟",
@@ -274,14 +346,22 @@
       ],
       "en": {
         "text": "Yes. Guests in Saudi Arabia read menus in both languages, so we can design the menu in Arabic, English or both with a language switch. Arabic menus are laid out right to left. Guests can switch between the languages at any time on the same menu.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "نعم. يقرأ الضيوف في السعودية القوائم باللغتين، لذلك نصمم القائمة بالعربية أو الإنجليزية أو بهما مع زر للتبديل. وتُصمَّم القوائم العربية من اليمين إلى اليسار. ويستطيع الضيف التبديل بين اللغتين في أي وقت على صفحة القائمة نفسها.",
@@ -301,14 +381,22 @@
       "kind": "heading",
       "en": {
         "text": "Are there rules about what a menu must show?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "هل هناك قواعد لما يجب أن تعرضه القائمة؟",
@@ -332,14 +420,22 @@
       ],
       "en": {
         "text": "Yes, Saudi food authorities publish menu labelling requirements. We do not give compliance advice. Our sourced guide explains what SFDA documents say: see the [SFDA menu labelling guide](/sa/en/sfda-menu-labelling). Please check the requirements that apply to your menu with the authority before it goes live.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "نعم، تنشر الجهات الغذائية في السعودية متطلبات لبيانات القوائم. نحن لا نقدم استشارات امتثال. يشرح دليلنا الموثق ما تقوله وثائق الهيئة: راجع [دليل بيانات قوائم الطعام](/sa/ar/sfda-menu-labelling). يرجى التحقق من المتطلبات التي تنطبق على قائمتك لدى الجهة المختصة قبل نشرها.",
@@ -359,14 +455,22 @@
       "kind": "heading",
       "en": {
         "text": "Who needs a QR menu?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "من يحتاج إلى قائمة QR؟",
@@ -390,14 +494,22 @@
       ],
       "en": {
         "text": "Restaurants, cafés and food businesses that want guests to read the menu on their phones, change dishes or prices without reprinting, or show the menu in Arabic and English. It also suits a business that wants one menu link to share on social media and on its website.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "المطاعم والمقاهي وأنشطة الأغذية التي تريد أن يقرأ الضيوف القائمة على هواتفهم، أو تغيير الأطباق والأسعار دون إعادة طباعة، أو عرض القائمة بالعربية والإنجليزية. وتناسب كذلك من يريد رابط قائمة واحدًا لوسائل التواصل.",
@@ -417,14 +529,22 @@
       "kind": "text",
       "en": {
         "text": "Get your free website audit",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "احصل على تدقيق مجاني لموقعك",
@@ -443,15 +563,23 @@
       "required": false,
       "kind": "text",
       "en": {
-        "text": "Want the menu designed as well as digital? See [restaurant menu design](/sa/en/restaurant-menu-design).",
-        "reviewStatus": "draft",
+        "text": "Want the menu designed as well as digital? See [restaurant menu design](/sa/en/restaurant-digital-menu).",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تريد القائمة مصممة وليست رقمية فقط؟ تعرّف على [تصميم قوائم المطاعم](/sa/ar/restaurant-digital-menu).",
@@ -471,14 +599,22 @@
       "kind": "text",
       "en": {
         "text": "QR menus",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "قوائم QR",
@@ -498,14 +634,22 @@
       "kind": "heading",
       "en": {
         "text": "What do I receive?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ماذا أتسلم؟",
@@ -529,14 +673,22 @@
       ],
       "en": {
         "text": "A designed mobile menu page with your categories and dishes, and the QR code as an image file, as agreed in writing. We deliver digital files only. We do not supply printed cards, stands, screens, installation or delivery. You can also share the menu link, not only the code.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "صفحة قائمة مصممة للجوال بأقسامك وأطباقك، ورمز QR كملف صورة، بحسب ما اتفقنا عليه كتابةً. نسلم ملفات رقمية فقط. لا نوفر بطاقات مطبوعة ولا حوامل ولا شاشات ولا تركيبًا ولا توصيلًا.",
@@ -556,14 +708,22 @@
       "kind": "heading",
       "en": {
         "text": "What information do you need from me?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما المعلومات التي تحتاجونها مني؟",
@@ -587,14 +747,22 @@
       ],
       "en": {
         "text": "Your menu with dish names, descriptions and prices, your logo and brand colours, any food photos you want shown, and the languages needed. Tell us how often the menu changes, so we can agree in writing how updates will be handled.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "قائمتك بأسماء الأطباق وأوصافها وأسعارها، والشعار وألوان علامتك، وأي صور طعام تريد عرضها، واللغات المطلوبة. أخبرنا كم مرة تتغير القائمة، لنتفق كتابةً على كيفية التعامل مع التحديثات.",
@@ -614,14 +782,22 @@
       "kind": "heading",
       "en": {
         "text": "How do we work together?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف نعمل معًا؟",
@@ -645,14 +821,22 @@
       ],
       "en": {
         "text": "Send us your menu through the contact form or on WhatsApp. We reply with the next step and agree the scope with you in writing before work starts. We design the menu page remotely, you approve it, and then we provide the QR code.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "أرسل لنا قائمتك عبر نموذج التواصل أو واتساب. نرد بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء العمل. نصمم صفحة القائمة عن بُعد وتوافق عليها، ثم نقدم لك رمز QR.",
@@ -672,14 +856,22 @@
       "kind": "heading",
       "en": {
         "text": "How do I start?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف أبدأ؟",
@@ -702,15 +894,23 @@
         60
       ],
       "en": {
-        "text": "Send us your menu and a few details through the [contact page](/sa/en/contact), or see our wider [restaurant menu design](/sa/en/restaurant-menu-design) service and [creative and branding solutions](/sa/en/creative-branding). We reply with the next step and agree the scope with you in writing before any work begins.",
-        "reviewStatus": "draft",
+        "text": "Send us your menu and a few details through the [contact page](/sa/en/contact), or see our wider [restaurant menu design](/sa/en/restaurant-digital-menu) service and [creative and branding solutions](/sa/en/creative-branding). We reply with the next step and agree the scope with you in writing before any work begins.",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:34.119Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:34.119Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "أرسل لنا قائمتك وبعض التفاصيل عبر [صفحة التواصل](/sa/ar/contact)، أو تعرّف على خدمة [تصميم قوائم المطاعم](/sa/ar/restaurant-digital-menu) و[الحلول الإبداعية والهوية](/sa/ar/creative-branding). سنرد عليك بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي عمل.",

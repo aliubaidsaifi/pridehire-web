@@ -5,7 +5,7 @@ import HomeLeadCta from '@/components/HomeLeadCta';
 import SubNav from '@/components/service/SubNav';
 import MobileBar from '@/components/service/MobileBar';
 import { proofShot, RichHero, OverviewHero, Marquee, Build, Perform, Timeline, Compare, Cost, Integrations, Proof, Questions, Areas, Guides, CardGrid, HubCards, Industries } from '@/components/service/Sections';
-import { WebPageSchema, ServiceSchema, BreadcrumbSchema } from '@/components/Schema';
+import { WebPageSchema, ServiceSchema, SaServiceSchema, BreadcrumbSchema } from '@/components/Schema';
 import { SITE } from '@/lib/site';
 import { waLink, pricingReady, contactFor } from '@/lib/markets';
 import { getAllPosts } from '@/lib/blog';
@@ -26,18 +26,20 @@ const L_EN = {
   barWa: 'WhatsApp', barCall: 'Call',
 };
 
-export default function ServicePage({ page, market = 'global', labels = {}, homeHref = '/', servicesHref = '/services', ctaHref = '/free-audit', whatsappHref }) {
+// Saudi pages (lib/sa-services.js) pass: `lang` (en | ar), `crumbs` (Home > hub > page), `subs` (hub children), `services` (lead-form service names), `leadCta` ({cta, form}, the closing panel's own
+// copy), and `pricing` (a ready element, English only until the Arabic copy is reviewed; null = none). India passes none of them and behaves exactly as before.
+export default function ServicePage({ page, market = 'global', labels = {}, homeHref = '/', servicesHref = '/services', ctaHref = '/free-audit', whatsappHref, lang = 'en', crumbs: crumbsProp, subs: subsProp, services, leadCta, pricing }) {
   const L = { ...L_EN, ...labels };
   const R = page.rich || {};
   const isOverview = page.kind === 'overview';
   const wa = whatsappHref || waLink(market);
   const contact = contactFor(market);
-  const hub = page.kind === 'sub' ? S.BY_PATH[page.hub] : null;
-  const subs = S.subsOf(page);
-  const crumbs = [{ name: L.home, path: homeHref }, ...(isOverview ? [] : [{ name: L.services, path: servicesHref }]), ...(hub ? [{ name: hub.menuTitle, path: hub.path }] : []), { name: isOverview ? L.services : page.menuTitle, path: page.path }];
+  const hub = !crumbsProp && page.kind === 'sub' ? S.BY_PATH[page.hub] : null;
+  const subs = subsProp || S.subsOf(page);
+  const crumbs = crumbsProp || [{ name: L.home, path: homeHref }, ...(isOverview ? [] : [{ name: L.services, path: servicesHref }]), ...(hub ? [{ name: hub.menuTitle, path: hub.path }] : []), { name: isOverview ? L.services : page.menuTitle, path: page.path }];
   const posts = (R.guides || []).map((slug) => getAllPosts().find((p) => p.slug === slug)).filter(Boolean);
-  const faq = <HomeFaq key="faq" numbered faqs={page.faqs} whatsappHref={wa} labels={{ eyebrow: L.faq, title: isOverview ? 'Straight' : 'Your questions,', accent: isOverview ? 'answers.' : 'answered.', lead: L.faqLead, ask: L.ask, wa: L.whatsapp }} />;
-  const cta = <HomeLeadCta coral key="cta" services={S.HUBS.map((h) => h.menuTitle)} defaultService={(R.cta && R.cta.service) || ''} cta={R.cta ? { title: R.cta.title, accent: R.cta.accent } : undefined} />;
+  const faq = <HomeFaq key="faq" numbered faqs={page.faqs} whatsappHref={wa} labels={{ eyebrow: L.faq, title: L.faqTitle || (isOverview ? 'Straight' : 'Your questions,'), accent: L.faqAccent || (isOverview ? 'answers.' : 'answered.'), lead: L.faqLead, ask: L.ask, wa: L.whatsapp }} />;
+  const cta = <HomeLeadCta coral key="cta" services={services || S.HUBS.map((h) => h.menuTitle)} defaultService={(R.cta && R.cta.service) || ''} cta={leadCta ? leadCta.cta : (R.cta ? { title: R.cta.title, accent: R.cta.accent } : undefined)} form={leadCta ? leadCta.form : undefined} />;
 
   const sections = isOverview ? [
     <HubCards key="hubs" hubs={subs} subsOf={S.subsOf} L={L} />,
@@ -47,16 +49,16 @@ export default function ServicePage({ page, market = 'global', labels = {}, home
     cta,
   ] : [
     <Build key="build" page={page} L={L} />,
-    R.perform ? <Perform key="perform" page={page} /> : null,
+    R.perform ? <Perform key="perform" page={page} market={market} /> : null,
     <Timeline key="process" page={page} L={L} />,
-    R.compare ? <Compare key="compare" page={page} market={market} /> : null,
-    R.cost ? <Cost key="cost" page={page} ready={pricingReady(market)} /> : null,
-    pricingReady(market) ? <HomePricing key="pricing" market={market} quoteHref={market === 'sa' ? ctaHref : '/contact'} seeAll={market === 'sa' ? null : '/pricing'} /> : null,
+    R.compare ? <Compare key="compare" page={page} market={market} L={L} /> : null,
+    R.cost ? <Cost key="cost" page={page} ready={pricingReady(market)} L={L} /> : null,
+    pricing !== undefined ? pricing : (pricingReady(market) ? <HomePricing key="pricing" market={market} lang={lang} quoteHref={market === 'sa' ? ctaHref : '/contact'} seeAll={market === 'sa' ? null : '/pricing'} /> : null),
     R.integrations ? <Integrations key="int" page={page} market={market} /> : null,
-    subs.length >= 3 ? <CardGrid key="subs" id="subs-title" eyebrow={page.menuTitle} title={page.menuTitle} accent="services." lead={L.hubSubsLead} items={subs} more={L.more} /> : null,
+    subs.length >= 3 ? <CardGrid key="subs" id="subs-title" eyebrow={page.menuTitle} title={page.menuTitle} accent={L.subsAccent || 'services.'} lead={L.hubSubsLead} items={subs} more={L.more} /> : null,
     R.proof && proofShot(page) ? <Proof key="proof" page={page} /> : null, // only when a real project exists for this service
     R.questions ? <Questions key="questions" page={page} /> : null,
-    R.areas ? <Areas key="areas" page={page} market={market} /> : null,
+    R.areas ? <Areas key="areas" page={page} market={market} lang={lang} /> : null,
     faq,
     posts.length >= 3 ? <Guides key="guides" posts={posts} L={L} /> : null,
     cta,
@@ -65,12 +67,14 @@ export default function ServicePage({ page, market = 'global', labels = {}, home
 
   const nav = isOverview
     ? [{ id: 'overview', label: L.navOverview }, { id: 'services', label: L.navServices }, { id: 'process', label: L.navProcess }, { id: 'faq', label: L.navFaq }]
-    : [{ id: 'overview', label: L.navOverview }, { id: 'build', label: (R.build && R.build.nav) || L.navBuild }, { id: 'process', label: L.navProcess }, ...(R.cost || pricingReady(market) ? [{ id: 'pricing', label: pricingReady(market) ? L.navPricing : 'Cost' }] : []), { id: 'faq', label: L.navFaq }];
+    : [{ id: 'overview', label: L.navOverview }, { id: 'build', label: (R.build && R.build.nav) || L.navBuild }, { id: 'process', label: L.navProcess }, ...(R.cost || pricingReady(market) ? [{ id: 'pricing', label: pricingReady(market) ? L.navPricing : (L.costWord || 'Cost') }] : []), { id: 'faq', label: L.navFaq }];
 
   return (
     <>
-      <WebPageSchema path={page.path} name={page.title} description={page.description} />
-      {!isOverview && <ServiceSchema name={page.title} description={page.description} path={page.path} />}
+      <WebPageSchema path={page.path} name={page.title} description={page.description} locale={market === 'sa' ? (lang === 'ar' ? 'ar-SA' : 'en-SA') : 'en'} />
+      {!isOverview && !(market === 'sa' && page.kind === 'hub') && (market === 'sa'
+        ? <SaServiceSchema name={page.title} description={page.description} path={page.path} locale={lang === 'ar' ? 'ar-SA' : 'en-SA'} />
+        : <ServiceSchema name={page.title} description={page.description} path={page.path} />)}
       <BreadcrumbSchema items={crumbs} />
       {isOverview ? <OverviewHero page={page} L={L} crumbs={crumbs} ctaHref={ctaHref} whatsappHref={wa} /> : <RichHero page={page} L={L} crumbs={crumbs} ctaHref={ctaHref} whatsappHref={wa} />}
       <SubNav items={nav} label={L.subNav} />

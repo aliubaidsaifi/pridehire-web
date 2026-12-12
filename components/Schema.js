@@ -144,14 +144,14 @@ export function PersonSchema({ member }) {
 }
 
 /** /pricing: one Service whose offers are the plans, each an Offer with a priceSpecification (minPrice, priceCurrency). */
-export function PricingSchema({ plans, currency, path = '/pricing' }) {
+export function PricingSchema({ plans, currency, path = '/pricing', areaServed = 'IN', name = 'Websites, e-commerce stores and monthly marketing' }) {
   return ld({
     '@context': 'https://schema.org',
     '@type': 'Service',
     '@id': `${BASE}${path}#service`,
-    name: 'Websites, e-commerce stores and monthly marketing',
+    name,
     provider: { '@type': 'Organization', '@id': `${BASE}/#organization`, name: ORG.name },
-    areaServed: 'IN',
+    areaServed,
     url: absoluteUrl(path),
     offers: plans.map((p) => ({
       '@type': 'Offer',

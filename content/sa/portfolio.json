@@ -1,0 +1,229 @@
+{
+  "id": "portfolio",
+  "market": "sa",
+  "paths": {
+    "en": "/sa/en/portfolio",
+    "ar": "/sa/ar/portfolio"
+  },
+  "cluster": "portfolio (Saudi)",
+  "notes": "Saudi portfolio page (round 4): the India projects except Delhi Dhamaka Sale (lib/portfolio.js forMarket(\"sa\")); Waleed stays blocked. Project names stay in English. Arabic is an unreviewed draft.",
+  "ctaHref": "/sa/en/free-audit",
+  "ctaHrefs": {
+    "en": "/sa/en/free-audit",
+    "ar": "/sa/ar/free-audit"
+  },
+  "fields": {
+    "meta.title": {
+      "context": "Browser tab / search result title",
+      "required": true,
+      "kind": "heading",
+      "maxChars": 60,
+      "en": {
+        "text": "Our Work | Websites & Brands | Pride Hire",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:31.544Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:31.544Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "أعمالنا | مواقع وهويات | Pride Hire",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "meta.description": {
+      "context": "Search result description",
+      "required": true,
+      "kind": "text",
+      "maxChars": 160,
+      "en": {
+        "text": "Projects Pride Hire has built: websites, online shops, branding and Meta Ads. Start your own project with a free audit.",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:31.544Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:31.544Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "اطلع على المواقع والهويات التي بنتها Pride Hire، ومنها Modora Élan وHeatlands Construction وThe IT Guys. وابدأ مشروعك بتدقيق مجاني.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "h1": {
+      "context": "Main page heading",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Work we’re proud of.",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:31.544Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:31.544Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "أعمال نفخر بها.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "answer": {
+      "context": "Answer block directly under the heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "A selection of the websites and brands we have worked on.",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:31.544Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:31.544Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "مختارات من المواقع والهويات التي عملنا عليها.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cta.text": {
+      "context": "Button text (links to the Saudi free audit page)",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Get a free audit",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:31.544Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:31.544Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "احصل على تدقيق مجاني",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "nav.label": {
+      "context": "Navbar item",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Portfolio",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:31.544Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:31.544Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "الأعمال",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    }
+  }
+}

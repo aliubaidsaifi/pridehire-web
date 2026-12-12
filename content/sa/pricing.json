@@ -1,0 +1,509 @@
+{
+  "id": "pricing",
+  "market": "sa",
+  "paths": {
+    "en": "/sa/en/pricing",
+    "ar": "/sa/ar/pricing"
+  },
+  "cluster": "pricing (Saudi)",
+  "notes": "Saudi pricing page (round 4). Prices come ONLY from lib/markets.js PRICING.sa (SAR); no figure is written in this file. The four FAQ answers are the India answers (owner, 2026-12). Arabic is an unreviewed draft.",
+  "ctaHref": "/sa/en/contact",
+  "ctaHrefs": {
+    "en": "/sa/en/contact",
+    "ar": "/sa/ar/contact"
+  },
+  "fields": {
+    "meta.title": {
+      "context": "Browser tab / search result title",
+      "required": true,
+      "kind": "heading",
+      "maxChars": 60,
+      "en": {
+        "text": "Pricing in SAR | Websites, Stores & Marketing",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "الأسعار بالريال | مواقع ومتاجر وتسويق",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "meta.description": {
+      "context": "Search result description",
+      "required": true,
+      "kind": "text",
+      "maxChars": 160,
+      "en": {
+        "text": "Starting prices in Saudi riyals for business websites, e-commerce stores and monthly marketing. Get an exact quote after a free call.",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "أسعار البداية بالريال السعودي لمواقع الشركات والمتاجر الإلكترونية والتسويق الشهري. احصل على عرض سعر دقيق بعد مكالمة مجانية.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "h1": {
+      "context": "Main page heading",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Clear prices, no surprises.",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "أسعار واضحة، بلا مفاجآت.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "answer": {
+      "context": "Answer block directly under the heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "Starting prices in Saudi riyals (SAR) for our most requested work. Every project gets an exact quote after a free call.",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "أسعار البداية بالريال السعودي لأكثر أعمالنا طلبًا. يحصل كل مشروع على عرض سعر دقيق بعد مكالمة مجانية.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.heading": {
+      "context": "Section 1 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Do I pay upfront?",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "هل أدفع مقدّمًا؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.1.answer": {
+      "context": "Section 1 answer, directly under its heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "We take 50% to start and 50% before launch. The exact payment terms are written in your quote before any work begins.",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "نأخذ 50% للبدء و50% قبل الإطلاق. تُكتب شروط الدفع الدقيقة في عرض السعر قبل بدء أي عمل.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.heading": {
+      "context": "Section 2 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "What’s not included?",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "ما الذي لا تشمله الباقات؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.2.answer": {
+      "context": "Section 2 answer, directly under its heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "Domain and hosting are billed separately, and ad budget is paid directly to Meta or Google. Anything not listed on a plan, such as extra pages, is quoted on request.",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "النطاق والاستضافة يُحاسبان بشكل منفصل، وميزانية الإعلانات تُدفع مباشرة إلى ميتا أو جوجل. وأي بند غير مدرج في الباقة، مثل الصفحات الإضافية، يُسعَّر عند الطلب.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.heading": {
+      "context": "Section 3 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Can I start small and upgrade?",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "هل يمكنني البدء صغيرًا ثم الترقية؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.3.answer": {
+      "context": "Section 3 answer, directly under its heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "Yes. You can start with a business website and add pages, an online shop or monthly marketing later. Each addition is quoted separately.",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "نعم. يمكنك البدء بموقع شركة ثم إضافة صفحات أو متجر إلكتروني أو تسويق شهري لاحقًا. تُسعَّر كل إضافة بشكل منفصل.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.4.heading": {
+      "context": "Section 4 heading (a question)",
+      "required": true,
+      "kind": "heading",
+      "en": {
+        "text": "Is the ad budget included?",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "هل ميزانية الإعلانات مشمولة؟",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "sections.4.answer": {
+      "context": "Section 4 answer, directly under its heading (self-contained)",
+      "required": true,
+      "kind": "answer",
+      "en": {
+        "text": "No. The ad budget is paid separately to Meta or Google. Monthly marketing covers managing your campaigns.",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "لا. تُدفع ميزانية الإعلانات بشكل منفصل إلى ميتا أو جوجل. ويشمل التسويق الشهري إدارة حملاتك.",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "cta.text": {
+      "context": "Button text (links to the Saudi contact page)",
+      "required": true,
+      "kind": "text",
+      "en": {
+        "text": "Get an exact quote",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "اطلب عرض سعر دقيق",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    },
+    "nav.label": {
+      "context": "Navbar item",
+      "required": false,
+      "kind": "text",
+      "en": {
+        "text": "Pricing",
+        "reviewStatus": "approved",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:32.583Z",
+        "reviewerNote": null,
+        "sources": [],
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:32.583Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
+      },
+      "ar": {
+        "text": "الأسعار",
+        "reviewStatus": "draft",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "reviewerNote": null,
+        "sources": [],
+        "history": []
+      }
+    }
+  }
+}

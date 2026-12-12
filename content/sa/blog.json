@@ -20,11 +20,11 @@
       "maxChars": 60,
       "en": {
         "text": "Guides for Saudi Businesses | Pride Hire",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:11.351Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -39,6 +39,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.732Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:11.351Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -74,11 +81,11 @@
       "maxChars": 160,
       "en": {
         "text": "Plain-language guides from Pride Hire for businesses and restaurants in Saudi Arabia.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:11.351Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -93,6 +100,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.733Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:11.351Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -127,11 +141,11 @@
       "kind": "heading",
       "en": {
         "text": "Guides for businesses and restaurants in Saudi Arabia",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:11.351Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -146,6 +160,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.733Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:11.351Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -180,11 +201,11 @@
       "kind": "answer",
       "en": {
         "text": "Plain-language guides from Pride Hire for businesses and restaurants in Saudi Arabia.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:11.351Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -199,6 +220,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.733Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:11.351Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },

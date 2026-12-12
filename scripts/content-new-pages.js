@@ -72,6 +72,7 @@ function build(p) {
   };
 }
 
+// RETIRED GENERATOR (2026-12): the 16 service pages now use the shared ServicePage template (lib/sa-services.js); SaServicePage no longer exists, so do not re-run the route part.
 const route = (lang) => `import { notFound } from 'next/navigation';
 import SaServicePage from '@/components/SaServicePage';
 import { loadRenderablePage, pageView, isDraftPreview } from '@/lib/market-pages';

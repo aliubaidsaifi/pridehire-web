@@ -12,26 +12,43 @@ const out = process.argv[2];
 if (!out) { console.error('usage: build-arabic-package.js <out.html>'); process.exit(2); }
 const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const md = (s) => esc(s).replace(/\n/g, '<br>');
-const ids = C.listPageIds('sa');
+// Review priority (owner, 2026-12-12): 1 = most visible (home, navbar, footer, contact, free audit, the 4 hubs, restaurant digital menu, pricing, and the strings on those pages: forms, buttons, errors, cookie banner);
+// 2 = all other service pages and about; 3 = blog, AI visibility, SFDA guide, portfolio and rarely seen interface strings.
+const P1_PAGES = ['hub', 'footer', 'contact', 'free-audit', 'website-software-development', 'seo-digital-growth', 'performance-marketing-lead-generation', 'creative-branding', 'restaurant-digital-menu', 'pricing'];
+const P3_PAGES = ['blog', 'ai-visibility', 'sfda-menu-labelling', 'portfolio'];
+const pagePrio = (id) => (P1_PAGES.includes(id) ? 1 : P3_PAGES.includes(id) ? 3 : 2);
+const fieldPrio = (id, key) => (/^nav\./.test(key) ? 1 : pagePrio(id)); // navbar labels are priority 1 wherever they live
+const P3_HOME_KEYS = /: (nfTitle|nfBody|nfHome|nfServices)$/; // the 404 page
+const uiPrio = ([e, a, w]) => {
+  w = String(w);
+  if (P3_HOME_KEYS.test(w) || /Contents label|Blog heading|Read this guide/.test(w + ' ' + e) || /: articles$|: portfolio$/.test(w)) return 3;
+  const m = w.match(/layout \(new, in code\): ([\w-]+)$/);
+  if (m && !/homepage layout/.test(w)) return pagePrio(m[1]);
+  if (/homepage layout|shared labels|areas|pricing plans|Skip link|Cookie settings|phone error|Hub card heading|^Button/.test(w)) return 1;
+  return 2; // service shared sections, about team, breadcrumb, service card links and strips
+};
+const ids = C.listPageIds('sa').sort((a, b) => pagePrio(a) - pagePrio(b)); // stable: priority first, then the usual order
 const pages = ids.map((id) => C.loadPage(id, 'sa'));
 const label = (p) => (p.fields['nav.label'] && p.fields['nav.label'].en.text) || p.id || '';
 const KW = require('./data/sa-keyword-targets.js');
 
 let fields = 0, empty = 0, nonDraft = 0;
+const PAGEROWS = []; // for the spreadsheet: [priority, page, field key, Arabic status, English, Arabic]
 const sections = pages.map((p, i) => {
   const rows = Object.entries(p.fields).map(([k, f]) => {
     const en = f.en && typeof f.en.text === 'string' ? f.en.text : '', ar = f.ar && typeof f.ar.text === 'string' ? f.ar.text : '';
     if (!en && !ar) return '';
+    PAGEROWS.push([fieldPrio(p.id, k), p.id, k, (f.ar && f.ar.reviewStatus) || '', en, ar]);
     fields++; if (!ar) empty++; if (f.ar && f.ar.reviewStatus !== 'draft') nonDraft++;
     return `<tr><td class="k">${esc(k)}<br><span class="st">${esc((f.ar && f.ar.reviewStatus) || '')}</span></td><td dir="ltr" lang="en">${md(en)}</td><td dir="rtl" lang="ar">${ar ? md(ar) : '<i>(no Arabic text yet)</i>'}</td></tr>`;
   }).join('');
-  return `<article class="pg" id="p${i}"><h2>${esc(label(p) || ids[i])}</h2><p class="url">${esc(p.paths.en)} &nbsp;&rarr;&nbsp; <span dir="ltr">${esc(p.paths.ar || '')}</span> <span class="cnt">content/sa/${esc(ids[i])}.json</span></p><table><tr><th>Field</th><th>English source</th><th>Arabic draft</th></tr>${rows}</table></article>`;
+  return `<article class="pg" id="p${i}"><h2>${esc(label(p) || ids[i])} <span class="cnt">priority ${pagePrio(p.id)}</span></h2><p class="url">${esc(p.paths.en)} &nbsp;&rarr;&nbsp; <span dir="ltr">${esc(p.paths.ar || '')}</span> <span class="cnt">content/sa/${esc(ids[i])}.json</span></p><table><tr><th>Field</th><th>English source</th><th>Arabic draft</th></tr>${rows}</table></article>`;
 });
 
 // Terms: page names (English and Arabic, from the nav labels) and the Arabic target search terms, exactly as they are used in the drafts.
 const terms = pages.filter((p) => p.fields['nav.label'] && p.fields['nav.label'].ar.text).map((p) => `<tr><td dir="ltr">${esc(p.fields['nav.label'].en.text)}</td><td dir="rtl" lang="ar">${esc(p.fields['nav.label'].ar.text)}</td></tr>`).join('');
 const kw = Object.entries(KW).map(([id, v]) => `<tr><td dir="ltr">${esc((v.en || []).join(', '))}</td><td dir="rtl" lang="ar">${esc((v.ar || []).join('، '))}</td><td>${esc(id)}</td></tr>`).join('');
-const UI = [
+const UIROWS = [
   ['Skip to main content', 'انتقل إلى المحتوى الرئيسي', 'Skip link at the top of every page (new, in code)'],
   ['Cookie settings', 'إعدادات ملفات تعريف الارتباط', 'Footer link that reopens the cookie choice (new, in code)'],
   ['Home', 'الرئيسية', 'Breadcrumb'], ['On this page', 'في هذه الصفحة', 'Contents label'], ['Services in this category', 'الخدمات في هذه الفئة', 'Hub card heading'],
@@ -41,7 +58,9 @@ const UI = [
   ['Agree the scope', 'نتفق على النطاق', 'Step 2 title (new, in code)'], ['We reply with the next step and agree the scope with you in writing before work starts.', 'نرد بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء العمل.', 'Step 2 text (new)'],
   ['Remote delivery', 'تسليم عن بُعد', 'Step 3 title (new, in code)'], ['Our team in India delivers the work remotely.', 'يُنفَّذ العمل عن بُعد بواسطة فريقنا في الهند.', 'Step 3 text (new)'],
     ['Guides and articles', 'أدلة ومقالات', 'Blog heading'], ['Read this guide', 'اقرأ الدليل', 'Card link'],
-].concat(require('../lib/sa-home-copy.js').reviewRows()).map(([e, a, w]) => `<tr><td dir="ltr">${esc(e)}</td><td dir="rtl" lang="ar">${esc(a)}</td><td>${esc(w)}</td></tr>`).join('');
+].concat(require('../lib/sa-home-copy.js').reviewRows()).concat(require('../content/sa/services/index.js').reviewRows()).concat(require('../content/sa/pages/index.js').reviewRows());
+const UIP = UIROWS.map((r) => [...r, uiPrio(r)]).sort((x, y) => x[3] - y[3]); // [English, Arabic, where, priority]
+const UI = UIP.map(([e, a, w, pr]) => `<tr><td dir="ltr">${esc(e)}</td><td dir="rtl" lang="ar">${esc(a)}</td><td>${esc(w)}</td><td>P${pr}</td></tr>`).join('');
 const css = (fs.readFileSync(path.join(__dirname, 'build-batch-a.js'), 'utf8').match(/<style>[\s\S]*?<\/style>/) || [''])[0];
 const html = `<title>Arabic Review Package</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -67,5 +86,19 @@ ${sections.join('\n')}
 `;
 fs.mkdirSync(path.dirname(out), { recursive: true });
 fs.writeFileSync(out, html);
+// The same rows as a spreadsheet next to the HTML (same name, .xlsx): sheets Pages, Interface strings, Terms, Search terms.
+const xlsxOut = out.replace(/\.html?$/i, '') + '.xlsx';
+const { writeXlsx } = require('./xlsx-lite.js');
+PAGEROWS.sort((x, y) => x[0] - y[0]); // stable: by priority, page order kept inside each priority
+writeXlsx(xlsxOut, [
+  { name: 'Pages', header: ['Priority', 'Page', 'Field', 'Arabic status', 'English source', 'Arabic draft', 'Reviewer correction', 'Notes'], rows: PAGEROWS.map((r) => [...r, '', '']), widths: [9, 26, 24, 12, 60, 60, 50, 30] },
+  { name: 'Interface strings', header: ['Priority', 'English', 'Arabic draft', 'Where used', 'Reviewer correction', 'Notes'], rows: UIP.map(([e, a, w, pr]) => [pr, e, a, w, '', '']), widths: [9, 60, 60, 40, 50, 30] },
+  { name: 'Terms', header: ['English', 'Arabic draft'], rows: pages.filter((p) => p.fields['nav.label'] && p.fields['nav.label'].ar.text).map((p) => [p.fields['nav.label'].en.text, p.fields['nav.label'].ar.text]), widths: [50, 50] },
+  { name: 'Search terms', header: ['English', 'Arabic draft', 'Page'], rows: Object.entries(KW).map(([id, v]) => [(v.en || []).join(', '), (v.ar || []).join('، '), id]), widths: [50, 50, 30] },
+]);
+const cnt = (rows, i) => [1, 2, 3].map((p) => rows.filter((r) => r[i] === p).length);
+const cp = cnt(PAGEROWS, 0), cu = cnt(UIP, 3);
+console.log([1, 2, 3].map((p, i) => `priority ${p}: ${cp[i] + cu[i]} rows (${cp[i]} page fields + ${cu[i]} interface strings)`).join('\n'));
+console.log(`rows to review: ${PAGEROWS.length} page fields + ${UIROWS.length} interface strings = ${PAGEROWS.length + UIROWS.length} (spreadsheet: ${xlsxOut})`);
 console.log(`wrote ${out} (${Math.round(html.length / 1024)} KB): ${pages.length} pages, ${fields} fields, ${empty} without Arabic, ${nonDraft} Arabic fields NOT draft`);
 process.exit(nonDraft ? 1 : 0);

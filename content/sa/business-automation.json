@@ -20,11 +20,11 @@
       "maxChars": 60,
       "en": {
         "text": "Business Automation & AI Agents | Saudi Arabia",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:12.323Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -39,6 +39,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:06:00.092Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:12.323Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -74,11 +81,11 @@
       "maxChars": 160,
       "en": {
         "text": "Business automation and custom AI agents for businesses in Saudi Arabia: connected tools, automated WhatsApp and lead handling.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:12.323Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -105,6 +112,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:12.323Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -151,11 +165,11 @@
       "kind": "heading",
       "en": {
         "text": "Business automation and custom AI agents for businesses in Saudi Arabia",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:12.323Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -170,6 +184,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:06:00.093Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:12.323Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -204,11 +225,11 @@
       "kind": "answer",
       "en": {
         "text": "Pride Hire builds business automation and custom AI agents for businesses in Saudi Arabia. We connect the tools you already use so routine work happens without someone doing it by hand, and we build AI agents that answer customers or make judgement calls within agreed rules. What gets built is agreed in writing first.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:12.323Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -223,6 +244,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:06:00.093Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:12.323Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -578,26 +606,14 @@
       ],
       "en": {
         "text": "Remotely, by phone and WhatsApp. Our team works from India. Because the work is delivered online, it makes no difference to how we work wherever you are in Saudi Arabia. We agree the scope and the deliverables with you in writing before work starts.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:12.323Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
-          {
-            "text": "Remotely, by phone and WhatsApp. Our team works from India. If you would rather meet in person, in-person meetings are available through our partner in Al Khobar. Because the work is delivered online, it makes no difference to how we work whether you are in Al Khobar, Dammam, Dhahran or elsewhere in the Eastern Province.",
-            "replacedAt": "2026-11-30T17:00:15.810Z",
-            "by": "content-remove-inperson",
-            "previous": {
-              "reviewStatus": "approved",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-              "approvedAt": "2026-11-24T07:06:00.093Z"
-            }
-          },
           {
             "text": "Remotely, by phone and WhatsApp. Our team works from India. Because the work is delivered online, it makes no difference to how we work whether you are in Al Khobar, Dammam, Dhahran or elsewhere in the Eastern Province. We agree the scope and the deliverables with you in writing before work starts.",
             "replacedAt": "2026-11-30T19:09:48.516Z",
@@ -609,6 +625,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:12.323Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -619,21 +642,9 @@
         "reviewedAt": null,
         "approvedBy": null,
         "approvedAt": null,
-        "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team.",
+        "reviewerNote": null,
         "sources": [],
         "history": [
-          {
-            "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. وإذا فضّلت اللقاء حضوريًا، فاللقاءات الحضورية متاحة عبر شريكنا في الخبر. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا سواء كنت في الخبر أو الدمام أو الظهران أو في أي مكان آخر من المنطقة الشرقية.",
-            "replacedAt": "2026-11-30T17:00:15.811Z",
-            "by": "content-remove-inperson",
-            "previous": {
-              "reviewStatus": "draft",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": null,
-              "approvedAt": null
-            }
-          },
           {
             "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا سواء كنت في الخبر أو الدمام أو الظهران أو في أي مكان آخر من المنطقة الشرقية. ونتفق معك كتابةً على النطاق والمخرجات قبل بدء العمل.",
             "replacedAt": "2026-11-30T19:09:48.516Z",
@@ -740,11 +751,11 @@
       "kind": "text",
       "en": {
         "text": "Want a website to go with it? See [website development for businesses in Saudi Arabia](/sa/en/web-development).",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:12.323Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -764,6 +775,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:06:00.093Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:12.323Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },

@@ -6,7 +6,7 @@
     "ar": "/sa/ar/contact"
   },
   "cluster": "utility: contact page (+966 only)",
-  "notes": "Utility page (not in sitemap / llms.txt). UI strings for the Saudi contact page. No response-time claim (owner, 2026-11-22: strike until the partner confirms what he can commit to; working week there is Sunday to Thursday). No India number anywhere. Option VALUES emailed to the team stay English.",
+  "notes": "Utility page (not in sitemap / llms.txt). UI strings for the Saudi contact page. No response-time claim (owner, 2026-11-22: strike until the owner confirms what can be committed to; working week there is Sunday to Thursday). No India number anywhere. Option VALUES emailed to the team stay English.",
   "utility": true,
   "fields": {
     "meta.title": {
@@ -179,25 +179,20 @@
       "kind": "text",
       "en": {
         "text": "We work remotely from India.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:14.022Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
           {
-            "text": "We work remotely from India, and in person through our partner in Al Khobar.",
-            "replacedAt": "2026-11-30T17:00:15.815Z",
-            "by": "content-remove-inperson",
-            "previous": {
-              "reviewStatus": "approved",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-              "approvedAt": "2026-11-24T07:06:00.344Z"
-            }
+            "event": "approved",
+            "at": "2026-12-12T13:16:14.022Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -208,22 +203,9 @@
         "reviewedAt": null,
         "approvedBy": null,
         "approvedAt": null,
-        "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team.",
+        "reviewerNote": null,
         "sources": [],
-        "history": [
-          {
-            "text": "نعمل عن بُعد من الهند، وحضوريًا عبر شريكنا في الخبر.",
-            "replacedAt": "2026-11-30T17:00:15.816Z",
-            "by": "content-remove-inperson",
-            "previous": {
-              "reviewStatus": "draft",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": null,
-              "approvedAt": null
-            }
-          }
-        ]
+        "history": []
       }
     },
     "card.call": {
@@ -961,14 +943,22 @@
       "kind": "text",
       "en": {
         "text": "Website & Software Development",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:14.022Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:14.022Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تطوير المواقع والبرمجيات",
@@ -988,14 +978,22 @@
       "kind": "text",
       "en": {
         "text": "SEO & Digital Growth",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:14.022Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:14.022Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "السيو والنمو الرقمي",
@@ -1015,14 +1013,22 @@
       "kind": "text",
       "en": {
         "text": "Performance Marketing & Lead Generation",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:14.022Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:14.022Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "التسويق بالأداء وتوليد العملاء المحتملين",
@@ -1042,14 +1048,22 @@
       "kind": "text",
       "en": {
         "text": "Creative & Branding Solutions",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:14.022Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:14.022Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "الحلول الإبداعية والهوية البصرية",

@@ -57,7 +57,8 @@ if (!confirm || confirm !== hash) { console.log('REFUSED: --confirm must equal t
 if (!by || by.trim().length < 8) { console.log('REFUSED: --by "<the owner\'s approval, in their words>" is required.'); process.exit(2); }
 if (problems.length) { console.log('REFUSED: fix the items above first.'); process.exit(2); }
 const now = new Date().toISOString();
-for (const k of live) { const e = page.fields[k].en; e.reviewStatus = 'approved'; e.approvedBy = `Owner: ${by.trim()}`; e.approvedAt = now; }
+const note = arg('--note'); // optional: also records a history entry "approved by owner <date> — <note>"
+for (const k of live) { const e = page.fields[k].en; if (note) { e.history = e.history || []; e.history.push({ event: 'approved', at: now, by: 'owner', note: `approved by owner ${now.slice(0, 10)} — ${note}`, from: e.reviewStatus }); } e.reviewStatus = 'approved'; e.approvedBy = `Owner: ${by.trim()}`; e.approvedAt = now; }
 const v = C.validatePage(page);
 if (v.errors.length) { console.log('REFUSED: validation errors:'); v.errors.slice(0, 10).forEach((x) => console.log('  ' + x)); process.exit(2); }
 C.savePage(page);

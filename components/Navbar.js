@@ -75,7 +75,7 @@ export default function Navbar({ market = 'global', saNav = null, nav: NAV = [],
   const highlight = sa ? ((saNav.items || []).find((i) => i.id === 'restaurant-digital-menu') || null) : null;
   const allLabel = sa ? (saNav.services ? saNav.services.label : '') : 'All services';
   const navItems = sa
-    ? [saNav.company, saNav.services && { label: saNav.services.label, href: saNav.services.href, hasDropdown: columns.length > 0 }, saNav.blog, saNav.contact].filter(Boolean) // same order as the India nav: Company, Services, Blog, Contact (no Portfolio: no Saudi work to show)
+    ? [saNav.company, saNav.services && { label: saNav.services.label, href: saNav.services.href, hasDropdown: columns.length > 0 }, saNav.portfolio, saNav.pricing, saNav.blog, saNav.contact].filter(Boolean) // same order as the India nav: Company, Services, Portfolio, Pricing, Blog, Contact
     : NAV;
   const cta = sa ? saNav.cta : { label: ctaLabel, href: to('/free-audit') };
   const servicesHref = sa ? (saNav.services && saNav.services.href) : '/services';

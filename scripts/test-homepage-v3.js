@@ -26,7 +26,9 @@ ok('no process section fields exist', !Object.keys(page.fields).some((k) => /^pr
 ok('H1 is the approved Option B wording', T('h1', 'en') === 'Websites, search, ads and design for businesses across Saudi Arabia.');
 ok('"what we do" paragraph is the amended text', /^Coordinating a web developer, an SEO specialist, an ad account and a designer separately takes time\./.test(T('what.body', 'en')) && /Everything we deliver is digital\.$/.test(T('what.body', 'en')));
 const approved = Object.keys(page.fields).filter((k) => page.fields[k].en.reviewStatus === 'approved');
-ok('only footer.label and nav.services are approved (nothing was approved by this work)', approved.sort().join(',') === 'footer.label,nav.services', approved.join(','));
+// go-live 2026-12-12: the owner approved ALL Saudi English (section by section through content-approve-manifest.js, each with the history entry "approved by owner <date> — live review")
+const enFields = Object.keys(page.fields).filter((k) => page.fields[k].en.text);
+ok('every English field with text is approved (owner go-live decision 2026-12-12), each with the live-review history entry', enFields.every((k) => approved.includes(k)) && enFields.every((k) => k === 'footer.label' || k === 'nav.services' || (page.fields[k].en.history || []).some((h) => /approved by owner \d{4}-\d{2}-\d{2} — live review/.test(h.note || ''))), enFields.filter((k) => !approved.includes(k)).join(','));
 ok('no Arabic field is approved or reviewed', Object.values(page.fields).every((f) => f.ar.reviewStatus === 'draft'));
 ok('arStale and approvalLocked are still set', !!page.arStale && !!page.approvalLocked);
 for (let n = 1; n <= 5; n++) { const w = C.stripLinks(T(`sections.${n}.answer`, 'en')).trim().split(/\s+/).length; ok(`FAQ ${n} English answer is 40-60 words`, w >= 40 && w <= 60, String(w)); }

@@ -2,7 +2,6 @@ import SmoothScroll from '@/components/SmoothScroll';
 import Navbar from '@/components/Navbar';
 import UtilityBar from '@/components/UtilityBar';
 import Footer from '@/components/Footer';
-import SaFooter from '@/components/SaFooter';
 import CookieConsent from '@/components/CookieConsent';
 import { OrganizationSchema, WebsiteSchema } from '@/components/Schema';
 import { GTMScript, GTMNoScript } from '@/components/Analytics';
@@ -15,6 +14,7 @@ import S from '@/content/in/services';
 import { saNav, saFooterStrings } from '@/lib/sa-nav';
 import BRAND from '@/lib/brand';
 import SiteWhatsApp from '@/components/SiteWhatsApp';
+import { copyFor } from '@/lib/sa-home-copy';
 
 // Page names for the floating WhatsApp message: the service pages by path (other pages use the document title).
 const WA_NAMES = Object.fromEntries(S.LIST.map((p) => [p.path, p.menuTitle || p.title]));
@@ -32,6 +32,7 @@ export default function RootShell({ market = 'global', locale = 'en', fontClass 
   const hours = locale === 'ar' ? 'الأحد–الخميس 9–6 بتوقيت السعودية' : (mk.hoursLabel || getMarket('global').hoursLabel);
   const ar = locale === 'ar'; // Arabic labels for Facebook / Instagram are DRAFT (native review)
   const socials = [['linkedin', ar ? 'لينكدإن' : 'LinkedIn'], ['facebook', ar ? 'فيسبوك' : 'Facebook'], ['instagram', ar ? 'إنستغرام' : 'Instagram']].filter(([k]) => BRAND.social[k]).map(([k, label]) => ({ key: k, label, href: BRAND.social[k] })); // filled URLs only
+  const saCopy = copyFor(locale === 'ar' ? 'ar' : 'en'); // Saudi floating-WhatsApp label and message (Arabic is a DRAFT, native review)
   const footerStrings = market === 'sa' ? saFooterStrings(locale) : null; // Saudi footer + cookie banner labels, in the page language
   return (
     <html lang={loc.lang} dir={loc.dir} className={fontClass} style={{ '--font-display': 'var(--font-body)' }}>
@@ -51,8 +52,10 @@ export default function RootShell({ market = 'global', locale = 'en', fontClass 
           <UtilityBar phone={contact.phone} phoneDisplay={contact.display} email={ORG.email} hours={hours} socials={socials} />
           <Navbar market={market} whatsappHref={waLink(market)} saNav={nav} nav={NAV} serviceColumns={S.MENU} ctaLabel={BRAND.cta.nav} />
           <main id="main" tabIndex={-1}>{children}</main>
-          {nav ? <SaFooter nav={nav} strings={footerStrings} /> : <Footer market={market} locale={locale} saNav={nav} />}
-          {market === 'global' && <SiteWhatsApp base={`https://wa.me/${contact.whatsapp}`} names={WA_NAMES} />}
+          <Footer market={market} locale={locale} nav={nav} strings={footerStrings || {}} />
+          {market === 'sa'
+            ? <SiteWhatsApp base={`https://wa.me/${contact.whatsapp}`} fallback={saCopy.waFallback} label={saCopy.waLabel} greeting={saCopy.waGreeting} />
+            : <SiteWhatsApp base={`https://wa.me/${contact.whatsapp}`} names={WA_NAMES} />}
           <CookieConsent strings={footerStrings} />
         </SmoothScroll>
       </body>

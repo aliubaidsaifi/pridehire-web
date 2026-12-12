@@ -13,7 +13,9 @@
  */
 const { spawn } = require('child_process');
 const fs = require('fs');
+const path = require('path');
 const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=' + require('./config').PREVIEW_URL).slice(6));
+const VERBOSE = process.argv.includes('--verbose'); // --verbose: axe violations list the failing elements
 const ONLY = ((process.argv.find((a) => a.startsWith('--only=')) || '').slice(7) || '').split(',').filter(Boolean);
 const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
@@ -23,7 +25,9 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 (async () => {
   const sm = await (await fetch(BASE + '/sitemap.xml')).text();
   let routes = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace('https://www.pridehire.com', '') || '/');
-  routes = [...new Set([...routes, ...LP.map((s) => `/lp/${s}`), ...UTILITY, '/this-page-does-not-exist'])];
+  // Saudi Arabic pages: when Arabic is only in review preview they are served but not in the sitemap, so every /sa/ar page from content/sa is added (a page that is not served simply fails here)
+  const SA_AR = fs.readdirSync(path.join(__dirname, '..', 'content', 'sa')).filter((x) => x.endsWith('.json') && !x.startsWith('_')).map((x) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'content', 'sa', x), 'utf8'))).filter((p) => p.paths && p.paths.ar && p.id !== 'footer').map((p) => p.paths.ar);
+  routes = [...new Set([...routes, ...LP.map((s) => `/lp/${s}`), ...UTILITY, ...SA_AR, '/this-page-does-not-exist'])];
   if (ONLY.length) routes = routes.filter((r) => ONLY.some((o) => (o.endsWith('$') ? r === o.slice(0, -1) : r.startsWith(o)))); // a trailing $ means this route only, so "/$" is the home page
   const proc = spawn(EDGE, ['--headless=new', '--disable-gpu', '--remote-debugging-port=9779', '--user-data-dir=' + process.env.TEMP + '/edge-browser-audit', 'about:blank'], { stdio: 'ignore' });
   let targets; for (let i = 0; i < 40; i++) { try { targets = await (await fetch('http://127.0.0.1:9779/json/list')).json(); if (targets.length) break; } catch (e) {} await sleep(500); }
@@ -52,7 +56,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
       let infoRaw; for (let t = 0; t < 4 && !infoRaw; t++) { infoRaw = await ev('JSON.stringify({sw:document.documentElement.scrollWidth,iw:window.innerWidth,h1:document.querySelectorAll("h1").length})'); if (!infoRaw) await sleep(1500); } // retry if the page context was replaced by a late navigation
       const info = JSON.parse(infoRaw || '{"sw":0,"iw":0,"h1":0}');
       await ev(AXE);
-      const ax = JSON.parse(await ev("axe.run(document,{runOnly:['wcag2a','wcag2aa','wcag21aa']}).then(r=>JSON.stringify(r.violations.map(v=>v.id+' x'+v.nodes.length)))"));
+      const ax = JSON.parse(await ev("axe.run(document,{runOnly:['wcag2a','wcag2aa','wcag21aa']}).then(r=>JSON.stringify(r.violations.map(v=>v.id+' x'+v.nodes.length+("+VERBOSE+"?' '+v.nodes.map(n=>n.target.join(' ')+' '+((n.any[0]||{}).message||'').slice(0,90)).join(' ; '):''))))"));
       const typo = JSON.parse(await ev(`(() => {
         const justified = [...document.querySelectorAll('p,li,td,dd,blockquote')].filter((e) => e.innerText && e.innerText.trim() && getComputedStyle(e).textAlign === 'justify').length;
         const hashLinks = [...document.querySelectorAll('a')].filter((a) => a.getAttribute('href') === '#').length;

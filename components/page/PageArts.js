@@ -5,11 +5,12 @@ import BRAND from '@/lib/brand';
 // Hero illustrations for the inner pages (pure CSS / SVG, decorative, aria-hidden). Same visual language as the service-page art.
 
 // About: three overlapping cards for our three crafts: a website frame, a design artboard and a WhatsApp chat.
-export function CollageArt() {
+// Saudi pages pass their own address pill and chip word (Arabic DRAFT); the India page passes nothing.
+export function CollageArt({ url = 'yourbusiness.in', chip = 'One team' } = {}) {
   return (
     <Wrap>
       <div className="relative mx-auto aspect-[5/4] w-full">
-        <Win url="yourbusiness.in" className="absolute start-0 top-6 w-[72%]">
+        <Win url={url} className="absolute start-0 top-6 w-[72%]">
           <div className="space-y-2.5 p-4">
             <Bar w="55%" h="h-3" cls="bg-ink-300" />
             <Bar w="85%" /><Bar w="70%" cls="bg-ink-100" />
@@ -28,7 +29,7 @@ export function CollageArt() {
           <span className="ms-auto mt-2 block w-[60%] rounded-md bg-accent-soft p-2"><Bar w="80%" h="h-2" cls="bg-accent" /></span>
         </div>
       </div>
-      <Chip icon="check" label="One team" cls="-top-3 start-[34%]" />
+      <Chip icon="check" label={chip} cls="-top-3 start-[34%]" />
     </Wrap>
   );
 }

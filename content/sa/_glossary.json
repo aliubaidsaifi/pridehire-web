@@ -111,17 +111,6 @@
       "note": "Is there a more natural way locals refer to the three cities together?"
     },
     {
-      "key": "partner",
-      "en": "our partner in Al Khobar",
-      "candidates": [
-        "شريكنا في الخبر"
-      ],
-      "decision": null,
-      "decidedBy": null,
-      "decidedAt": null,
-      "note": "Must NOT imply an office or a Saudi team. Does the wording stay accurate and natural?"
-    },
-    {
       "key": "sfda",
       "en": "SFDA (Saudi Food and Drug Authority)",
       "candidates": [

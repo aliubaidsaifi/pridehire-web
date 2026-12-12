@@ -29,7 +29,7 @@ const walk = (d, out = []) => { for (const e of fs.readdirSync(d, { withFileType
     ['Shopify or WooCommerce setup', 'Up to 25 products added', null, 'Shipping and tax setup', 'Mobile-first design with WhatsApp button and enquiry form', 'Basic SEO setup', 'Training for your team'],
     ['12 social media posts', 'Meta ads campaign management', 'Monthly report', 'WhatsApp support'],
   ];
-  ok('prices: inclusions match the owner list in both markets (payments: UPI/Razorpay vs mada/Apple Pay)', want.every((w, i) => w.every((b, j) => (b === null ? true : g[i].bullets[j] === b && s[i].bullets[j] === b)) && g[i].bullets.length === w.length && s[i].bullets.length === w.length) && /UPI\/Razorpay/.test(g[1].bullets[2]) && /mada\/Apple Pay/.test(s[1].bullets[2]), JSON.stringify(g.map((p) => p.bullets.length)));
+  ok('prices: inclusions match the owner list in both markets (payments: UPI/Razorpay vs mada/Apple Pay)', want.every((w, i) => w.every((b, j) => (b === null ? true : g[i].bullets[j] === b && s[i].bullets[j] === (i === 1 && j === 0 ? 'Shopify, WooCommerce, Salla or Zid setup' : b))) && g[i].bullets.length === w.length && s[i].bullets.length === w.length) && /UPI\/Razorpay/.test(g[1].bullets[2]) && /mada\/Apple Pay/.test(s[1].bullets[2]), JSON.stringify(g.map((p) => p.bullets.length)));
   ok('prices: notes under the website and marketing cards', g[0].note === 'Domain and hosting billed separately.' && g[2].note === 'Ad budget is paid separately to Meta/Google.' && s[0].note === g[0].note && s[2].note === g[2].note);
   const home = await (await fetch(BASE + '/')).text();
   const sv0 = await (await fetch(BASE + '/services/web-development')).text();

@@ -104,7 +104,7 @@ export function Build({ tone, page, L }) {
             <IconChip name={d.icon} />
             <h3 className="mt-5 text-lg font-semibold text-ink">{d.title}</h3>
             <p className="mt-2 text-sm text-muted">{d.body}</p>
-            {d.href && <Link href={d.href} className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-ink hover:underline">{d.cta || 'Learn more'}<Icon name="arrow" className="h-4 w-4 rtl:-scale-x-100" /></Link>}
+            {d.href && <Link href={d.href} className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-ink-dark hover:underline">{d.cta || (L && L.more) || 'Learn more'}<Icon name="arrow" className="h-4 w-4 rtl:-scale-x-100" /></Link>}
           </Reveal>
         ))}
       </ul>
@@ -127,10 +127,10 @@ function Ring({ label, value }) {
   );
 }
 
-export function Perform({ tone, page }) {
+export function Perform({ tone, page, market }) {
   const p = page.rich.perform;
   const lh = LIGHTHOUSE;
-  const rings = lh ? [['Performance', lh.scores.performance], ['Accessibility', lh.scores.accessibility], ['Best practices', lh.scores.bestPractices], ['SEO', lh.scores.seo]] : null;
+  const rings = lh && market !== 'sa' ? [['Performance', lh.scores.performance], ['Accessibility', lh.scores.accessibility], ['Best practices', lh.scores.bestPractices], ['SEO', lh.scores.seo]] : null;
   return (
     <Sec tone={tone} id="perform" labelledby="perform-title">
       <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
@@ -197,7 +197,7 @@ export function Timeline({ tone, page, L }) {
 }
 
 // ---- S6 / S7 tables (real <table>, caption, scope attributes, keyboard-scrollable region)
-function Table({ caption, head, rows, label }) {
+function Table({ caption, head, rows, label, hint = 'Swipe sideways to see every column' }) {
   return (
     <>
       <div className="svc-table-wrap" role="region" aria-label={label} tabIndex={0}>
@@ -214,28 +214,28 @@ function Table({ caption, head, rows, label }) {
           </tbody>
         </table>
       </div>
-      <p className="svc-scroll-hint mt-3 text-xs font-semibold text-muted">Swipe sideways to see every column</p>
+      <p className="svc-scroll-hint mt-3 text-xs font-semibold text-muted">{hint}</p>
     </>
   );
 }
 
-export function Compare({ tone, page, market }) {
+export function Compare({ tone, page, market, L = {} }) {
   const c = page.rich.compare;
   const rows = c.rows.map((r) => { const o = market === 'sa' && c.rowsSa && c.rowsSa[r.option]; const x = o || r; return Array.isArray(x) ? x : [x.option, x.best, x.watch, x.who]; });
   return (
     <Sec tone={tone} id="platforms" labelledby="compare-title">
       <SectionHeader id="compare-title" align="split" eyebrow={c.eyebrow} title={c.title} accent={c.accent} lead={c.lead} />
-      <Table caption={c.caption} head={c.head} rows={rows} label={c.title} />
+      <Table caption={c.caption} head={c.head} rows={rows} label={c.title} hint={L.swipe} />
     </Sec>
   );
 }
 
-export function Cost({ tone, page, ready = false }) { // eyebrow reads COST while prices are hidden and PRICING once real prices exist
+export function Cost({ tone, page, ready = false, L = {} }) { // eyebrow reads COST while prices are hidden and PRICING once real prices exist
   const c = page.rich.cost;
   return (
     <Sec tone={tone} id="pricing" labelledby="cost-title">
-      <SectionHeader id="cost-title" align="split" eyebrow={ready ? 'Pricing' : 'Cost'} title={c.title} accent={c.accent} lead={c.lead} />
-      <Table caption={c.caption} head={c.head} rows={c.rows.map((r) => (Array.isArray(r) ? r : [r.factor, r.small, r.large]))} label={c.title} />
+      <SectionHeader id="cost-title" align="split" eyebrow={ready ? (L.pricingWord || 'Pricing') : (L.costWord || 'Cost')} title={c.title} accent={c.accent} lead={c.lead} />
+      <Table caption={c.caption} head={c.head} rows={c.rows.map((r) => (Array.isArray(r) ? r : [r.factor, r.small, r.large]))} label={c.title} hint={L.swipe} />
     </Sec>
   );
 }
@@ -335,7 +335,7 @@ export function Questions({ tone, page }) {
 }
 
 // ---- S11 areas: stylised map (nodes placed by relative position) + a city index with large numerals
-export function Areas({ tone, page, market }) {
+export function Areas({ tone, page, market, lang = 'en' }) {
   const a = page.rich.areas;
   if (market !== 'sa') {
     // India / global (owner decision 2026-12): no city names or map on the page. A compact "where we work" band; the cities stay in schema areaServed only.
@@ -360,7 +360,7 @@ export function Areas({ tone, page, market }) {
   return (
     <Sec tone={tone} id="areas" labelledby="areas-title">
       <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
-      <div className="svc-card relative aspect-[4/3] w-full overflow-hidden lg:aspect-[16/10]" role="img" aria-label={`${a.title} ${a.accent} ${m.nodes.map((n) => n.name).join(', ')}`}>
+      <div className="svc-card relative aspect-[4/3] w-full overflow-hidden lg:aspect-[16/10]" role="img" aria-label={`${a.title} ${a.accent} ${m.nodes.map((n) => (lang === 'ar' ? n.local : n.name)).join(lang === 'ar' ? '، ' : ', ')}`}>
         <svg aria-hidden className="absolute inset-0 h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none">
           <defs><pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.28" className="fill-ink-300" /></pattern></defs>
           <rect width="100" height="100" fill="url(#dots)" opacity="0.5" />
@@ -370,7 +370,7 @@ export function Areas({ tone, page, market }) {
           <div key={n.name} aria-hidden className="absolute" style={{ left: P[i].x + '%', top: P[i].y + '%' }}>
             <span className="svc-node-glow absolute -left-5 -top-5 block h-10 w-10 rounded-pill bg-accent/30" />
             <span className="absolute -left-2 -top-2 block h-4 w-4 rounded-pill border-2 border-white bg-accent shadow-soft" />
-            <span className="absolute -top-3 whitespace-nowrap text-sm font-semibold text-ink" style={n.side === 'start' ? { right: 16, textAlign: 'right' } : { left: 16 }}>{n.name}</span>
+            <span className="absolute -top-3 whitespace-nowrap text-sm font-semibold text-ink" style={n.side === 'start' ? { right: 16, textAlign: 'right' } : { left: 16 }}>{lang === 'ar' ? n.local : n.name}</span>
           </div>
         ))}
         {m.remote && <span className="absolute bottom-4 end-4 inline-flex items-center gap-2 rounded-pill border border-dashed border-ink-300 bg-white/90 px-4 py-2 text-xs font-semibold text-ink"><Icon name="pin" className="h-4 w-4 text-accent-ink" />{m.remote}</span>}
@@ -381,8 +381,8 @@ export function Areas({ tone, page, market }) {
           {m.nodes.map((n, i) => (
             <li key={n.name}>
               <span className="svc-numeral block text-lg" aria-hidden>{String(i + 1).padStart(2, '0')}</span>
-              <p className="mt-1 text-base font-semibold text-ink">{n.name}</p>
-              <p lang={n.lang} className="text-sm text-muted">{n.local}</p>
+              <p lang={lang === 'ar' ? n.lang : undefined} className="mt-1 text-base font-semibold text-ink">{lang === 'ar' ? n.local : n.name}</p>
+              <p lang={lang === 'ar' ? undefined : n.lang} className="text-sm text-muted">{lang === 'ar' ? n.name : n.local}</p>
             </li>
           ))}
         </ol>

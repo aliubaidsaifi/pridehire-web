@@ -19,14 +19,22 @@
       "kind": "heading",
       "en": {
         "text": "Industrial Website Design for Saudi Companies",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تصميم مواقع صناعية للشركات في السعودية",
@@ -46,11 +54,11 @@
       "kind": "text",
       "en": {
         "text": "Industrial websites for manufacturers, construction companies and suppliers in Saudi Arabia: clear product pages, quote requests, in English or Arabic.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -65,6 +73,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -99,14 +114,22 @@
       "kind": "heading",
       "en": {
         "text": "Industrial website design for companies in Saudi Arabia",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تصميم المواقع الصناعية للشركات في المملكة العربية السعودية",
@@ -126,14 +149,22 @@
       "kind": "answer",
       "en": {
         "text": "We design websites for manufacturers, construction companies and industrial suppliers in Saudi Arabia. They present your products and capabilities clearly, give buyers the details they need, and make it easy to send a quote request, in English, Arabic or both.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "نصمم مواقع للمصانع والمقاولين والموردين الصناعيين في السعودية. تعرض مواقعنا منتجاتك وقدراتك بوضوح، وتمنح المشتري التفاصيل التي يحتاجها، وتسهّل عليه إرسال طلب عرض سعر، بالعربية أو الإنجليزية أو بهما.",
@@ -153,14 +184,22 @@
       "kind": "heading",
       "en": {
         "text": "What makes an industrial website different?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما الذي يميز الموقع الصناعي؟",
@@ -184,14 +223,22 @@
       ],
       "en": {
         "text": "Industrial buyers compare suppliers carefully before they call. The website needs clear product and service pages, the specifications buyers look for, and a simple way to ask for a quote. Decoration matters less than being easy to understand and trust.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "يقارن المشترون الصناعيون بين الموردين بعناية قبل أن يتصلوا. لذلك يحتاج الموقع إلى صفحات واضحة للمنتجات والخدمات، والمواصفات التي يبحث عنها المشتري، وطريقة بسيطة لطلب عرض سعر. الوضوح وبناء الثقة أهم من الزخرفة.",
@@ -211,14 +258,22 @@
       "kind": "heading",
       "en": {
         "text": "What does an industrial website include?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ماذا يتضمن الموقع الصناعي؟",
@@ -242,14 +297,22 @@
       ],
       "en": {
         "text": "Typically a company page, product or service pages, a capabilities section, a contact page and a quote request form. We agree the exact pages with you in writing first, based on what your buyers need to see before they get in touch.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "عادةً صفحة تعريف بالشركة، وصفحات للمنتجات أو الخدمات، وقسم للقدرات، وصفحة تواصل، ونموذج لطلب عرض سعر. نتفق معك كتابةً على الصفحات بالتحديد، بحسب ما يحتاج المشتري إلى رؤيته قبل أن يتواصل معك.",
@@ -269,14 +332,22 @@
       "kind": "heading",
       "en": {
         "text": "Can it be in Arabic as well as English?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "هل يمكن أن يكون بالعربية والإنجليزية؟",
@@ -300,14 +371,22 @@
       ],
       "en": {
         "text": "Yes. Many procurement teams in Saudi Arabia search and read in Arabic, so we can build the same site in both languages with a language switch. Arabic pages are laid out right to left and use Arabic page titles. Each language gets its own page titles and descriptions.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "نعم. كثير من فرق المشتريات في السعودية تبحث وتقرأ بالعربية، لذلك يمكننا بناء الموقع نفسه باللغتين مع زر للتبديل. وتُصمَّم الصفحات العربية من اليمين إلى اليسار بعناوين صفحات عربية. ولكل لغة عناوينها وأوصافها الخاصة.",
@@ -327,14 +406,22 @@
       "kind": "heading",
       "en": {
         "text": "Can buyers send quote requests from the site?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "هل يستطيع المشترون إرسال طلبات الأسعار من الموقع؟",
@@ -358,14 +445,22 @@
       ],
       "en": {
         "text": "Yes. We add a quote request form and a WhatsApp enquiry button, so a buyer can reach you in the way they prefer. We test that each enquiry arrives before the site goes live. You decide who receives the enquiries and in which language.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "نعم. نضيف نموذج طلب عرض سعر وزر استفسار عبر واتساب، ليتواصل المشتري بالطريقة التي يفضلها. ونختبر وصول كل استفسار إليك قبل إطلاق الموقع. وتحدد أنت من يستلم الاستفسارات وبأي لغة.",
@@ -385,14 +480,22 @@
       "kind": "heading",
       "en": {
         "text": "Who needs an industrial website?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "من يحتاج إلى موقع صناعي؟",
@@ -416,14 +519,22 @@
       ],
       "en": {
         "text": "Manufacturers, construction companies, suppliers and service providers that sell to other businesses and are compared with competitors before anyone calls. A clear website helps a buyer see what you supply, what you can handle and how to ask for a quote.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "المصانع وشركات المقاولات والموردون ومقدمو الخدمات الذين يبيعون لأنشطة أخرى ويُقارَنون بمنافسيهم قبل أن يتصل بهم أحد. يساعد الموقع الواضح المشتري على معرفة ما تورده وما تستطيع تنفيذه وكيف يطلب عرض سعر.",
@@ -443,14 +554,22 @@
       "kind": "text",
       "en": {
         "text": "Get your free website audit",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "احصل على تدقيق مجاني لموقعك",
@@ -470,14 +589,22 @@
       "kind": "text",
       "en": {
         "text": "Need the site to bring in enquiries? See [lead generation](/sa/en/b2b-lead-generation).",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تريد أن يجلب الموقع استفسارات؟ تعرّف على [توليد العملاء المحتملين](/sa/ar/b2b-lead-generation).",
@@ -497,14 +624,22 @@
       "kind": "text",
       "en": {
         "text": "Industrial websites",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "المواقع الصناعية",
@@ -524,14 +659,22 @@
       "kind": "heading",
       "en": {
         "text": "What do I receive?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ماذا أتسلم؟",
@@ -555,14 +698,22 @@
       ],
       "en": {
         "text": "A finished website with the pages we agreed in writing, such as company, products or services, capabilities and a quote request form. It can be built in English, Arabic or both. We deliver the website only, not printed catalogues or any physical material.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "موقعًا منجزًا بالصفحات التي اتفقنا عليها كتابةً، مثل صفحة الشركة والمنتجات أو الخدمات والقدرات ونموذج طلب عرض سعر. ويمكن بناؤه بالعربية أو الإنجليزية أو بهما. نسلم الموقع فقط، دون كتالوجات مطبوعة أو أي مواد مادية.",
@@ -582,14 +733,22 @@
       "kind": "heading",
       "en": {
         "text": "What information do you need from me?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما المعلومات التي تحتاجونها مني؟",
@@ -613,14 +772,22 @@
       ],
       "en": {
         "text": "A description of what you make or supply, who buys it, and the details a buyer asks before ordering. Send product or service lists, specifications, your logo and any photos you have. If something is missing, tell us and we will say what is needed.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "وصفًا لما تصنعه أو تورده ومن يشتريه والتفاصيل التي يسأل عنها المشتري قبل الطلب. أرسل قوائم المنتجات أو الخدمات والمواصفات والشعار وما لديك من صور. وإن كان شيء ناقصًا فأخبرنا وسنوضح المطلوب.",
@@ -640,14 +807,22 @@
       "kind": "heading",
       "en": {
         "text": "How do we work together?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف نعمل معًا؟",
@@ -671,14 +846,22 @@
       ],
       "en": {
         "text": "You send us a short description through the contact form or on WhatsApp. We reply with the next step and agree the pages and the scope with you in writing before work starts. The website is built remotely and checked with you before it goes live.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ترسل لنا وصفًا قصيرًا عبر نموذج التواصل أو واتساب. نرد بالخطوة التالية ونتفق معك كتابةً على الصفحات والنطاق قبل بدء العمل. يُبنى الموقع عن بُعد ويُراجَع معك قبل نشره.",
@@ -698,14 +881,22 @@
       "kind": "heading",
       "en": {
         "text": "How do I start?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف أبدأ؟",
@@ -729,14 +920,22 @@
       ],
       "en": {
         "text": "Request a [free website audit](/sa/en/free-audit) or [contact us](/sa/en/contact) with a short description of your products and who buys them. See also our wider [website and software development](/sa/en/website-software-development) services. We reply with the next step and agree the scope with you in writing before any work begins.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:23.270Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:23.270Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "اطلب [تدقيقًا مجانيًا لموقعك](/sa/ar/free-audit) أو [تواصل معنا](/sa/ar/contact) بوصف قصير لمنتجاتك ومن يشتريها. وتعرّف أيضًا على خدماتنا الأوسع في [تطوير المواقع والبرمجيات](/sa/ar/website-software-development). سنرد عليك بالخطوة التالية ونتفق معك كتابةً على النطاق قبل بدء أي عمل.",

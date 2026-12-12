@@ -1,0 +1,434 @@
+{
+  "website-software-development": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:46.454Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:46.454Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "web-development": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:44.301Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:44.301Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "industrial-websites": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:23.270Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:23.270Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "ecommerce-websites": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:16.308Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:16.308Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "landing-pages": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:24.770Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:24.770Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "business-automation": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:12.323Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:12.323Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "seo-digital-growth": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:37.212Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:37.212Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "technical-seo": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:42.712Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:42.712Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "arabic-seo": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:09.907Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:09.907Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "local-seo": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:26.187Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:26.187Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "performance-marketing-lead-generation": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:31.057Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:31.057Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "google-ads": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:20.523Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:20.523Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "meta-ads": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:29.117Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:29.117Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "b2b-lead-generation": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:10.987Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:10.987Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "whatsapp-crm-lead-tracking": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:48.693Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:48.693Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "creative-branding": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:15.171Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:15.171Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "graphic-design": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:17:21.528Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:17:21.528Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "logo-and-branding": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:27.518Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:27.518Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "restaurant-digital-menu": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:35.690Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:35.690Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "qr-menus": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:34.119Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:34.119Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "pricing": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:32.583Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:32.583Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "portfolio": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:31.544Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:31.544Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "about": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:08.218Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:08.218Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  },
+  "articles": {
+    "en": {
+      "status": "approved",
+      "approvedBy": "owner",
+      "approvedAt": "2026-12-12T13:16:08.989Z",
+      "history": [
+        {
+          "event": "approved",
+          "at": "2026-12-12T13:16:08.989Z",
+          "by": "owner",
+          "note": "approved by owner 2026-12-12 — live review"
+        }
+      ]
+    },
+    "ar": {
+      "status": "draft"
+    }
+  }
+}

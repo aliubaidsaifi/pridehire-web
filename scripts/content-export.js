@@ -42,7 +42,7 @@ Some pages explain an official Saudi document, and that document is written in A
 1. Register: right level for a business owner reading about a service — not stiff newspaper MSA, not casual street dialect.
 2. Dialect: would a person from the Eastern Province / Gulf read this naturally? Flag Egyptian or Levantine-sounding words.
 3. Local voice: does it read like a local wrote it, or like a translation from English? Rewrite any sentence that feels translated.
-4. Terminology: fill the glossary sheet once (SEO, Google Ads, ChatGPT, place names, "our partner in Al Khobar"). We follow your choices everywhere.
+4. Terminology: fill the glossary sheet once (SEO, Google Ads, ChatGPT, place names). We follow your choices everywhere.
 5. Latin script: which English terms should stay in Latin letters (e.g. SEO, Google Ads, ChatGPT) and which should be Arabic.
 6. Spelling variants people actually search for (e.g. جوجل / قوقل; الخبر).
 7. Cultural fit and tone: anything that sounds boastful, pushy, over-promising, or inappropriate. We make no guarantees of results.

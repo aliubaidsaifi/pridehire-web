@@ -6,7 +6,7 @@
     "ar": "/sa/ar/about"
   },
   "cluster": "about / company (Saudi)",
-  "notes": "NEW 2026-11-23, all DRAFT. Facts only: Indian agency, works remotely, partner in Al Khobar for in-person meetings, four services, digital design only. NO stats, team photo, office, years, client counts or proof (the global About page has figures that must NOT be copied here).",
+  "notes": "NEW 2026-11-23, all DRAFT. Facts only: Indian agency, works remotely, four services, digital design only. NO stats, team photo, office, years, client counts or proof (the global About page has figures that must NOT be copied here).",
   "ctaHref": "/sa/en/contact",
   "ctaHrefs": {
     "en": "/sa/en/contact",
@@ -20,11 +20,11 @@
       "maxChars": 60,
       "en": {
         "text": "About Pride Hire | Digital Agency for Saudi Businesses",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:08.218Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -39,6 +39,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.613Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:08.218Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -74,11 +81,11 @@
       "maxChars": 160,
       "en": {
         "text": "Pride Hire is an Indian digital agency that builds websites and digital menus, automates workflows and designs for businesses in Saudi Arabia.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:08.218Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -93,6 +100,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.614Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:08.218Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -127,11 +141,11 @@
       "kind": "heading",
       "en": {
         "text": "About Pride Hire: an Indian digital agency serving businesses in Saudi Arabia",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:08.218Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -146,6 +160,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.614Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:08.218Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -180,26 +201,14 @@
       "kind": "answer",
       "en": {
         "text": "Pride Hire is an Indian digital agency. We build websites and software, improve search visibility, run Google and Meta ad campaigns, and design brand material for businesses in Saudi Arabia. We work remotely from India, and everything we deliver is digital.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:08.218Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
-          {
-            "text": "Pride Hire is an Indian digital agency. We build websites and digital menus, automate business workflows with AI agents, and do digital design for businesses in Al Khobar, Dammam and Dhahran. We work remotely, and in-person meetings are available through our partner in Al Khobar.",
-            "replacedAt": "2026-11-30T19:09:48.491Z",
-            "by": "content-rescope-national",
-            "previous": {
-              "reviewStatus": "approved",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-              "approvedAt": "2026-11-24T07:05:59.614Z"
-            }
-          },
           {
             "text": "Pride Hire is an Indian digital agency. We build websites and digital menus, automate business workflows with AI agents, and do digital design for businesses in Saudi Arabia. We work remotely.",
             "replacedAt": "2026-11-30T19:12:02.271Z",
@@ -211,6 +220,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:08.218Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -221,21 +237,9 @@
         "reviewedAt": null,
         "approvedBy": null,
         "approvedAt": null,
-        "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team.",
+        "reviewerNote": null,
         "sources": [],
         "history": [
-          {
-            "text": "Pride Hire وكالة رقمية هندية. نبني المواقع والقوائم الرقمية، ونؤتمت سير العمل بوكلاء الذكاء الاصطناعي، ونصمم رقميًا للشركات في الخبر والدمام والظهران. نعمل عن بُعد، واللقاءات الحضورية متاحة عبر شريكنا في الخبر.",
-            "replacedAt": "2026-11-30T19:09:48.491Z",
-            "by": "content-rescope-national",
-            "previous": {
-              "reviewStatus": "draft",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": null,
-              "approvedAt": null
-            }
-          },
           {
             "text": "Pride Hire وكالة رقمية هندية. نبني المواقع والقوائم الرقمية، ونؤتمت سير العمل بوكلاء الذكاء الاصطناعي، ونصمم رقميًا للشركات في المملكة العربية السعودية. نعمل عن بُعد.",
             "replacedAt": "2026-11-30T19:12:02.272Z",
@@ -288,11 +292,11 @@
       ],
       "en": {
         "text": "Pride Hire is an Indian digital agency. Our team works from India, and we serve businesses in Saudi Arabia remotely. We keep the way we work simple: we tell you what we recommend, agree the scope with you in writing, and only then start the work.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:08.218Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -307,6 +311,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.614Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:08.218Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -372,11 +383,11 @@
       ],
       "en": {
         "text": "We offer four categories of service: [website and software development](/sa/en/website-software-development), [SEO and digital growth](/sa/en/seo-digital-growth), [performance marketing and lead generation](/sa/en/performance-marketing-lead-generation), and [creative and branding solutions](/sa/en/creative-branding). Everything is digital, and we do not print. You can hire us for one service or combine them.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:08.218Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -386,7 +397,7 @@
             "by": "content-relink (link-only: /sa -> /sa/en)"
           },
           {
-            "text": "We offer four services: [website development](/sa/en/web-development), [digital menus for restaurants](/sa/en/restaurant-menu-design), [business automation and AI agents](/sa/en/business-automation), and [digital graphic design](/sa/en/graphic-design). Design is digital only, and we do not print. You can hire us for one service or combine them.",
+            "text": "We offer four services: [website development](/sa/en/web-development), [digital menus for restaurants](/sa/en/restaurant-digital-menu), [business automation and AI agents](/sa/en/business-automation), and [digital graphic design](/sa/en/graphic-design). Design is digital only, and we do not print. You can hire us for one service or combine them.",
             "replacedAt": "2026-11-30T19:12:02.272Z",
             "by": "content-about-scope",
             "previous": {
@@ -396,6 +407,13 @@
               "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
               "approvedAt": "2026-11-24T07:05:59.614Z"
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:08.218Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -461,25 +479,20 @@
       ],
       "en": {
         "text": "Remotely, by phone and WhatsApp. Our team works from India. Because the work is delivered online, it makes no difference to how we work wherever you are in Saudi Arabia. We agree the scope and the deliverables with you in writing before work starts.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:08.218Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
           {
-            "text": "Remotely, by phone and WhatsApp. Our team works from India. If you would rather meet in person, in-person meetings are available through our partner in Al Khobar. Because the work is delivered online, it makes no difference to how we work whether you are in Al Khobar, Dammam, Dhahran or elsewhere in the Eastern Province.",
-            "replacedAt": "2026-11-30T19:09:48.491Z",
-            "by": "content-rescope-national",
-            "previous": {
-              "reviewStatus": "approved",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": "Owner (Ubaid): told me in session on 2026-11-24 that the content is approved",
-              "approvedAt": "2026-11-24T07:05:59.614Z"
-            }
+            "event": "approved",
+            "at": "2026-12-12T13:16:08.218Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -490,22 +503,9 @@
         "reviewedAt": null,
         "approvedBy": null,
         "approvedAt": null,
-        "reviewerNote": "Check \"شريكنا في الخبر\" reads as a partner for in-person meetings only and does not suggest an office or a Saudi team.",
+        "reviewerNote": null,
         "sources": [],
-        "history": [
-          {
-            "text": "عن بُعد، عبر الهاتف وواتساب. يعمل فريقنا من الهند. وإذا فضّلت اللقاء حضوريًا، فاللقاءات الحضورية متاحة عبر شريكنا في الخبر. ولأن العمل يُنجز عبر الإنترنت، فلا فرق في طريقة عملنا سواء كنت في الخبر أو الدمام أو الظهران أو في أي مكان آخر من المنطقة الشرقية.",
-            "replacedAt": "2026-11-30T19:09:48.491Z",
-            "by": "content-rescope-national",
-            "previous": {
-              "reviewStatus": "draft",
-              "reviewedBy": null,
-              "reviewedAt": null,
-              "approvedBy": null,
-              "approvedAt": null
-            }
-          }
-        ]
+        "history": []
       }
     },
     "sections.4.heading": {

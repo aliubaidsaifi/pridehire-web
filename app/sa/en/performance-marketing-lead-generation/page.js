@@ -1,20 +1,8 @@
-import { notFound } from 'next/navigation';
-import SaServicePage from '@/components/SaServicePage';
-import { loadRenderablePage, pageView, isDraftPreview } from '@/lib/market-pages';
-import { saNav } from '@/lib/sa-nav';
-import { buildMetadata } from '@/lib/seo';
+import SaServiceRoute, { saServiceMetadata } from '@/components/SaServiceRoute';
 
-const ID = 'performance-marketing-lead-generation'; // content/sa/performance-marketing-lead-generation.json (en)
-
-export async function generateMetadata() {
-  const page = loadRenderablePage('sa', ID, 'en');
-  if (!page) return {};
-  const v = pageView(page, 'en');
-  return buildMetadata({ title: v.title, description: v.description, path: v.path, market: 'sa', locale: 'en', absoluteTitle: true });
-}
+// content/sa/performance-marketing-lead-generation.json (en) + content/sa/services/*.js, rendered on the shared ServicePage template.
+export const generateMetadata = () => saServiceMetadata('performance-marketing-lead-generation', 'en');
 
 export default function Page() {
-  const page = loadRenderablePage('sa', ID, 'en');
-  if (!page) notFound(); // not approved, or not allowed to render here
-  return <SaServicePage view={pageView(page, 'en')} locale="en-SA" draft={isDraftPreview(page, 'en')} nav={saNav('en')} />;
+  return <SaServiceRoute id="performance-marketing-lead-generation" lang="en" />;
 }

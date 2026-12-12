@@ -162,4 +162,4 @@
   --container-legacy: 78rem; /* the old 1248px container (tailwind max-w-container, .container-px). New pages use --container (1200px) via .container-site. */
 }
 /* Saudi root layouts put .sa-brand on <html>: the separate Saudi coral (DEPRECATED, see above). It already passes contrast, so ink = accent there. */
-.sa-brand { --accent-heading: 214 74 56; --accent: 206 70 57; --accent-dark: 184 58 48; --accent-soft: 253 238 236; --accent-ink: 206 70 57; --accent-ink-dark: 184 58 48; }
+.sa-brand { --accent-heading: 214 74 56; --accent: 206 70 57; --accent-dark: 184 58 48; --accent-soft: 253 238 236; --accent-ink: 184 58 48; --accent-ink-dark: 184 58 48; }

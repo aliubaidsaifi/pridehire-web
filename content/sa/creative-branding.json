@@ -19,14 +19,22 @@
       "kind": "heading",
       "en": {
         "text": "Creative & Branding Solutions for Saudi Businesses",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "الحلول الإبداعية والهوية البصرية للشركات في السعودية",
@@ -46,14 +54,22 @@
       "kind": "text",
       "en": {
         "text": "Graphic design, logo design, corporate branding, restaurant menu design, QR menus and digital brochures for businesses in Saudi Arabia.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تصميم جرافيك وتصميم شعارات وهوية مؤسسية وتصميم قوائم المطاعم وقوائم QR وكتيبات رقمية للشركات في السعودية.",
@@ -73,14 +89,22 @@
       "kind": "heading",
       "en": {
         "text": "Creative and branding solutions for businesses in Saudi Arabia",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "الحلول الإبداعية والهوية البصرية للشركات في المملكة العربية السعودية",
@@ -99,18 +123,38 @@
       "required": true,
       "kind": "answer",
       "en": {
-        "text": "Pride Hire designs the visual side of your business for Saudi Arabia: graphic design, logos, corporate branding, restaurant menus, QR menus, 3D menu design, digital menu boards and digital brochures. Everything we deliver is digital. We agree the scope in writing first.",
-        "reviewStatus": "draft",
+        "text": "Pride Hire designs the visual side of your business for Saudi Arabia: graphic design for social posts, brochures and print and digital creatives, logo and brand identity, and digital menus and QR menus for restaurants and cafés. Everything we deliver is digital files. We agree the scope in writing first.",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "Pride Hire designs the visual side of your business for Saudi Arabia: graphic design, logos, corporate branding, restaurant menus, QR menus, 3D menu design, digital menu boards and digital brochures. Everything we deliver is digital. We agree the scope in writing first.",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
-        "text": "تصمم Pride Hire الجانب البصري لنشاطك في السعودية: التصميم الجرافيكي والشعارات والهوية المؤسسية وقوائم المطاعم وقوائم QR وتصميم القوائم ثلاثية الأبعاد ولوحات القوائم الرقمية والكتيبات الرقمية. كل ما نسلمه رقمي، ونتفق معك كتابةً على النطاق أولًا.",
+        "text": "تصمم Pride Hire الجانب البصري لنشاطك في السعودية: التصميم الجرافيكي لمنشورات التواصل والبروشورات والمواد المطبوعة والرقمية، والشعار والهوية البصرية، والقوائم الرقمية وقوائم QR للمطاعم والمقاهي. كل ما نسلمه ملفات رقمية، ونتفق معك كتابةً على النطاق أولًا.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -118,7 +162,20 @@
         "approvedAt": null,
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "text": "تصمم Pride Hire الجانب البصري لنشاطك في السعودية: التصميم الجرافيكي والشعارات والهوية المؤسسية وقوائم المطاعم وقوائم QR وتصميم القوائم ثلاثية الأبعاد ولوحات القوائم الرقمية والكتيبات الرقمية. كل ما نسلمه رقمي، ونتفق معك كتابةً على النطاق أولًا.",
+            "replacedAt": "2026-12-10T17:32:13.424Z",
+            "by": "sa-round3-dedupe",
+            "previous": {
+              "reviewStatus": "draft",
+              "reviewedBy": null,
+              "reviewedAt": null,
+              "approvedBy": null,
+              "approvedAt": null
+            }
+          }
+        ]
       }
     },
     "sections.1.heading": {
@@ -127,14 +184,22 @@
       "kind": "heading",
       "en": {
         "text": "What creative services do you offer?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما الخدمات الإبداعية التي تقدمونها؟",
@@ -157,17 +222,17 @@
         60
       ],
       "en": {
-        "text": "We offer [graphic design](/sa/en/graphic-design), [logo design and corporate branding](/sa/en/logo-and-branding), [restaurant menu design](/sa/en/restaurant-menu-design) and [QR menus](/sa/en/qr-menus). Each has its own page that explains what is included and what we need from you. You can choose one service or combine several, for example a logo with a menu and a QR code.",
-        "reviewStatus": "draft",
+        "text": "We offer [graphic design](/sa/en/graphic-design), [logo design and corporate branding](/sa/en/logo-and-branding), [restaurant menu design](/sa/en/restaurant-digital-menu) and [QR menus](/sa/en/qr-menus). Each has its own page that explains what is included and what we need from you. You can choose one service or combine several, for example a logo with a menu and a QR code.",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
           {
-            "text": "We offer [graphic design](/sa/en/graphic-design), [logo design and corporate branding](/sa/en/logo-and-branding), [restaurant menu design](/sa/en/restaurant-menu-design) and [QR menus](/sa/en/qr-menus). Each has its own page that explains what is included and what we need from you. Each page explains what is included and what we need from you.",
+            "text": "We offer [graphic design](/sa/en/graphic-design), [logo design and corporate branding](/sa/en/logo-and-branding), [restaurant menu design](/sa/en/restaurant-digital-menu) and [QR menus](/sa/en/qr-menus). Each has its own page that explains what is included and what we need from you. Each page explains what is included and what we need from you.",
             "replacedAt": "2026-12-01T12:59:12.669Z",
             "by": "content-batch-a-corrections",
             "previous": {
@@ -177,6 +242,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -211,14 +283,22 @@
       "kind": "heading",
       "en": {
         "text": "Do you design digital menu boards and brochures?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "هل تصممون لوحات القوائم الرقمية والكتيبات؟",
@@ -242,14 +322,22 @@
       ],
       "en": {
         "text": "Yes, as digital designs: menu boards for screens and brochures as digital files. We deliver the design files only. We do not supply screens, installation or delivery, and we confirm this in writing before work starts. We agree the file formats with you in advance.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "نعم، كتصاميم رقمية: لوحات قوائم للشاشات وكتيبات كملفات رقمية. نسلم ملفات التصميم فقط. لا نوفر الشاشات ولا التركيب ولا التوصيل، ونؤكد ذلك كتابةً قبل بدء العمل. ونتفق معك مسبقًا على صيغ الملفات.",
@@ -269,14 +357,22 @@
       "kind": "heading",
       "en": {
         "text": "Can the design be in Arabic and English?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "هل يمكن أن يكون التصميم بالعربية والإنجليزية؟",
@@ -300,11 +396,11 @@
       ],
       "en": {
         "text": "Tell us which languages you need and we agree it with you in the scope before design begins. Whether a design needs an Arabic version, an English version or both is confirmed with you first, so you know exactly what you will receive.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -319,6 +415,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -353,14 +456,22 @@
       "kind": "heading",
       "en": {
         "text": "Is everything delivered digitally?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "هل يُسلَّم كل شيء رقميًا؟",
@@ -384,14 +495,22 @@
       ],
       "en": {
         "text": "Yes. We deliver digital files and web pages. Printing, physical stands and installation are not part of our service, and we say so clearly in the scope so there are no surprises. That keeps the scope clear for both sides from the start.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "نعم. نسلم ملفات رقمية وصفحات ويب. الطباعة والحوامل المادية والتركيب ليست جزءًا من خدمتنا، ونذكر ذلك بوضوح في النطاق حتى لا تكون هناك مفاجآت. وهذا يُبقي النطاق واضحًا للطرفين منذ البداية.",
@@ -411,14 +530,22 @@
       "kind": "heading",
       "en": {
         "text": "Who needs creative and branding services?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "من يحتاج إلى الخدمات الإبداعية والهوية؟",
@@ -442,14 +569,22 @@
       ],
       "en": {
         "text": "Businesses whose logo, menus, social posts and documents do not look like they belong together, new businesses that need a first identity, and restaurants and cafés that want a clear digital menu. A consistent look helps customers recognise and remember you.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "الأنشطة التي لا تبدو شعاراتها وقوائمها ومنشوراتها ومستنداتها كأنها تنتمي إلى بعضها، والأنشطة الجديدة التي تحتاج إلى هوية أولى، والمطاعم والمقاهي التي تريد قائمة رقمية واضحة. ويساعد المظهر المتسق العملاء على تمييزك وتذكرك.",
@@ -469,14 +604,22 @@
       "kind": "text",
       "en": {
         "text": "Get your free website audit",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "احصل على تدقيق مجاني لموقعك",
@@ -496,14 +639,22 @@
       "kind": "text",
       "en": {
         "text": "Need the brand online? See [website and software development](/sa/en/website-software-development).",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "تريد وضع هويتك على الإنترنت؟ تعرّف على [تطوير المواقع والبرمجيات](/sa/ar/website-software-development).",
@@ -523,14 +674,22 @@
       "kind": "text",
       "en": {
         "text": "Creative & branding solutions",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "الحلول الإبداعية والهوية",
@@ -550,14 +709,22 @@
       "kind": "heading",
       "en": {
         "text": "What do I receive?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ماذا أتسلم؟",
@@ -581,14 +748,22 @@
       ],
       "en": {
         "text": "The digital files agreed in writing for the service you chose, such as a logo, brand colours and fonts, social designs, menu designs or a QR menu. Everything is digital. We do not supply printed material, stands or screens, and the scope says so.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "الملفات الرقمية المتفق عليها كتابةً للخدمة التي اخترتها، مثل شعار وألوان علامة وخطوط وتصاميم للتواصل الاجتماعي وتصاميم قوائم أو قائمة QR. كل شيء رقمي. لا نوفر مواد مطبوعة ولا حوامل ولا شاشات، وينص النطاق على ذلك.",
@@ -608,14 +783,22 @@
       "kind": "heading",
       "en": {
         "text": "What information do you need from me?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما المعلومات التي تحتاجونها مني؟",
@@ -639,14 +822,22 @@
       ],
       "en": {
         "text": "What your business does, who your customers are, the look you like and dislike, and any logo, photos or menu text you already have. For menus, send the dishes and prices. Tell us which languages the design needs to support.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "ما يقدمه نشاطك ومن هم عملاؤك والمظهر الذي تحبه والذي لا تحبه وما لديك من شعار أو صور أو نصوص القائمة. وللقوائم أرسل الأطباق والأسعار. وأخبرنا باللغات التي يجب أن يدعمها التصميم.",
@@ -666,14 +857,22 @@
       "kind": "heading",
       "en": {
         "text": "How do we work together?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف نعمل معًا؟",
@@ -697,11 +896,11 @@
       ],
       "en": {
         "text": "Contact us through the form or on WhatsApp. We reply with the next step and agree the scope in writing before design begins. The work is delivered remotely by our team in India. Tell us what you need and which languages the design must support.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -716,6 +915,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
@@ -750,14 +956,22 @@
       "kind": "heading",
       "en": {
         "text": "How do I start?",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
-        "history": []
+        "history": [
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
+          }
+        ]
       },
       "ar": {
         "text": "كيف أبدأ؟",
@@ -781,11 +995,11 @@
       ],
       "en": {
         "text": "Send us a short description of your business and what you need through the [contact page](/sa/en/contact), or request a [free website audit](/sa/en/free-audit). We reply with the next step and agree the scope with you in writing before any work begins. Tell us which languages you need and whether you already have a logo.",
-        "reviewStatus": "draft",
+        "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": null,
-        "approvedAt": null,
+        "approvedBy": "owner",
+        "approvedAt": "2026-12-12T13:16:15.171Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -800,6 +1014,13 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "event": "approved",
+            "at": "2026-12-12T13:16:15.171Z",
+            "by": "owner",
+            "note": "approved by owner 2026-12-12 — live review",
+            "from": "draft"
           }
         ]
       },
