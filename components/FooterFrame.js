@@ -29,5 +29,5 @@ export default function FooterFrame({ top = null, columns, bottom }) {
   );
 }
 
-export const FooterHeading = ({ children }) => <p className="flex h-10 items-center font-display text-xs font-semibold uppercase tracking-wider text-white">{children}</p>;
+export const FooterHeading = ({ children, className = '' }) => <p className={`flex h-10 items-center font-display text-xs font-semibold uppercase tracking-wider text-white ${className}`}>{children}</p>;
 export const footerLink = 'text-sm text-white/70 transition-colors hover:text-white';

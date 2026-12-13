@@ -93,6 +93,24 @@ export function SaServiceSchema({ path, name, description, locale = 'en-SA' }) {
   }));
 }
 
+/** Service node of a city landing page: areaServed is the CITY (and its country), the parent service page is linked via isRelatedTo. No ratings, prices or results. */
+export function CityAreaSchema({ name, description, path, city, market = 'global', parentPath, locale = 'en' }) {
+  const m = MARKETS[market === 'sa' ? 'sa' : 'in'];
+  const region = market === 'sa' ? 'Eastern Province' : 'Uttar Pradesh';
+  return ld(dropNulls({
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${absoluteUrl(path)}#service`,
+    name,
+    description,
+    provider: { '@id': `${BASE}/#organization` },
+    areaServed: { '@type': 'City', name: city, address: { '@type': 'PostalAddress', addressRegion: region, addressCountry: m.country } },
+    url: absoluteUrl(path),
+    isRelatedTo: parentPath ? { '@type': 'Service', url: absoluteUrl(parentPath) } : undefined,
+    availableChannel: { '@type': 'ServiceChannel', serviceUrl: absoluteUrl(path), availableLanguage: String(locale).startsWith('ar') ? 'ar' : 'en' },
+  }));
+}
+
 /** WebPage node carrying a real dateModified (from lib/content-dates.js, never the build time). */
 export function WebPageSchema({ path, name, description, type = 'WebPage', locale = 'en', lastReviewed }) {
   const modified = getLastModified(path);

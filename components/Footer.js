@@ -11,6 +11,7 @@ import S from '@/content/in/services';
 import Icon from '@/components/Icons';
 import BRAND from '@/lib/brand';
 import { copyFor } from '@/lib/sa-home-copy';
+import { cityFooterLinks } from '@/lib/city-pages';
 
 // Global / India footer (docs/design/SERVICE-PAGE-BRIEF.md): a large call to action, four columns (brand + contact, Services, Company, Areas we serve), the legal row with the
 // market switch, and the giant outlined wordmark (FooterFrame). The Saudi pages (/sa/en, /sa/ar) use THIS footer with a Saudi branch (market="sa" + nav + strings): same layout, spacing and sizes, but Saudi labels in the page language, links only to /sa pages,
@@ -26,6 +27,7 @@ export default function Footer({ market = 'global', nav = null, strings = {} }) 
   if (market === 'sa' && nav) return <SaudiFooter nav={nav} strings={strings} />;
   const inSwitch = inFooterLink({ market: 'global', locale: 'en' });
   const saSwitch = saFooterLink({ market: 'global', locale: 'en' });
+  const locations = cityFooterLinks({ market: 'global', locale: 'en' });
   const areaNames = BRAND.regionList; // owner decision 2026-12: no city names in the visible footer (cities stay in schema areaServed)
   const year = BRAND.copyrightYear();
   const legal = 'link-underline hover:text-white';
@@ -60,6 +62,12 @@ export default function Footer({ market = 'global', nav = null, strings = {} }) 
       <div>
         <FooterHeading>Areas we serve</FooterHeading>
         <ul className="mt-3 space-y-3">{areaNames.map((a) => <li key={a} className="py-0.5 text-sm text-white/70">{a}</li>)}{inSwitch && <li><Link href={inSwitch.href} className={footerLink}>{inSwitch.label}</Link></li>}</ul>
+      {locations && (
+          <>
+            <FooterHeading className="mt-8">{locations.heading}</FooterHeading>
+            <ul className="mt-3 space-y-3">{locations.groups[0].items.map((l) => <li key={l.href}><Link href={l.href} className={footerLink}>{l.label}</Link></li>)}</ul>
+          </>
+        )}
       </div>
     </>
   );
@@ -94,6 +102,7 @@ function SaudiFooter({ nav, strings }) {
   const services = nav.categories && nav.categories.length ? nav.categories : nav.items;
   const company = [nav.company, nav.portfolio, nav.pricing, nav.blog, nav.contact].filter(Boolean);
   const areas = [c.area1, c.area2, c.area3];
+  const locations = cityFooterLinks({ market: 'sa', locale: ar ? 'ar' : 'en' });
   const year = BRAND.copyrightYear();
   const legal = 'link-underline hover:text-white';
   const top = nav.cta ? { heading: c.footHeading, accent: c.footAccent, primary: nav.cta, whatsapp: { href: wa, label: c.footWa } } : null;
@@ -131,6 +140,12 @@ function SaudiFooter({ nav, strings }) {
       <div>
         <FooterHeading>{c.areasEyebrow}</FooterHeading>
         <ul className="mt-3 space-y-3">{areas.map((a) => <li key={a} className="py-0.5 text-sm text-white/70">{a}</li>)}</ul>
+      {locations && (
+          <>
+            <FooterHeading className="mt-8">{locations.heading}</FooterHeading>
+            <ul className="mt-3 space-y-3">{locations.groups[0].items.map((l) => <li key={l.href}><Link href={l.href} className={footerLink}>{l.label}</Link></li>)}</ul>
+          </>
+        )}
       </div>
     </>
   );

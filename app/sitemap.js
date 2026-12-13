@@ -7,6 +7,7 @@ import { STATIC_PAGES } from '@/lib/public-pages';
 import { liveMarketPages } from '@/lib/llms';
 import C from '@/lib/content-review';
 import { MARKETS } from '@/lib/markets';
+import { publicCityPaths } from '@/lib/city-pages';
 
 // Emits ONLY final, canonical-host (www) URLs — nothing here redirects. lastmod is a real content date or omitted
 // (never the build time). Every entry carries the hreflang alternates (self + any live locale equivalents) from lib/locale-pages.js.
@@ -46,7 +47,9 @@ export default function sitemap() {
       arPages.push(entry({ path: page.paths.ar, priority: 0.8, freq: 'monthly', market: m, locale: 'ar' }));
     }
   }
-  const all = [...staticPages, ...servicePages, ...blogPosts, ...marketPages, ...arPages];
+  // City landing pages (content/cities): India and Saudi English. Arabic city pages are drafts (noindex) and are never listed.
+  const cityPages = publicCityPaths().map((p) => entry({ path: p.path, priority: 0.7, freq: 'monthly', market: p.market, locale: p.locale }));
+  const all = [...staticPages, ...servicePages, ...blogPosts, ...marketPages, ...cityPages, ...arPages];
   // stdout (not console.*, which production builds strip) so a silent gap is visible in the build log
   process.stdout.write(`[sitemap] ${all.length} URLs; lastmod sources: ${JSON.stringify(lastmodSources)}
 `);

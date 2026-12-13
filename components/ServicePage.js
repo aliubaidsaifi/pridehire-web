@@ -5,7 +5,8 @@ import HomeLeadCta from '@/components/HomeLeadCta';
 import SubNav from '@/components/service/SubNav';
 import MobileBar from '@/components/service/MobileBar';
 import { proofShot, RichHero, OverviewHero, Marquee, Build, Perform, Timeline, Compare, Cost, Integrations, Proof, Questions, Areas, Guides, CardGrid, HubCards, Industries } from '@/components/service/Sections';
-import { WebPageSchema, ServiceSchema, SaServiceSchema, BreadcrumbSchema } from '@/components/Schema';
+import { WebPageSchema, ServiceSchema, SaServiceSchema, CityAreaSchema, BreadcrumbSchema } from '@/components/Schema';
+import CityExtras from '@/components/service/CityExtras';
 import { SITE } from '@/lib/site';
 import { waLink, pricingReady, contactFor } from '@/lib/markets';
 import { getAllPosts } from '@/lib/blog';
@@ -28,7 +29,7 @@ const L_EN = {
 
 // Saudi pages (lib/sa-services.js) pass: `lang` (en | ar), `crumbs` (Home > hub > page), `subs` (hub children), `services` (lead-form service names), `leadCta` ({cta, form}, the closing panel's own
 // copy), and `pricing` (a ready element, English only until the Arabic copy is reviewed; null = none). India passes none of them and behaves exactly as before.
-export default function ServicePage({ page, market = 'global', labels = {}, homeHref = '/', servicesHref = '/services', ctaHref = '/free-audit', whatsappHref, lang = 'en', crumbs: crumbsProp, subs: subsProp, services, leadCta, pricing }) {
+export default function ServicePage({ page, market = 'global', labels = {}, homeHref = '/', servicesHref = '/services', ctaHref = '/free-audit', whatsappHref, lang = 'en', crumbs: crumbsProp, subs: subsProp, services, leadCta, pricing, extras }) {
   const L = { ...L_EN, ...labels };
   const R = page.rich || {};
   const isOverview = page.kind === 'overview';
@@ -59,6 +60,7 @@ export default function ServicePage({ page, market = 'global', labels = {}, home
     R.proof && proofShot(page) ? <Proof key="proof" page={page} /> : null, // only when a real project exists for this service
     R.questions ? <Questions key="questions" page={page} /> : null,
     R.areas ? <Areas key="areas" page={page} market={market} lang={lang} /> : null,
+    extras ? <CityExtras key="city" extras={extras} /> : null, // city landing pages: local context + links to the parent service and the sibling city pages
     faq,
     posts.length >= 3 ? <Guides key="guides" posts={posts} L={L} /> : null,
     cta,
@@ -72,7 +74,8 @@ export default function ServicePage({ page, market = 'global', labels = {}, home
   return (
     <>
       <WebPageSchema path={page.path} name={page.title} description={page.description} locale={market === 'sa' ? (lang === 'ar' ? 'ar-SA' : 'en-SA') : 'en'} />
-      {!isOverview && !(market === 'sa' && page.kind === 'hub') && (market === 'sa'
+      {extras && <CityAreaSchema name={page.title} description={page.description} path={page.path} city={extras.cityName} market={market} parentPath={extras.parent.href} locale={market === 'sa' ? (lang === 'ar' ? 'ar-SA' : 'en-SA') : 'en-IN'} />}
+      {!extras && !isOverview && !(market === 'sa' && page.kind === 'hub') && (market === 'sa'
         ? <SaServiceSchema name={page.title} description={page.description} path={page.path} locale={lang === 'ar' ? 'ar-SA' : 'en-SA'} />
         : <ServiceSchema name={page.title} description={page.description} path={page.path} />)}
       <BreadcrumbSchema items={crumbs} />

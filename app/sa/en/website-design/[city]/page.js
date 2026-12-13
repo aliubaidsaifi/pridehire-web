@@ -1,0 +1,10 @@
+import CityRoute, { cityMetadata, saStaticParams } from '@/components/CityRoute';
+
+// Saudi city landing page (en): /sa/en/website-design/<al-khobar|dammam|dhahran>. Content: content/cities/index.js. Arabic is a DRAFT (noindex while sa.ar is not live).
+export const dynamicParams = false;
+export const generateStaticParams = () => saStaticParams('website-design');
+export const generateMetadata = ({ params }) => cityMetadata({ params, market: 'sa', service: 'website-design', lang: 'en' });
+
+export default function Page({ params }) {
+  return <CityRoute params={params} market="sa" service="website-design" lang="en" />;
+}
