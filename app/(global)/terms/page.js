@@ -1,4 +1,5 @@
 import { SITE } from '@/lib/site';
+import { WebPageSchema } from '@/components/Schema';
 import LegalPage from '@/components/page/LegalPage';
 import { buildMetadata } from '@/lib/seo';
 
@@ -21,8 +22,11 @@ const SECTIONS = [
 
 export default function TermsPage() {
   return (
+    <>
+    <WebPageSchema path="/terms" name="Terms of Service" description="Pride Hire's terms of service." />
     <LegalPage title="Terms of Service" updated={UPDATED} sections={SECTIONS} boxTitle="Questions?">
       <>Email <a href={`mailto:${SITE.contactEmail}`} className="link-underline font-semibold text-ink">{SITE.contactEmail}</a> — we&apos;ll explain anything in plain English.</>
     </LegalPage>
+    </>
   );
 }

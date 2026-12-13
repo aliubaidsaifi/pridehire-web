@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { WebPageSchema } from '@/components/Schema';
 import BlogGrid from '@/components/BlogGrid';
 import { Sec } from '@/components/service/Sections';
 import { getAllPosts } from '@/lib/blog';
@@ -11,6 +12,7 @@ export default function BlogPage() {
 
   return (
     <>
+      <WebPageSchema path="/blog" name="Blog" description="Articles for business owners from Pride Hire." type="CollectionPage" />
       <section className="svc-hero pb-14 pt-32 text-center lg:pb-16 lg:pt-44">
         <div className="container-site">
           <p className="eyebrow justify-center">Blog</p>

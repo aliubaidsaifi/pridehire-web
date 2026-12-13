@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { WebPageSchema } from '@/components/Schema';
 import SectionHeader from '@/components/SectionHeader';
 import PortfolioFilter from '@/components/page/PortfolioFilter';
 import Icon from '@/components/Icons';
@@ -12,6 +13,7 @@ export const metadata = buildMetadata({ title: 'Our Work | Websites & Design Pro
 export default function PortfolioPage() {
   return (
     <>
+      <WebPageSchema path="/portfolio" name="Portfolio" description="Projects built by Pride Hire." />
       <section className="svc-hero pb-16 pt-32 text-center lg:pb-20 lg:pt-44">
         <div className="container-site">
           <p className="eyebrow justify-center">Portfolio</p>

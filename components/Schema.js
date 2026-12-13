@@ -6,6 +6,12 @@ const BASE = CANONICAL_HOST;
 const ld = (schema) => <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
 const dropNulls = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== null && v !== undefined && v !== ''));
 
+/** The founder, one Person node reused by Organization.founder and by every Article author. Real person (lib/team.js); LinkedIn/photo added only when supplied there. */
+export const FOUNDER = { name: 'Ubaid Saifi', jobTitle: 'Founder', slug: 'ubaid-saifi' };
+export function founderPerson() {
+  return dropNulls({ '@type': 'Person', '@id': `${BASE}/#founder`, name: FOUNDER.name, jobTitle: FOUNDER.jobTitle, url: absoluteUrl('/about'), worksFor: { '@id': `${BASE}/#organization` } });
+}
+
 /** Countries we actively serve (market.serving === true). Drives Organization.areaServed and Service.areaServed. */
 export function servedCountries() {
   return Object.values(MARKETS).filter((m) => m.serving && m.country).map((m) => ({ '@type': 'Country', name: COUNTRY_NAMES[m.country] || m.country }));
@@ -45,6 +51,7 @@ export function OrganizationSchema() {
     email: ORG.email,
     identifier: { '@type': 'PropertyValue', name: 'Udyam Registration Number', value: ORG.udyam },
     address: { '@type': 'PostalAddress', ...dropNulls(ORG.address) },
+    founder: founderPerson(),
     areaServed: served.length ? served : undefined,
     contactPoint: contactPoints(),
     sameAs: ORG.sameAs,
@@ -112,9 +119,16 @@ export function CityAreaSchema({ name, description, path, city, market = 'global
 }
 
 /** WebPage node carrying a real dateModified (from lib/content-dates.js, never the build time). */
-export function WebPageSchema({ path, name, description, type = 'WebPage', locale = 'en', lastReviewed }) {
+export function WebPageSchema({ path, name, description, type = 'WebPage', locale = 'en', lastReviewed, crumbs, crumbName }) {
   const modified = getLastModified(path);
-  return ld(dropNulls({
+  // BreadcrumbList on every page: a top-level page gets Home > this page automatically; pages that build their own trail pass `crumbs={false}` (or their own list).
+  const isRoot = path === '/' || path === '/sa/en' || path === '/sa/ar';
+  const ar = String(locale).startsWith('ar');
+  const home = path.startsWith('/sa/') ? { name: ar ? 'الرئيسية' : 'Home', path: ar ? '/sa/ar' : '/sa/en' } : { name: 'Home', path: '/' };
+  const trail = crumbs === false || isRoot ? null : (crumbs || [home, { name: crumbName || name, path }]);
+  return (<>
+    {trail && <BreadcrumbSchema items={trail} />}
+    {ld(dropNulls({
     '@context': 'https://schema.org',
     '@type': type,
     '@id': `${absoluteUrl(path)}#webpage`,
@@ -126,7 +140,8 @@ export function WebPageSchema({ path, name, description, type = 'WebPage', local
     about: { '@id': `${BASE}/#organization` },
     dateModified: modified || undefined,
     lastReviewed: lastReviewed || undefined, // only passed for pages that show a visible "reviewed" line
-  }));
+    }))}
+  </>);
 }
 
 export function FaqSchema({ faqs = [] }) {

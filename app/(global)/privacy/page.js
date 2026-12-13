@@ -1,4 +1,5 @@
 import { SITE } from '@/lib/site';
+import { WebPageSchema } from '@/components/Schema';
 import LegalPage from '@/components/page/LegalPage';
 import { buildMetadata } from '@/lib/seo';
 import BRAND from '@/lib/brand';
@@ -50,8 +51,11 @@ const SECTIONS = [
 
 export default function PrivacyPage() {
   return (
+    <>
+    <WebPageSchema path="/privacy" name="Privacy Policy" description="How Pride Hire handles your data." />
     <LegalPage title="Privacy Policy" updated={UPDATED} sections={SECTIONS} boxTitle="Questions about your data?">
       <>Email us at <a href={`mailto:${SITE.contactEmail}`} className="link-underline font-semibold text-ink">{SITE.contactEmail}</a> and we&apos;ll get back to you {BRAND.replyTime}.</>
     </LegalPage>
+    </>
   );
 }
