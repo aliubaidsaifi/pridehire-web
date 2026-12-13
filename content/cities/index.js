@@ -2,7 +2,7 @@
 //   India (global market, English):  /website-design-muzaffarnagar, /website-design-meerut, /graphic-design-muzaffarnagar, /digital-marketing-muzaffarnagar
 //   Saudi English:                   /sa/en/restaurant-digital-menu/{al-khobar,dammam,dhahran}, /sa/en/website-design/{al-khobar,dammam,dhahran}
 //   Saudi Arabic (DRAFT, served only while sa.ar is 'preview', always noindex; needs native review): the same six pages under /sa/ar.
-// Rules: no invented clients, numbers or statistics; no in-person claims for Saudi; no GST; prices come from PRICING at render time via {{price:<id>}} / {{inr:<id>}} tokens.
+// Rules: no invented clients, numbers or statistics; no in-person claims for Saudi; prices come from PRICING at render time via {{price:<id>}} / {{inr:<id>}} tokens.
 // Local context is limited to well-known public facts about each place (what the area is known for), never claims about our own presence there beyond what the site already says.
 // CJS on purpose: node scripts (tests, validation) require this file directly.
 

@@ -45,7 +45,7 @@ export default function HomeServices({ groups, tone, eyebrow = 'Services', title
                           </li>
                         ))}
                       </ul>
-                      <Link href={s.href} className={`mt-5 inline-flex items-center gap-2 text-sm font-semibold ${small} hover:text-accent-ink-dark`}>{s.learn || learn} <Icon name="arrow" className="h-4 w-4 rtl:-scale-x-100" /></Link>
+                      <Link href={s.href} className={`mt-5 inline-flex items-center gap-2 text-sm font-semibold ${small} hover:text-accent-ink-dark`}>{s.learn || learn}<span className="sr-only">: {s.title}</span> <Icon name="arrow" className="h-4 w-4 rtl:-scale-x-100" /></Link>
                     </div>
                   </div>
                 </div>
