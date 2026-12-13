@@ -12,6 +12,9 @@ import { waLink, pricingReady, contactFor } from '@/lib/markets';
 import { getAllPosts } from '@/lib/blog';
 import S from '@/content/in/services';
 import BRAND from '@/lib/brand';
+import FromOurWork from '@/components/FromOurWork';
+import { experienceFor } from '@/lib/experience';
+import BL from '@/lib/blog-links';
 
 // The ONE service page template (India now; market, labels and links are props so the Saudi pages reuse it with content/sa later). Every service page renders the same
 // sections in the same order (docs/design/SERVICE-PAGE-BRIEF.md): hero (split, CSS illustration), sticky sub-nav, tech marquee, what we deliver, why it works, process timeline,
@@ -38,7 +41,9 @@ export default function ServicePage({ page, market = 'global', labels = {}, home
   const hub = !crumbsProp && page.kind === 'sub' ? S.BY_PATH[page.hub] : null;
   const subs = subsProp || S.subsOf(page);
   const crumbs = crumbsProp || [{ name: L.home, path: homeHref }, ...(isOverview ? [] : [{ name: L.services, path: servicesHref }]), ...(hub ? [{ name: hub.menuTitle, path: hub.path }] : []), { name: isOverview ? L.services : page.menuTitle, path: page.path }];
-  const posts = (R.guides || []).map((slug) => getAllPosts().find((p) => p.slug === slug)).filter(Boolean);
+  // India service pages: the two "Related guides" come from lib/blog-links.js (a published-post check lives in scripts/test-internal-links.js)
+  const guideSlugs = market === 'sa' ? (R.guides || []) : (BL.SERVICE_GUIDES[page.path] || R.guides || []);
+  const posts = guideSlugs.map((slug) => getAllPosts().find((p) => p.slug === slug)).filter(Boolean);
   const faq = <HomeFaq key="faq" numbered faqs={page.faqs} whatsappHref={wa} labels={{ eyebrow: L.faq, title: L.faqTitle || (isOverview ? 'Straight' : 'Your questions,'), accent: L.faqAccent || (isOverview ? 'answers.' : 'answered.'), lead: L.faqLead, ask: L.ask, wa: L.whatsapp }} />;
   const cta = <HomeLeadCta coral key="cta" services={services || S.HUBS.map((h) => h.menuTitle)} defaultService={(R.cta && R.cta.service) || ''} cta={leadCta ? leadCta.cta : (R.cta ? { title: R.cta.title, accent: R.cta.accent } : undefined)} form={leadCta ? leadCta.form : undefined} />;
 
@@ -60,9 +65,10 @@ export default function ServicePage({ page, market = 'global', labels = {}, home
     R.proof && proofShot(page) ? <Proof key="proof" page={page} /> : null, // only when a real project exists for this service
     R.questions ? <Questions key="questions" page={page} /> : null,
     R.areas ? <Areas key="areas" page={page} market={market} lang={lang} /> : null,
+    ...(experienceFor(page.path, market).length ? [<FromOurWork key="exp" items={experienceFor(page.path, market)} />] : []),
     extras ? <CityExtras key="city" extras={extras} /> : null, // city landing pages: local context + links to the parent service and the sibling city pages
     faq,
-    posts.length >= 3 ? <Guides key="guides" posts={posts} L={L} /> : null,
+    posts.length >= 2 ? <Guides key="guides" posts={posts} L={L} /> : null,
     cta,
   ];
   const list = sections.filter(Boolean);
@@ -73,7 +79,7 @@ export default function ServicePage({ page, market = 'global', labels = {}, home
 
   return (
     <>
-      <WebPageSchema path={page.path} name={page.title} description={page.description} locale={market === 'sa' ? (lang === 'ar' ? 'ar-SA' : 'en-SA') : 'en'} />
+      <WebPageSchema crumbs={false} path={page.path} name={page.title} description={page.description} locale={market === 'sa' ? (lang === 'ar' ? 'ar-SA' : 'en-SA') : 'en'} />
       {extras && <CityAreaSchema name={page.title} description={page.description} path={page.path} city={extras.cityName} market={market} parentPath={extras.parent.href} locale={market === 'sa' ? (lang === 'ar' ? 'ar-SA' : 'en-SA') : 'en-IN'} />}
       {!extras && !isOverview && !(market === 'sa' && page.kind === 'hub') && (market === 'sa'
         ? <SaServiceSchema name={page.title} description={page.description} path={page.path} locale={lang === 'ar' ? 'ar-SA' : 'en-SA'} />

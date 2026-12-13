@@ -37,7 +37,7 @@ export default function SaArticlePage({ id, lang = 'en' }) {
 
   return (
     <>
-      <WebPageSchema path={view.path} name={view.h1} description={view.description} locale={ar ? 'ar-SA' : 'en-SA'} lastReviewed={view.reviewedDate || undefined} />
+      <WebPageSchema crumbs={false} path={view.path} name={view.h1} description={view.description} locale={ar ? 'ar-SA' : 'en-SA'} lastReviewed={view.reviewedDate || undefined} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(article) }} />
       {allQuestions && <FaqSchema faqs={view.sections.map((s) => ({ q: s.heading, a: s.answer }))} />}
       <BreadcrumbSchema items={[{ name: L.home, path: base }, ...(blog ? [{ name: blog.label, path: blog.href }] : []), { name: view.h1, path: view.path }]} />

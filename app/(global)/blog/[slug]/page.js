@@ -4,13 +4,20 @@ import Icon from '@/components/Icons';
 import SectionHeader from '@/components/SectionHeader';
 import BlogCover from '@/components/BlogCover';
 import { Sec } from '@/components/service/Sections';
-import { BreadcrumbSchema } from '@/components/Schema';
+import { BreadcrumbSchema, founderPerson } from '@/components/Schema';
 import ShareLinks from '@/components/ShareLinks';
 import { getAllPosts, getPost } from '@/lib/blog';
 import { SERVICES } from '@/lib/site';
 import { buildMetadata } from '@/lib/seo';
-import { absoluteUrl } from '@/lib/markets';
+import { absoluteUrl, CANONICAL_HOST } from '@/lib/markets';
 import { getLastModified } from '@/lib/content-dates';
+import S from '@/content/in/services';
+import BL from '@/lib/blog-links';
+import { findInPage, copyOf } from '@/lib/city-pages';
+import { experienceFor } from '@/lib/experience';
+import FromOurWork from '@/components/FromOurWork';
+import { FOUNDER } from '@/components/Schema';
+import T from '@/lib/team';
 
 // Related-services box at the end of a post, by category (falls back to the free audit).
 const RELATED = {
@@ -60,6 +67,17 @@ export default async function BlogPost({ params }) {
   const { html, toc } = withToc(post.html);
   // Related service: the post's own `related` front-matter path (a service page), else by category, else the free audit.
   const svc = post.meta.related && SERVICES.find((x) => x.path === post.meta.related);
+  // Internal links: TWO service pages and ONE city page per post (lib/blog-links.js; the post's own front matter `services` / `city` wins).
+  const plan = BL.POST_LINKS[slug] || {};
+  const svcPaths = Array.isArray(post.meta.services) ? post.meta.services : plan.services || [];
+  const cityPath = post.meta.city || plan.city || null;
+  const cityPage = cityPath ? findInPage(cityPath) : null;
+  const relLinks = [
+    ...svcPaths.map((p) => S.BY_PATH[p]).filter(Boolean).map((s) => ({ href: s.path, title: s.menuTitle, text: s.outcome, kind: 'Service' })),
+    ...(cityPage ? [{ href: cityPage.path, title: copyOf(cityPage, 'en').title, text: copyOf(cityPage, 'en').description, kind: 'Near you' }] : []),
+  ];
+  const founder = T.visibleMembers().find((m) => m.name === FOUNDER.name);
+  const exp = experienceFor(`/blog/${slug}`);
   const rel = svc ? { href: svc.path, title: svc.title, text: svc.outcome } : RELATED[post.meta.category] || FALLBACK;
   // FAQ: `faq: [{ q, a }]` in the front matter is shown after the article AND used for the FAQPage schema, so the two can never differ.
   const faq = Array.isArray(post.meta.faq) ? post.meta.faq.filter((x) => x && x.q && x.a) : [];
@@ -72,8 +90,8 @@ export default async function BlogPost({ params }) {
     description: post.meta.excerpt,
     datePublished: post.meta.date,
     dateModified: getLastModified(`/blog/${slug}`),
-    author: { '@type': 'Organization', name: 'Pride Hire' },
-    publisher: { '@type': 'Organization', name: 'Pride Hire' },
+    author: founderPerson(),
+    publisher: { '@type': 'Organization', '@id': `${CANONICAL_HOST}/#organization`, name: 'Pride Hire' },
     mainEntityOfPage: absoluteUrl(`/blog/${slug}`),
   };
 
@@ -106,7 +124,7 @@ export default async function BlogPost({ params }) {
             {post.meta.excerpt && <p className="lead mt-6">{post.meta.excerpt}</p>}
             <p className="mt-6 flex items-center gap-3 text-sm font-semibold text-ink">
               <span className="icon-chip !h-9 !w-9 !rounded-pill"><Icon name="users" className="h-4 w-4" /></span>
-              Pride Hire team
+              By {FOUNDER.name}, {FOUNDER.jobTitle}
             </p>
           </div>
         </div>
@@ -133,6 +151,22 @@ export default async function BlogPost({ params }) {
                 {faq.map((x) => (<div key={x.q}><h3>{x.q}</h3><p>{x.a}</p></div>))}
               </section>
             )}
+            {exp.length > 0 && <div className="mt-14"><FromOurWork items={exp} /></div>}
+            {relLinks.length > 0 ? (
+              <aside aria-label="Related services and locations" className="svc-card mt-14 p-6">
+                <p className="text-xs font-semibold uppercase tracking-wider text-muted">Related</p>
+                <ul className="mt-4 divide-y divide-line-warm">
+                  {relLinks.map((l) => (
+                    <li key={l.href}>
+                      <Link href={l.href} className="group flex items-center justify-between gap-4 py-4">
+                        <span><span className="block text-xs font-semibold uppercase tracking-wider text-accent-ink-dark">{l.kind}</span><span className="mt-1 block text-lg font-semibold text-ink group-hover:text-accent-ink-dark">{l.title}</span></span>
+                        <Icon name="arrow" className="h-4 w-4 flex-none rtl:-scale-x-100" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </aside>
+            ) : (
             <aside aria-label="Related service" className="svc-card mt-14 flex flex-col gap-5 p-6 sm:flex-row sm:items-center sm:justify-between">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-wider text-muted">Related service</p>
@@ -140,6 +174,15 @@ export default async function BlogPost({ params }) {
                 <p className="mt-1 text-sm text-muted">{rel.text}</p>
               </div>
               <Link href={rel.href} className="btn-dark flex-none">Learn more<Icon name="arrow" className="h-4 w-4 rtl:-scale-x-100" /></Link>
+            </aside>
+            )}
+            <aside aria-label="About the author" className="mt-8 flex items-start gap-4 rounded-2xl border border-line-warm p-6">
+              <span className="grid h-12 w-12 flex-none place-items-center rounded-pill bg-ink text-sm font-semibold text-white" aria-hidden>{T.initials(FOUNDER.name)}</span>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wider text-muted">Written by</p>
+                <p className="mt-1 text-lg font-semibold text-ink">{FOUNDER.name}, {FOUNDER.jobTitle}</p>
+                {founder && <p className="mt-1 text-sm text-muted">{founder.bio} <Link href="/about" className="font-semibold text-ink underline decoration-line underline-offset-4 hover:decoration-ink">About Pride Hire</Link></p>}
+              </div>
             </aside>
             <ShareLinks title={post.meta.title} slug={slug} />
           </article>

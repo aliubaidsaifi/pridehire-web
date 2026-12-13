@@ -392,9 +392,9 @@ export function Areas({ tone, page, market, lang = 'en' }) {
   );
 }
 
-// ---- S13 guides: related articles as a link list; the section is hidden with fewer than three
+// ---- S13 guides: related articles as a link list; the section is hidden with fewer than two
 export function Guides({ tone, posts, L }) {
-  if (!posts || posts.length < 3) return null;
+  if (!posts || posts.length < 2) return null;
   return (
     <Sec tone={tone} id="guides" labelledby="guides-title">
       <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
@@ -403,7 +403,7 @@ export function Guides({ tone, posts, L }) {
           {posts.map((p) => (
             <li key={p.slug}>
               <Link href={`/blog/${p.slug}`} className="group flex items-center justify-between gap-4 py-5">
-                <span><span className="block text-lg font-semibold text-ink group-hover:text-accent-ink-dark">{p.title}</span>{p.description && <span className="mt-1 block text-sm text-muted">{p.description}</span>}</span>
+                <span><span className="block text-lg font-semibold text-ink group-hover:text-accent-ink-dark">{p.title}</span>{(p.description || p.excerpt) && <span className="mt-1 block text-sm text-muted">{p.description || p.excerpt}</span>}</span>
                 <span className="grid h-10 w-10 flex-none place-items-center rounded-pill border border-line-warm text-ink transition-colors group-hover:border-accent-ink group-hover:text-accent-ink"><Icon name="arrowUp" className="h-4 w-4 rtl:-scale-x-100" /></span>
               </Link>
             </li>
