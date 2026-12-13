@@ -12,12 +12,12 @@ const walk = (d, out = []) => { for (const e of fs.readdirSync(d, { withFileType
 
 (async () => {
   // 3. Saudi phone
-  ok('phone: lib/brand.js has the new Saudi number', BRAND.phones.SA.e164 === '+966551881213' && BRAND.phones.SA.whatsapp === '966551881213' && BRAND.phones.SA.display === '+966 55 188 1213', JSON.stringify(BRAND.phones.SA));
-  const OLD = ['966535239163', '966 53 523 9163', '53 523 9163', '5235239163'];
+  ok('phone: lib/brand.js has the new Saudi number', BRAND.phones.SA.e164 === '+966555772900' && BRAND.phones.SA.whatsapp === '966555772900' && BRAND.phones.SA.display === '+966 55 577 2900', JSON.stringify(BRAND.phones.SA));
+  const OLD = ['966551881213', '966 55 188 1213', '966535239163', '966 53 523 9163', '53 523 9163', '5235239163'];
   const hits = walk(root).filter((f) => !f.endsWith('test-owner-updates.js')).filter((f) => { const t = fs.readFileSync(f, 'utf8'); return OLD.some((o) => t.includes(o)); }).map((f) => path.relative(root, f));
   ok('phone: the old Saudi number appears in no source, content, doc or script file', hits.length === 0, hits.join(', '));
   const sa = await (await fetch(BASE + '/sa/en/contact')).text();
-  ok('phone: the Saudi contact page shows no old number (and shows the new one if it shows any)', !OLD.some((o) => sa.includes(o)) && (!/966/.test(sa) || /966551881213|966 55 188 1213/.test(sa)));
+  ok('phone: the Saudi contact page shows no old number (and shows the new one if it shows any)', !OLD.some((o) => sa.includes(o)) && (!/966/.test(sa) || /966555772900|966 55 577 2900/.test(sa)));
 
   // 2. prices
   const M = await import('../lib/markets.js');

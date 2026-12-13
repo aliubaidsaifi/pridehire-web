@@ -826,16 +826,16 @@
       "required": true,
       "kind": "answer",
       "words": [
-        40,
+        25,
         60
       ],
       "en": {
-        "text": "We do not publish fixed prices. Every project is different, so we review what you need and prepare a custom quote. You can request a custom quote or a free consultation through the contact form, or message us on WhatsApp. Tell us about your business.",
+        "text": "Business websites start from {{price:business-website}} and online stores from {{price:ecommerce-website}}. See our [pricing page](/sa/en/pricing) for what's included; you get an exact quote after a free call.",
         "reviewStatus": "approved",
         "reviewedBy": null,
         "reviewedAt": null,
-        "approvedBy": "Owner: Owner decision 2026-12-12: go live with Saudi English now and review on the live site",
-        "approvedAt": "2026-12-12T13:17:55.002Z",
+        "approvedBy": "owner (text dictated 2026-12-12)",
+        "approvedAt": "2026-12-12T18:07:00.238Z",
         "reviewerNote": null,
         "sources": [],
         "history": [
@@ -862,11 +862,20 @@
             "by": "owner",
             "note": "approved by owner 2026-12-12 — live review",
             "from": "draft"
+          },
+          {
+            "text": "We do not publish fixed prices. Every project is different, so we review what you need and prepare a custom quote. You can request a custom quote or a free consultation through the contact form, or message us on WhatsApp. Tell us about your business.",
+            "replacedAt": "2026-12-12T18:07:00.238Z",
+            "by": "owner-decision-2026-12-12",
+            "previous": {
+              "reviewStatus": "approved"
+            },
+            "note": "owner replaced the \"we do not publish fixed prices\" answer with starting prices (from PRICING.sa) and a link to the pricing page"
           }
         ]
       },
       "ar": {
-        "text": "لا ننشر أسعارًا ثابتة. كل مشروع مختلف، لذلك نراجع ما تحتاجه ونعد عرض سعر مخصصًا. يمكنك طلب عرض سعر أو استشارة مجانية عبر نموذج التواصل، أو مراسلتنا على واتساب. أخبرنا عن نشاطك.",
+        "text": "تبدأ المواقع التجارية من {{price:business-website}} والمتاجر الإلكترونية من {{price:ecommerce-website}}. اطّلع على [صفحة الأسعار](/sa/ar/pricing) لمعرفة ما يشمله كل سعر، وستحصل على عرض سعر دقيق بعد مكالمة مجانية.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
@@ -886,6 +895,15 @@
               "approvedBy": null,
               "approvedAt": null
             }
+          },
+          {
+            "text": "لا ننشر أسعارًا ثابتة. كل مشروع مختلف، لذلك نراجع ما تحتاجه ونعد عرض سعر مخصصًا. يمكنك طلب عرض سعر أو استشارة مجانية عبر نموذج التواصل، أو مراسلتنا على واتساب. أخبرنا عن نشاطك.",
+            "replacedAt": "2026-12-12T18:07:00.238Z",
+            "by": "owner-decision-2026-12-12",
+            "previous": {
+              "reviewStatus": "draft"
+            },
+            "note": "English answer replaced; Arabic DRAFT written to match, needs native review"
           }
         ]
       }

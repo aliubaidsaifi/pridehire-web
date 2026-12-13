@@ -16,10 +16,11 @@ function Chevron({ className = '' }) {
 }
 
 // Mega menu (owner redesign 2026-12, reference style): four columns. Heading = small uppercase label that links to the hub; under it plain ink links, no icons, no rules.
+// The panel is centred under the header with inset-x-0 + mx-auto (direction-neutral: the old start-1/2 + -translate-x-1/2 put it off-screen in RTL). It sits INSIDE the Services <li>, so hover, focus and Tab reach it in DOM order.
 // columns: [{ href, label, items: [{ href, label }] }]. Bottom row: hairline + "All services" link (+ an optional highlight link, used by the Saudi menu for restaurants).
-function MegaPanel({ columns, allHref, allLabel, highlight, open, onNavigate, hover }) {
+function MegaPanel({ columns, allHref, allLabel, highlight, open, onNavigate }) {
   return (
-    <div id="mega-services" {...hover} className={`hidden lg:block absolute start-1/2 top-full z-50 w-[min(94vw,1040px)] -translate-x-1/2 pt-3 transition-all duration-base ease-brand ${open ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-1 opacity-0'}`}>
+    <div id="mega-services" className={`hidden lg:block absolute inset-x-0 mx-auto top-full z-50 w-[min(94vw,1040px)] pt-3 transition-all duration-base ease-brand ${open ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-1 opacity-0'}`}>
       <div className="rounded-lg border border-line-warm bg-white px-8 pb-5 pt-8 shadow-lift">
         <div className="grid gap-x-8 gap-y-8 lg:grid-cols-4">
           {columns.map((c) => (
@@ -51,7 +52,7 @@ function LangSwitch({ sw, className = '', onClick }) {
   const pair = sw.pairs.find((p) => p.en === clean || p.ar === clean);
   const href = pair ? pair[sw.lang] : sw.home;
   return (
-    <Link href={href} hrefLang={sw.lang === 'ar' ? 'ar-SA' : 'en-SA'} lang={sw.lang} onClick={onClick} prefetch={false}
+    <Link href={href} hrefLang={sw.preview ? undefined : sw.lang === 'ar' ? 'ar-SA' : 'en-SA'} lang={sw.lang} onClick={onClick} prefetch={false}
       className={`inline-flex min-h-10 items-center gap-2 rounded-pill border border-line bg-white px-4 text-sm font-semibold text-ink transition-colors hover:border-ink/30 ${className}`}>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-4 w-4 text-accent" aria-hidden><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" strokeLinecap="round" /></svg>
       {sw.label}
@@ -116,8 +117,8 @@ export default function Navbar({ market = 'global', saNav = null, nav: NAV = [],
             {navItems.map((item) => {
               const on = active(item.href);
               return (
-                <li key={item.href} className={item.hasDropdown ? 'relative' : ''}
-                  {...(item.hasDropdown ? hover : {})}>
+                <li key={item.href} {...(item.hasDropdown ? hover : {})}>
+                  <div className="relative">
                   <Link href={sa ? item.href : to(item.href)} aria-current={on ? 'page' : undefined}
                     className={`${linkBase} ${item.hasDropdown ? 'pe-7' : ''} ${on ? 'text-accent-ink after:absolute after:inset-x-4 after:-bottom-0.5 after:h-0.5 after:rounded-pill after:bg-accent-ink' : 'text-ink/70 hover:text-ink'}`}>
                     {item.label}
@@ -128,11 +129,12 @@ export default function Navbar({ market = 'global', saNav = null, nav: NAV = [],
                       <Chevron className={`transition-transform duration-base ${mega ? 'rotate-180' : ''}`} />
                     </button>
                   )}
+                  </div>
+                  {item.hasDropdown && columns.length > 0 && <MegaPanel columns={columns} allHref={servicesHref} allLabel={allLabel} highlight={highlight} open={mega} onNavigate={() => setMega(false)} />}
                 </li>
               );
             })}
           </ul>
-          {columns.length > 0 && <MegaPanel columns={columns} allHref={servicesHref} allLabel={allLabel} highlight={highlight} open={mega} onNavigate={() => setMega(false)} hover={hover} />}
 
           <div className="hidden items-center gap-3 lg:flex">
             {sa && saNav.switch && <LangSwitch sw={saNav.switch} />}

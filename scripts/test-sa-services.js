@@ -33,7 +33,7 @@ const HUBS = ['website-software-development', 'seo-digital-growth', 'performance
     ok(`${p}: exactly one h1`, count(html, /<h1[\s>]/g) === 1, count(html, /<h1[\s>]/g));
     ok(`${p}: shared service template (svc-hero, sticky sub-nav, timeline), no old .ph3 shell`, /svc-hero/.test(html) && /svc-tl/.test(html) && !/class="ph3|ph3"/.test(html));
     ok(`${p}: coral closing CTA and mobile bar`, /svc-cta/.test(html) && /svc-bar/.test(html));
-    ok(`${p}: Saudi phone only (+966 55 188 1213), no India number`, /966\s?55\s?188\s?1213/.test(t) && !/\+91/.test(t));
+    ok(`${p}: Saudi phone only (+966 55 577 2900), no India number`, /966\s?55\s?577\s?2900/.test(t) && !/\+91/.test(t));
     ok(`${p}: hours Sun–Thu 9–6 KSA in the page language`, lang === 'ar' ? /الأحد–الخميس 9–6/.test(t) : /Sun–Thu 9–6 KSA/.test(t));
     ok(`${p}: areas Al Khobar / Dammam / Dhahran`, lang === 'ar' ? /الخبر/.test(t) && /الدمام/.test(t) && /الظهران/.test(t) : /Al Khobar/.test(t) && /Dammam/.test(t) && /Dhahran/.test(t));
     ok(`${p}: no in-person meeting claim, no partner note`, !/partner in Al Khobar|شريكنا في الخبر|meet(ing)? in person|face[- ]to[- ]face|نلتقي|اجتماع حضوري/i.test(t));

@@ -102,6 +102,30 @@ const BAD_CLAIM = /in-person|face[- ]to[- ]face|our office|representative|حضو
     ok('/sa/en: footer company list has Pricing and Portfolio', /<footer[\s\S]*href="\/sa\/en\/pricing"[\s\S]*<\/footer>/.test(f) && /<footer[\s\S]*href="\/sa\/en\/portfolio"[\s\S]*<\/footer>/.test(f));
   }
 
+  // ---- Saudi home: no pricing section (like India); the cost FAQ answer carries the starting prices from PRICING.sa and links to the pricing page
+  {
+    const mk = fs.readFileSync(path.join(root, 'lib/markets.js'), 'utf8');
+    const sa = mk.slice(mk.indexOf("sa:", mk.indexOf('export const PRICING')));
+    ok('PRICING.sa: business website 3500, e-commerce 7500 (the source of the home FAQ prices)', /id: 'business-website',[^}]*?from: 3500/.test(sa) && /id: 'ecommerce-website',[^}]*?from: 7500/.test(sa));
+    for (const lang of ['en', 'ar']) {
+      const { html } = await get(`/sa/${lang}`);
+      const m = main(html);
+      ok(`/sa/${lang}: no pricing section on the home page (no plan cards, no "Starting from")`, !/id="pricing-title"/.test(m) && !/Business website<|E-commerce store<|Monthly marketing</.test(m) && !/Starting from/.test(m));
+      const t = text(html);
+      if (lang === 'en') ok('/sa/en: cost FAQ answer is the owner text with SAR 3,500 and SAR 7,500', /Business websites start from SAR 3,500 and online stores from SAR 7,500\. See our pricing page for what's included; you get an exact quote after a free call\./.test(t), (t.match(/Business websites start.{0,160}/) || [''])[0]);
+      else ok('/sa/ar: cost FAQ answer (draft Arabic) shows both prices in SAR', /تبدأ المواقع التجارية من\s*.?3,500 ر\.س/.test(t) && /7,500 ر\.س/.test(t), (t.match(/تبدأ المواقع.{0,120}/) || [''])[0]);
+      ok(`/sa/${lang}: the answer links to /sa/${lang}/pricing (a real link, no raw markdown or price token)`, new RegExp(`<a [^>]*href="/sa/${lang}/pricing"[^>]*>[^<]*(pricing page|صفحة الأسعار)</a>`).test(m) && !/\[(pricing page|صفحة الأسعار)\]|\{\{price/.test(html));
+      const j = JSON.stringify(ld(html));
+      ok(`/sa/${lang}: FAQ schema has the plain-text answer with the prices`, /3,500/.test(j) && !/\{\{price|\]\(\/sa\//.test(j));
+    }
+  }
+
+  // ---- Saudi phone (owner, 2026-12-13): +966 55 577 2900 everywhere, never the previous number
+  for (const p of ['/sa/en', '/sa/ar', '/sa/en/pricing', '/sa/ar/about', '/sa/en/contact', '/sa/en/web-development']) {
+    const { html } = await get(p);
+    ok(`${p}: Saudi phone is +966 55 577 2900 (tel and WhatsApp), the previous number is gone`, /966\s?55\s?577\s?2900/.test(text(html) + html) && html.includes('wa.me/966555772900') && !/188[ -]?1213|551881213/.test(html), '');
+  }
+
   // ---- India pages unchanged
   {
     const a = await get('/pricing'); const b = await get('/portfolio'); const c = await get('/about');

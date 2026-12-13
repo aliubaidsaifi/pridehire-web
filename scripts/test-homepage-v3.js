@@ -31,7 +31,7 @@ const enFields = Object.keys(page.fields).filter((k) => page.fields[k].en.text);
 ok('every English field with text is approved (owner go-live decision 2026-12-12), each with the live-review history entry', enFields.every((k) => approved.includes(k)) && enFields.every((k) => k === 'footer.label' || k === 'nav.services' || (page.fields[k].en.history || []).some((h) => /approved by owner \d{4}-\d{2}-\d{2} — live review/.test(h.note || ''))), enFields.filter((k) => !approved.includes(k)).join(','));
 ok('no Arabic field is approved or reviewed', Object.values(page.fields).every((f) => f.ar.reviewStatus === 'draft'));
 ok('arStale and approvalLocked are still set', !!page.arStale && !!page.approvalLocked);
-for (let n = 1; n <= 5; n++) { const w = C.stripLinks(T(`sections.${n}.answer`, 'en')).trim().split(/\s+/).length; ok(`FAQ ${n} English answer is 40-60 words`, w >= 40 && w <= 60, String(w)); }
+for (let n = 1; n <= 5; n++) { const w = C.stripLinks(T(`sections.${n}.answer`, 'en')).trim().split(/\s+/).length; const lo = n === 5 ? 25 : 40; /* FAQ 5 (cost) is the owner-dictated 26-word answer of 2026-12-12, so its floor is 25 */ ok(`FAQ ${n} English answer is ${lo}-60 words`, w >= lo && w <= 60, String(w)); }
 const lc = (k) => H.lines(T(k, 'en')).length === H.lines(T(k, 'ar')).length;
 ok('list fields have the same number of lines in English and Arabic', ['hero.chips', 'hero.tiles', 'what.problems', 'usecases.items', 'why.items', 'cat.1.items', 'cat.2.items', 'cat.3.items', 'cat.4.items', 'cat.1.links', 'cat.4.links'].every(lc));
 ok('retired fields are empty and keep their history', ['hero.support', 'trust.items'].every((k) => !T(k, 'en') && (page.fields[k].en.history || []).length > 0));

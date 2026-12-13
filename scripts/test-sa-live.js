@@ -1,4 +1,4 @@
-/* Saudi GO-LIVE state (2026-12-12): sa.en = true (public), sa.ar = 'preview' (served for review, never public). Run against a REAL production build with no preview switches:
+/* Saudi GO-LIVE state (2026-12-12): sa.en = true (public), sa.ar = 'preview' (served for review, never public; the EN / ع toggle is shown, 2026-12-12). Run against a REAL production build with no preview switches:
  *   npm run build && npx next start -p 3135      then   node scripts/test-sa-live.js --url=http://localhost:3135
  * The full-launch state (sa.ar = true) is covered by the release-candidate preview suites on :3134. */
 const fs = require('fs');
@@ -34,8 +34,9 @@ const pages = fs.readdirSync(path.join(root, 'content/sa')).filter((f) => f.ends
     if (status !== 200) continue;
     const hd = head(html);
     ok(`${u}: indexable (no noindex), canonical to itself`, !/noindex/i.test(hd) && hd.includes(`rel="canonical" href="https://www.pridehire.com${u}"`), (hd.match(/<meta name="robots"[^>]*>/) || [''])[0]);
-    ok(`${u}: no ar-SA hreflang, no link to /sa/ar anywhere in the page`, !/ar-SA|hrefLang="ar|hreflang="ar/i.test(hd) && !/\/sa\/ar/.test(html), (html.match(/.{40}\/sa\/ar.{20}/) || [''])[0]);
-    ok(`${u}: lang en-SA, ltr, no Arabic toggle`, /<html[^>]*lang="en-SA"/.test(html) && !/>العربية</.test(html));
+    const arLinks = [...new Set([...html.matchAll(/href="(\/sa\/ar[^"]*)"/g)].map((m) => m[1]))];
+    ok(`${u}: no ar-SA hreflang in the head; the ONLY /sa/ar link is the language toggle, to the same page`, !/ar-SA|hrefLang="ar|hreflang="ar/i.test(hd) && arLinks.length === 1 && arLinks[0] === p.paths.ar, JSON.stringify(arLinks)); // (anchors only: the toggle's page map travels as component data, not as links)
+    ok(`${u}: lang en-SA, ltr; the toggle shows العربية with no hreflang attribute`, /<html[^>]*lang="en-SA"/.test(html) && />العربية</.test(html) && !/<a[^>]*hrefLang="ar-SA"/.test(html));
   }
 
   // ---- Arabic review preview: served, noindex everywhere, nothing public about it
@@ -46,7 +47,8 @@ const pages = fs.readdirSync(path.join(root, 'content/sa')).filter((f) => f.ends
     if (r.status !== 200) continue;
     const hd = head(r.html);
     ok(`${u}: <meta name="robots" content="noindex, nofollow"> and X-Robots-Tag`, /<meta name="robots" content="noindex, nofollow"/.test(hd) && /noindex/.test(r.h.get('x-robots-tag') || ''), (hd.match(/<meta name="robots"[^>]*>/) || [''])[0] + ' | ' + r.h.get('x-robots-tag'));
-    ok(`${u}: no hreflang (no ar-SA, no alternates), no EN toggle, lang ar-SA rtl`, !/hrefLang|hreflang/i.test(hd) && /<html[^>]*lang="ar-SA"/.test(r.html) && /<html[^>]*dir="rtl"/.test(r.html) && !/>English</.test(body(r.html)));
+    ok(`${u}: no hreflang in the head (no ar-SA, no alternates), lang ar-SA rtl`, !/hrefLang|hreflang/i.test(hd) && /<html[^>]*lang="ar-SA"/.test(r.html) && /<html[^>]*dir="rtl"/.test(r.html));
+    ok(`${u}: the EN toggle links to the same page in English, with no hreflang attribute`, new RegExp(`<a[^>]*href="${p.paths.en}"[^>]*>(?:(?!</a>)[\\s\\S])*English`).test(r.html) && !/<a[^>]*hrefLang="en-SA"/.test(r.html));
     ok(`${u}: Arabic text is shown`, ARABIC.test(body(r.html).replace(/<[^>]+>/g, ' ')));
   }
   {

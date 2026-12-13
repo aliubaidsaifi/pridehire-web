@@ -11,7 +11,7 @@ const get = async (p, opts = {}) => { const r = await fetch(BASE + p, { redirect
 const body = (h) => h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '');
 const text = (h) => body(h).replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
 const count = (h, re) => (body(h).match(re) || []).length;
-const SA_PHONE = '+966 55 188 1213';
+const SA_PHONE = '+966 55 577 2900';
 const ARABIC = /[؀-ۿ]/;
 
 (async () => {
@@ -21,7 +21,7 @@ const ARABIC = /[؀-ۿ]/;
     const { status, html } = await get(p);
     ok(`404 ${p}: status 404 and noindex`, status === 404 && /noindex/.test(html), `${status}`);
     ok(`404 ${p}: Saudi root layout (lang ${lang}-SA, dir ${dir}), not the India 404`, html.includes(`\\"lang\\":\\"${lang}-SA\\"`) || html.includes(`lang=\"${lang}-SA\"`) || new RegExp(`${lang}-SA`).test(html), 'no ' + lang + '-SA in the payload');
-    ok(`404 ${p}: Saudi phone and WhatsApp number are in the page`, html.includes('966 55 188 1213') && html.includes('wa.me/966551881213'));
+    ok(`404 ${p}: Saudi phone and WhatsApp number are in the page`, html.includes('966 55 577 2900') && html.includes('wa.me/966555772900'));
     ok(`404 ${p}: links point into /sa/${lang}`, html.includes(`/sa/${lang}`));
     if (lang === 'ar') ok('404 /sa/ar: the page text is Arabic (DRAFT wording)', html.includes('هذه الصفحة في إجازة اليوم') && html.includes('العودة إلى الرئيسية'));
   }
@@ -36,7 +36,7 @@ const ARABIC = /[؀-ۿ]/;
     const href = (a.match(/href="([^"]+)"/) || [])[1] || '';
     const label = (a.match(/aria-label="([^"]+)"/) || [])[1] || '';
     ok(`wa-float ${p}: exactly one floating button`, count(html, /class="wa-float"/g) === 1, count(html, /class="wa-float"/g));
-    ok(`wa-float ${p}: Saudi number 966551881213, never the India number`, href.startsWith('https://wa.me/966551881213?text=') && !/91945/.test(href), href);
+    ok(`wa-float ${p}: Saudi number 966555772900, never the India number`, href.startsWith('https://wa.me/966555772900?text=') && !/91945/.test(href), href);
     ok(`wa-float ${p}: label is in the page language`, lang === 'ar' ? ARABIC.test(label) : label === 'Chat with us on WhatsApp', label);
     ok(`wa-float ${p}: prefilled message is in the page language`, lang === 'ar' ? ARABIC.test(decodeURIComponent(href.split('text=')[1] || '')) : /Hi%20Pride%20Hire/.test(href), href);
   }
