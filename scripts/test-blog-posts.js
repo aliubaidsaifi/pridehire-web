@@ -44,6 +44,33 @@ for (const f of fs.readdirSync(dir).filter((x) => /\.mdx?$/.test(x))) {
   ok(`${slug}: no percentages or multipliers (no made-up statistics)`, !stat, stat && stat.join(','));
   for (const m of (body + JSON.stringify(faq)).matchAll(/[^.\n|]*\[CONFIRM\][^.\n|]*/g)) confirms.push(`${slug}: ${m[0].trim().slice(0, 110)}`);
 }
+// ---- the 8 growth posts (4 India + 4 Saudi English): published, no [CONFIRM] / placeholder text, direct answer, FAQ, links, cover, spread-out dates
+const BL = require('../lib/blog-links.js');
+const GROWTH = ['google-business-profile-setup-guide', 'get-more-google-reviews', 'website-vs-instagram-for-business', 'whatsapp-chatbot-for-small-business', 'sfda-calorie-labelling-on-menus', 'salla-vs-zid-vs-shopify', 'website-cost-in-saudi-arabia', 'zatca-e-invoicing-for-websites'];
+const dates = [];
+for (const slug of GROWTH) {
+  const f = fs.readdirSync(dir).find((x) => x.replace(/\.mdx?$/, '') === slug);
+  ok(`${slug}: file exists`, !!f);
+  if (!f) continue;
+  const { data, content } = matter(fs.readFileSync(path.join(dir, f), 'utf8')); const faq = data.faq || []; const body = content.trim(); const all = body + JSON.stringify(faq) + JSON.stringify(data);
+  ok(`${slug}: published (draft: false)`, data.draft === false);
+  ok(`${slug}: no [CONFIRM] marker`, !all.includes('[CONFIRM]'));
+  ok(`${slug}: no placeholder text (TODO / TBD / lorem / XXX)`, !/\b(TODO|TBD|lorem ipsum|XXX|PLACEHOLDER)\b/i.test(all));
+  const first = body.replace(/\r\n/g, '\n').split(/\n\n/)[0]; const short = first.replace(/^\*\*Short answer:\*\*\s*/, '').replace(/\{\{price:[^}]+\}\}/g, 'SAR 3,500');
+  ok(`${slug}: starts with a Short answer of 40-60 words (${words(short)})`, /^\*\*Short answer:\*\*/.test(first) && words(short) >= 40 && words(short) <= 60, words(short));
+  ok(`${slug}: at least 3 FAQ items with answers`, faq.length >= 3 && faq.every((x) => x.q && x.a));
+  ok(`${slug}: has a topic illustration (${data.cover})`, coverKeys.includes(data.cover || slug));
+  ok(`${slug}: no percentages or multipliers (no made-up statistics)`, !all.match(/\b\d{2,3}\s?%|\b\d+(\.\d+)?x\b/g));
+  const plan = BL.POST_LINKS[slug]; ok(`${slug}: link plan has 2 services + 1 city page`, !!plan && plan.services.length === 2 && !!plan.city);
+  const sa = data.market === 'sa';
+  ok(`${slug}: market is ${sa ? 'sa' : 'in'} and matches its slug group`, sa === ['sfda-calorie-labelling-on-menus', 'salla-vs-zid-vs-shopify', 'website-cost-in-saudi-arabia', 'zatca-e-invoicing-for-websites'].includes(slug));
+  if (sa) { ok(`${slug}: Saudi post has no hard-typed SAR amount (prices come from PRICING.sa tokens)`, !/\bSAR\s?\d|\d\s?(SAR|riyal)/i.test(all)); ok(`${slug}: no GST / waleed text`, !/\bGST\b|waleed/i.test(all)); }
+  else ok(`${slug}: India post has no GST / waleed text`, !/\bGST\b|waleed/i.test(all));
+  dates.push(data.date);
+}
+const ms = dates.map((d) => new Date(d).getTime()); const today = new Date('2026-12-13').getTime();
+ok('growth posts: dates are spread (at least 6 different days)', new Set(dates).size >= 6, dates.join(','));
+ok('growth posts: all dated within the 14 days up to 2026-12-13', ms.every((t) => t <= today && today - t <= 14 * 86400000), dates.join(','));
 console.log('\n[CONFIRM] markers (' + confirms.length + '):\n' + confirms.join('\n'));
 console.log(fails ? `\n${fails} FAILED` : '\nALL PASSED');
 process.exit(fails ? 1 : 0);

@@ -32,7 +32,7 @@ const L_EN = {
 
 // Saudi pages (lib/sa-services.js) pass: `lang` (en | ar), `crumbs` (Home > hub > page), `subs` (hub children), `services` (lead-form service names), `leadCta` ({cta, form}, the closing panel's own
 // copy), and `pricing` (a ready element, English only until the Arabic copy is reviewed; null = none). India passes none of them and behaves exactly as before.
-export default function ServicePage({ page, market = 'global', labels = {}, homeHref = '/', servicesHref = '/services', ctaHref = '/free-audit', whatsappHref, lang = 'en', crumbs: crumbsProp, subs: subsProp, services, leadCta, pricing, extras }) {
+export default function ServicePage({ page, market = 'global', labels = {}, homeHref = '/', servicesHref = '/services', ctaHref = '/free-audit', whatsappHref, lang = 'en', crumbs: crumbsProp, subs: subsProp, services, leadCta, pricing, extras, guidePosts }) {
   const L = { ...L_EN, ...labels };
   const R = page.rich || {};
   const isOverview = page.kind === 'overview';
@@ -43,7 +43,7 @@ export default function ServicePage({ page, market = 'global', labels = {}, home
   const crumbs = crumbsProp || [{ name: L.home, path: homeHref }, ...(isOverview ? [] : [{ name: L.services, path: servicesHref }]), ...(hub ? [{ name: hub.menuTitle, path: hub.path }] : []), { name: isOverview ? L.services : page.menuTitle, path: page.path }];
   // India service pages: the two "Related guides" come from lib/blog-links.js (a published-post check lives in scripts/test-internal-links.js)
   const guideSlugs = market === 'sa' ? (R.guides || []) : (BL.SERVICE_GUIDES[page.path] || R.guides || []);
-  const posts = guideSlugs.map((slug) => getAllPosts().find((p) => p.slug === slug)).filter(Boolean);
+  const posts = guidePosts || guideSlugs.map((slug) => getAllPosts().find((p) => p.slug === slug)).filter(Boolean);
   const faq = <HomeFaq key="faq" numbered faqs={page.faqs} whatsappHref={wa} labels={{ eyebrow: L.faq, title: L.faqTitle || (isOverview ? 'Straight' : 'Your questions,'), accent: L.faqAccent || (isOverview ? 'answers.' : 'answered.'), lead: L.faqLead, ask: L.ask, wa: L.whatsapp }} />;
   const cta = <HomeLeadCta coral key="cta" services={services || S.HUBS.map((h) => h.menuTitle)} defaultService={(R.cta && R.cta.service) || ''} cta={leadCta ? leadCta.cta : (R.cta ? { title: R.cta.title, accent: R.cta.accent } : undefined)} form={leadCta ? leadCta.form : undefined} />;
 

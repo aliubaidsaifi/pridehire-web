@@ -15,9 +15,20 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const ids = C.listPageIds('sa').filter((x) => x !== 'footer');
 const known = new Set(); const routes = [];
 for (const id of ids) { const p = C.loadPage(id, 'sa'); for (const l of ['en', 'ar']) { known.add(p.paths[l]); routes.push({ id, l, path: p.paths[l] }); } }
+// City landing pages (content/cities): 6 pages + the website-design index in English and Arabic, and the Saudi English blog posts (content/blog, `market: sa`, published only).
+const CITIES = require('../content/cities/index.js');
+for (const x of CITIES.SA_PAGES) for (const l of ['en', 'ar']) { known.add(x.paths[l]); routes.push({ id: x.key, l, path: x.paths[l] }); }
+for (const x of Object.values(CITIES.SA_INDEX)) for (const l of ['en', 'ar']) { known.add(x.paths[l]); routes.push({ id: x.slug, l, path: x.paths[l] }); }
+{ const matter = require('gray-matter'); const dir = require('path').join(__dirname, '../content/blog');
+  for (const f of fs.readdirSync(dir).filter((n) => /\.mdx?$/.test(n))) { const { data } = matter(fs.readFileSync(require('path').join(dir, f), 'utf8')); if (data.market === 'sa' && data.draft === false) { const p = '/sa/en/blog/' + f.replace(/\.mdx?$/, ''); known.add(p); routes.push({ id: f, l: 'en', path: p }); } } }
+const SKIP = Number(arg('--skip', 0)); if (SKIP) routes.splice(0, SKIP);
+const LIMIT = Number(arg('--limit', 0)); if (LIMIT) routes.splice(LIMIT);
+// A random debugging port per run: an Edge left over from an interrupted run (still holding the old port) can no longer make this run hang silently.
+const PORT = 9555 + Math.floor(Math.random() * 400);
 (async () => {
-  const proc = spawn(EDGE, ['--headless=new', '--disable-gpu', '--remote-debugging-port=9555', '--user-data-dir=' + process.env.TEMP + '/edge-sweep', 'about:blank'], { stdio: 'ignore' });
-  let targets; for (let i = 0; i < 40; i++) { try { targets = await (await fetch('http://127.0.0.1:9555/json/list')).json(); if (targets.length) break; } catch (e) {} await sleep(500); }
+  const proc = spawn(EDGE, ['--headless=new', '--disable-gpu', '--remote-debugging-port=' + PORT, '--user-data-dir=' + process.env.TEMP + '/edge-sweep-' + PORT, 'about:blank'], { stdio: 'ignore' });
+  const stop = () => { try { proc.kill(); } catch (e) {} }; process.on('exit', stop); process.on('SIGINT', () => { stop(); process.exit(130); }); process.on('SIGTERM', () => { stop(); process.exit(143); });
+  let targets; for (let i = 0; i < 40; i++) { try { targets = await (await fetch('http://127.0.0.1:' + PORT + '/json/list')).json(); if (targets.length) break; } catch (e) {} await sleep(500); }
   const ws = new WebSocket(targets.find((t) => t.type === 'page').webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
   let n = 0; const pend = {}; let errs = [];
   ws.onmessage = (m) => { const d = JSON.parse(m.data); if (d.id && pend[d.id]) { pend[d.id](d); delete pend[d.id]; } else if (d.method === 'Runtime.exceptionThrown') errs.push('exception: ' + (d.params.exceptionDetails.exception || {}).description?.slice(0, 100)); else if (d.method === 'Log.entryAdded' && d.params.entry.level === 'error' && !/favicon|googletagmanager|google-analytics|facebook|net::ERR|Failed to load resource/i.test(d.params.entry.text + (d.params.entry.url || ''))) errs.push('console: ' + d.params.entry.text.slice(0, 100)); };
@@ -29,6 +40,7 @@ for (const id of ids) { const p = C.loadPage(id, 'sa'); for (const l of ['en', '
     await send('Emulation.setDeviceMetricsOverride', { width: w, height: w < 700 ? 844 : 900, deviceScaleFactor: 1, mobile: w < 700 });
     for (const r of routes) {
       errs = []; total++;
+      process.stdout.write(`[${w}px ${total}/${routes.length * 2}] ${r.path}\n`); // progress, so a long run is never silent
       await send('Page.navigate', { url: BASE + r.path }); await sleep(2600);
       await ev('window.scrollTo(0, document.body.scrollHeight); 1'); await sleep(500); await ev('window.scrollTo(0,0); 1');
       const info = JSON.parse(await ev(`JSON.stringify((() => { const h = document.documentElement; const imgs=[...document.images].filter(i=>i.complete&&i.naturalWidth===0&&i.src); const links=[...document.querySelectorAll('main a[href^="/sa/"]')].map(a=>a.getAttribute('href').split('#')[0].split('?')[0]); return {

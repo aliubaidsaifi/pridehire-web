@@ -402,7 +402,7 @@ export function Guides({ tone, posts, L }) {
         <ul className="divide-y divide-line-warm border-y border-line-warm">
           {posts.map((p) => (
             <li key={p.slug}>
-              <Link href={`/blog/${p.slug}`} className="group flex items-center justify-between gap-4 py-5">
+              <Link href={p.href || `/blog/${p.slug}`} className="group flex items-center justify-between gap-4 py-5">
                 <span><span className="block text-lg font-semibold text-ink group-hover:text-accent-ink-dark">{p.title}</span>{(p.description || p.excerpt) && <span className="mt-1 block text-sm text-muted">{p.description || p.excerpt}</span>}</span>
                 <span className="grid h-10 w-10 flex-none place-items-center rounded-pill border border-line-warm text-ink transition-colors group-hover:border-accent-ink group-hover:text-accent-ink"><Icon name="arrowUp" className="h-4 w-4 rtl:-scale-x-100" /></span>
               </Link>

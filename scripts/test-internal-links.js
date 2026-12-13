@@ -43,6 +43,21 @@ for (const s of svcPages) {
   ok(`service ${s.path}: guides are published posts`, (g || []).every((x) => publishedSlugs.has(x)), (g || []).filter((x) => !publishedSlugs.has(x)).join(' '));
 }
 
+// Saudi: every Saudi service page has two guides; a guide is a Saudi JSON article or a published Saudi English post
+const saIds = [...fs.readFileSync(path.join(root, 'lib/sa-services.js'), 'utf8').match(/const CAT_OF = \{([\s\S]*?)\n\};/)[1].matchAll(/'([a-z0-9-]+)':/g)].map((m) => m[1]);
+const saPosts = published.filter((p) => p.market === 'sa').map((p) => p.slug);
+const JSON_ARTICLES = ['ai-visibility', 'sfda-menu-labelling'];
+ok('Saudi service ids found in lib/sa-services.js', saIds.length >= 20, String(saIds.length));
+for (const id of saIds) {
+  const g = BL.SA_SERVICE_GUIDES[id];
+  ok(`Saudi service ${id}: 2 related guides`, Array.isArray(g) && g.length === 2 && new Set(g).size === 2);
+  ok(`Saudi service ${id}: guides are Saudi JSON articles or published Saudi posts`, (g || []).every((x) => JSON_ARTICLES.includes(x) || saPosts.includes(x)), (g || []).join(' '));
+}
+for (const slug of saPosts) {
+  const plan = BL.POST_LINKS[slug];
+  ok(`Saudi post ${slug}: has a link plan with 2 services + 1 city page`, !!plan && plan.services.length === 2 && !!plan.city);
+}
+
 // ---- crawl
 async function crawl() {
   const get = async (p) => { const r = await fetch(URLARG + p, { redirect: 'manual' }); return { status: r.status, text: await r.text() }; };
@@ -66,7 +81,7 @@ async function crawl() {
 
   // contextual links (inside the article / main content, not just the shared nav and footer)
   const body = (html) => { const i = html.indexOf('<main'); const j = html.indexOf('</main>'); return i >= 0 && j > i ? html.slice(i, j) : html; };
-  for (const p of published) {
+  for (const p of published.filter((x) => x.market !== 'sa')) {
     const b = body(htmlOf[`/blog/${p.slug}`] || '');
     const plan = BL.POST_LINKS[p.slug] || { services: [], city: '' };
     for (const s of plan.services) ok(`/blog/${p.slug}: links to service ${s}`, b.includes(`href="${s}"`));
@@ -82,6 +97,26 @@ async function crawl() {
     ok(`${pg.path}: links to its parent service ${pg.parent}`, b.includes(`href="${pg.parent}"`));
     const sibs = C.IN_PAGES.filter((x) => x.key !== pg.key && (x.service === pg.service || x.city === pg.city));
     ok(`${pg.path}: links to its sibling city pages`, sibs.every((x) => b.includes(`href="${x.path}"`)), sibs.filter((x) => !b.includes(`href="${x.path}"`)).map((x) => x.path).join(' '));
+  }
+  for (const id of saIds) {
+    const b = body(htmlOf[`/sa/en/${id}`] || '');
+    ok(`/sa/en/${id}: is in the sitemap`, set.has(`/sa/en/${id}`));
+    for (const k of BL.SA_SERVICE_GUIDES[id] || []) {
+      const href = JSON_ARTICLES.includes(k) ? `/sa/en/${k}` : `/sa/en/blog/${k}`;
+      ok(`/sa/en/${id}: shows guide ${href}`, b.includes(`href="${href}"`));
+    }
+  }
+  for (const slug of saPosts) {
+    const b = body(htmlOf[`/sa/en/blog/${slug}`] || '');
+    const plan = BL.POST_LINKS[slug] || { services: [], city: '' };
+    ok(`/sa/en/blog/${slug}: is in the sitemap`, set.has(`/sa/en/blog/${slug}`));
+    for (const sv of plan.services) ok(`/sa/en/blog/${slug}: links to service ${sv}`, b.includes(`href="${sv}"`));
+    ok(`/sa/en/blog/${slug}: links to city page ${plan.city}`, b.includes(`href="${plan.city}"`));
+  }
+  {
+    const b = body(htmlOf['/sa/en/website-design'] || '');
+    ok('/sa/en/website-design: index is in the sitemap', set.has('/sa/en/website-design'));
+    for (const pg of C.SA_PAGES.filter((x) => x.service === 'web')) ok(`/sa/en/website-design: lists ${pg.paths.en}`, b.includes(`href="${pg.paths.en}"`));
   }
   for (const pg of C.SA_PAGES) {
     const b = body(htmlOf[pg.paths.en] || '');

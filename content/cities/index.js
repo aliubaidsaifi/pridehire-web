@@ -205,4 +205,26 @@ for (const [svcKey, svc] of Object.entries(SA_SERVICE)) {
   }
 }
 
-module.exports = { IN_CITY, IN_PAGES, SA_CITY, SA_PAGES };
+// Index page of a Saudi city series: /sa/en/website-design (and the /sa/ar draft) lists the three city pages. Breadcrumbs of those city pages run Home > Website design > City.
+const SA_INDEX = {
+  web: {
+    slug: 'website-design', base: 'web-development', service: 'web',
+    paths: { en: '/sa/en/website-design', ar: '/sa/ar/website-design' },
+    en: {
+      title: 'Website Design in Al Khobar, Dammam and Dhahran', crumb: 'Website design', metaTitle: 'Website Design in Al Khobar, Dammam and Dhahran',
+      description: 'Fast, mobile-first business websites in English and Arabic for companies in Al Khobar, Dammam and Dhahran. Pride Hire works online. Free consultation.',
+      eyebrow: 'Eastern Province', pickLead: 'Choose your city to see how we work with businesses there.', parentLead: 'See the full service:', parentLabel: 'Web development',
+      answer: 'Pride Hire designs and builds fast, mobile-first business websites in English and Arabic for companies in Al Khobar, Dammam and Dhahran. We work online, by WhatsApp, phone and video call. Business websites start from {{price:business-website}}. Choose your city below, or message us for a free consultation and a clear quote.',
+      cardCta: 'Website design in',
+    },
+    ar: {
+      title: 'تصميم مواقع في الخبر والدمام والظهران', crumb: 'تصميم مواقع', metaTitle: 'تصميم مواقع في الخبر والدمام والظهران',
+      description: 'مواقع شركات سريعة تناسب الجوال بالعربية والإنجليزية لشركات الخبر والدمام والظهران. تعمل Pride Hire عن بُعد. استشارة مجانية.',
+      eyebrow: 'المنطقة الشرقية', pickLead: 'اختر مدينتك لتعرف كيف نعمل مع الأعمال هناك.', parentLead: 'اطّلع على الخدمة كاملة:', parentLabel: 'تطوير المواقع',
+      answer: 'تصمّم Pride Hire وتبني مواقع شركات سريعة تناسب الجوال بالعربية والإنجليزية لشركات الخبر والدمام والظهران. نعمل عن بُعد عبر واتساب والهاتف والاتصال المرئي. تبدأ المواقع التجارية من {{price:business-website}}. اختر مدينتك أدناه، أو راسلنا للحصول على استشارة مجانية وعرض سعر واضح.',
+      cardCta: 'تصميم مواقع في',
+    },
+  },
+};
+
+module.exports = { IN_CITY, IN_PAGES, SA_CITY, SA_PAGES, SA_INDEX };
