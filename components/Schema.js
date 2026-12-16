@@ -38,7 +38,7 @@ function contactPoints() {
 }
 
 // Organization — NOT LocalBusiness: we have no premises in the markets we serve. Address is the real (Indian) entity only.
-export function OrganizationSchema() {
+export function OrganizationSchema({ logoPath = ORG.logoPath } = {}) {
   const served = [...servedCountries(), ...serviceCities()];
   return ld({
     '@context': 'https://schema.org',
@@ -46,7 +46,7 @@ export function OrganizationSchema() {
     '@id': `${BASE}/#organization`,
     name: ORG.name,
     url: absoluteUrl('/'),
-    logo: `${BASE}${ORG.logoPath}`,
+    logo: `${BASE}${logoPath}`,
     description: SITE.description,
     email: ORG.email,
     identifier: { '@type': 'PropertyValue', name: 'Udyam Registration Number', value: ORG.udyam },

@@ -28,7 +28,7 @@ const BAD_CLAIM = /in-person|face[- ]to[- ]face|our office|representative|حضو
     const t = text(html);
     ok(`${p}: one h1, html lang ${lang}-SA, dir ${lang === 'ar' ? 'rtl' : 'ltr'}`, count(html, /<h1[\s>]/g) === 1 && new RegExp(`<html[^>]*lang="${lang}-SA"`).test(html) && new RegExp(`<html[^>]*dir="${lang === 'ar' ? 'rtl' : 'ltr'}"`).test(html));
     ok(`${p}: India design system (svc-hero), no old .ph3 shell`, /svc-hero/.test(html) && !/class="ph3|ph3"/.test(html));
-    ok(`${p}: no +91 number, no Waleed, no in-person / office wording`, !/\+91/.test(t) && !/waleed/i.test(t) && !BAD_CLAIM.test(t));
+    ok(`${p}: no +91 number, no in-person / office wording`, !/\+91/.test(t) && !BAD_CLAIM.test(t));
     ok(`${p}: no hreflang to a page that is not live (single canonical)`, count(html, /rel="canonical"/g) === 1);
     if (lang === 'ar') ok(`${p}: Arabic text present`, ARABIC.test(t));
   }
@@ -53,7 +53,7 @@ const BAD_CLAIM = /in-person|face[- ]to[- ]face|our office|representative|حضو
     const p = `/sa/${lang}/portfolio`;
     const { html } = await get(p);
     const t = text(html);
-    ok(`${p}: India projects shown, but not Delhi Dhamaka Sale and no Waleed`, !/Delhi Dhamaka/i.test(t) && !/waleed/i.test(t) && count(main(html), /<h3 class="text-h3/g) >= 3, count(main(html), /<h3 class="text-h3/g));
+    ok(`${p}: India projects shown (including Waleed Advertising), but not Delhi Dhamaka Sale`, !/Delhi Dhamaka/i.test(t) && /waleed/i.test(t) && count(main(html), /<h3 class="text-h3/g) >= 3, count(main(html), /<h3 class="text-h3/g));
     ok(`${p}: Meta Ads project present`, /Meta Ads|ميتا/.test(t));
   }
 
@@ -120,10 +120,10 @@ const BAD_CLAIM = /in-person|face[- ]to[- ]face|our office|representative|حضو
     }
   }
 
-  // ---- Saudi phone (owner, 2026-12-13): +966 55 577 2900 everywhere, never the previous number
+  // ---- Saudi phone (owner, 2026-12-13): +966 53 183 2629 everywhere, never the previous number
   for (const p of ['/sa/en', '/sa/ar', '/sa/en/pricing', '/sa/ar/about', '/sa/en/contact', '/sa/en/web-development']) {
     const { html } = await get(p);
-    ok(`${p}: Saudi phone is +966 55 577 2900 (tel and WhatsApp), the previous number is gone`, /966\s?55\s?577\s?2900/.test(text(html) + html) && html.includes('wa.me/966555772900') && !/188[ -]?1213|551881213/.test(html), '');
+    ok(`${p}: Saudi phone is +966 53 183 2629 (tel and WhatsApp), the previous number is gone`, /966\s?53\s?183\s?2629/.test(text(html) + html) && html.includes('wa.me/966531832629') && !/188[ -]?1213|551881213/.test(html), '');
   }
 
   // ---- India pages unchanged

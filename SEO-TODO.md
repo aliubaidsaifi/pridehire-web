@@ -7,7 +7,7 @@ Every value below is a clearly-marked placeholder in code (`grep -rn "TODO(" lib
 | `lib/markets.js` `ORG.address` | Only `addressCountry: 'IN'` is emitted in schema | Full real registered Indian address (street, locality, region, postal code) |
 | `lib/markets.js` `ORG.officeLabel/addressDisplay` | Footer still prints "India (Head Office) / Delhi NCR / Remote Delivery Worldwide" (kept byte-for-byte, no visible change) | Same real address; then replace |
 | `lib/markets.js` `sa.businessHours`, `global.businessHours` | Days set, times `null` | Real hours |
-| Saudi number (+966555772900) | In `PHONES.SA`; in schema only. No page displays it yet | Phase 3 decision: which number shows on which page |
+| Saudi number (+966531832629) | In `PHONES.SA`; in schema only. No page displays it yet | Phase 3 decision: which number shows on which page |
 | `lib/markets.js` `global.currency` | `null` | Currency for the global audience |
 | `lib/markets.js` `ORG.ogImagePath` | `/public/og-image.png` does not exist — every social share preview currently 404s | Create a 1200x630 image |
 | `lib/markets.js` `ORG.sameAs` | LinkedIn only | Add other profiles only when real. Footer Instagram icon still links to `#` (visible UI, left alone) |
@@ -100,7 +100,7 @@ Schema describes what the site actually does today, never what it will do. If un
 - **Saudi navbar services dropdown** still lists the global services (Graphic Design, Meta Ads, Google Ads...) and links to global `/services/*` pages (which carry +91 links). Needs the Saudi service set decision; hub rewrite is blocked on the owner.
 - **Arabic:** the Arabic text still links to `/free-audit` and `/contact` (global pages, +91). Before any Arabic page ships: build `/sa/ar/contact` + `/sa/ar/free-audit` (Arabic copy, native review) and repoint.
 - **India:** `/in/*` routes do not exist yet. When built, verify in built HTML that only +91 appears (FooterContact already handles it by path); the Saudi switch link on `/in/*` and the India switch link on `/sa/*` appear automatically only when the other market's hub is live.
-- **Owner confirms:** WhatsApp active on +966 55 577 2900.
+- **Owner confirms:** WhatsApp active on +966 53 183 2629.
 
 - **Booking (2026-11-22):** there is no Calendly account / booking system. Google Meet card, booking section and SITE.calendly removed; secondary CTA reworded "Contact Us". Do not reintroduce booking wording until a real scheduler exists. Trust badge "Free Consultation" (homepage) left as is: owner to decide.
 

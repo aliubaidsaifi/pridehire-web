@@ -15,6 +15,7 @@ import { saNav, saFooterStrings } from '@/lib/sa-nav';
 import BRAND from '@/lib/brand';
 import SiteWhatsApp from '@/components/SiteWhatsApp';
 import { copyFor } from '@/lib/sa-home-copy';
+import { arabicLogo } from '@/lib/brand-logo';
 
 // Page names for the floating WhatsApp message: the service pages by path (other pages use the document title).
 const WA_NAMES = Object.fromEntries(S.LIST.map((p) => [p.path, p.menuTitle || p.title]));
@@ -33,6 +34,7 @@ export default function RootShell({ market = 'global', locale = 'en', fontClass 
   const ar = locale === 'ar'; // Arabic labels for Facebook / Instagram are DRAFT (native review)
   const socials = [['linkedin', ar ? 'لينكدإن' : 'LinkedIn'], ['facebook', ar ? 'فيسبوك' : 'Facebook'], ['instagram', ar ? 'إنستغرام' : 'Instagram']].filter(([k]) => BRAND.social[k]).map(([k, label]) => ({ key: k, label, href: BRAND.social[k] })); // filled URLs only
   const saCopy = copyFor(locale === 'ar' ? 'ar' : 'en'); // Saudi floating-WhatsApp label and message (Arabic is a DRAFT, native review)
+  const logoAr = market === 'sa' && locale === 'ar' ? arabicLogo() : null; // Arabic logo only on /sa/ar, and only once public/brand/logo-ar.png exists
   const footerStrings = market === 'sa' ? saFooterStrings(locale) : null; // Saudi footer + cookie banner labels, in the page language
   return (
     <html lang={loc.lang} dir={loc.dir} className={fontClass} style={{ '--font-display': 'var(--font-body)' }}>
@@ -47,12 +49,12 @@ export default function RootShell({ market = 'global', locale = 'en', fontClass 
         <AiReferrerTracking />
         <MarketBeacon market={market} />
         <SmoothScroll>
-          <OrganizationSchema />
+          <OrganizationSchema logoPath={logoAr ? logoAr.src : undefined} />
           <WebsiteSchema inLanguage={market === 'sa' ? loc.lang : 'en'} />
           <UtilityBar phone={contact.phone} phoneDisplay={contact.display} email={ORG.email} hours={hours} socials={socials} />
-          <Navbar market={market} whatsappHref={waLink(market)} saNav={nav} nav={NAV} serviceColumns={S.MENU} ctaLabel={BRAND.cta.nav} />
+          <Navbar market={market} whatsappHref={waLink(market)} saNav={nav} nav={NAV} serviceColumns={S.MENU} ctaLabel={BRAND.cta.nav} logoAr={logoAr} />
           <main id="main" tabIndex={-1}>{children}</main>
-          <Footer market={market} locale={locale} nav={nav} strings={footerStrings || {}} />
+          <Footer market={market} locale={locale} nav={nav} strings={footerStrings || {}} logoAr={logoAr} />
           {market === 'sa'
             ? <SiteWhatsApp base={`https://wa.me/${contact.whatsapp}`} fallback={saCopy.waFallback} label={saCopy.waLabel} greeting={saCopy.waGreeting} />
             : <SiteWhatsApp base={`https://wa.me/${contact.whatsapp}`} names={WA_NAMES} />}

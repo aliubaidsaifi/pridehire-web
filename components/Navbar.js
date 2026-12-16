@@ -65,7 +65,7 @@ const SA_PATHS = { '/free-audit': '/sa/en/free-audit', '/contact': '/sa/en/conta
 
 // saNav (Saudi pages only, from lib/sa-nav.js): the Saudi service set, linking only to /sa pages. The global site uses NAV + SERVICES.
 // nav / services / ctaLabel / whatsappHref come from the server (RootShell) as props, so the large lib/site.js data module is not shipped inside this client component's bundle.
-export default function Navbar({ market = 'global', saNav = null, nav: NAV = [], serviceColumns = [], ctaLabel = '', whatsappHref = '' }) {
+export default function Navbar({ market = 'global', saNav = null, nav: NAV = [], serviceColumns = [], ctaLabel = '', whatsappHref = '', logoAr = null }) {
   const sa = market === 'sa' && !!saNav;
   const pathname = usePathname() || '/';
   const to = (href) => (market === 'sa' && SA_PATHS[href]) || href;
@@ -111,7 +111,7 @@ export default function Navbar({ market = 'global', saNav = null, nav: NAV = [],
     <header className="sticky top-0 z-50 site-header overflow-x-clip">
       <div className="border-b border-line bg-white/95 backdrop-blur-xl">
         <nav className="container-site flex h-20 items-center justify-between gap-4" aria-label="Main">
-          <Logo href={sa ? saNav.homeHref : '/'} />
+          <Logo href={sa ? saNav.homeHref : '/'} ar={logoAr} />
 
           <ul className="hidden items-center gap-1 lg:flex">
             {navItems.map((item) => {

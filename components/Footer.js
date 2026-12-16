@@ -23,8 +23,8 @@ const COMPANY = [
 // WhatsApp always; LinkedIn / Facebook / Instagram only when their URL is filled in lib/brand.js (no empty or "#" links).
 const SOCIAL = [{ label: 'WhatsApp', href: null, icon: 'whatsapp' }, ...[['LinkedIn', 'linkedin'], ['Facebook', 'facebook'], ['Instagram', 'instagram']].filter(([, k]) => BRAND.social[k]).map(([label, k]) => ({ label, href: BRAND.social[k], icon: k }))];
 
-export default function Footer({ market = 'global', nav = null, strings = {} }) {
-  if (market === 'sa' && nav) return <SaudiFooter nav={nav} strings={strings} />;
+export default function Footer({ market = 'global', nav = null, strings = {}, logoAr = null }) {
+  if (market === 'sa' && nav) return <SaudiFooter nav={nav} strings={strings} logoAr={logoAr} />;
   const inSwitch = inFooterLink({ market: 'global', locale: 'en' });
   const saSwitch = saFooterLink({ market: 'global', locale: 'en' });
   const locations = cityFooterLinks({ market: 'global', locale: 'en' });
@@ -93,7 +93,7 @@ export default function Footer({ market = 'global', nav = null, strings = {} }) 
 }
 
 // ---- Saudi branch. Same FooterFrame, same four columns (brand + contact, Services, Company, Areas we serve) and legal row as the India footer.
-function SaudiFooter({ nav, strings }) {
+function SaudiFooter({ nav, strings, logoAr = null }) {
   const ar = String(nav.homeHref || '').startsWith('/sa/ar');
   const c = copyFor(ar ? 'ar' : 'en'); // layout labels; the Arabic is a DRAFT for the native review (lib/sa-home-copy.js)
   const S = (k, d) => (strings[k] != null ? strings[k] : d);
@@ -110,7 +110,7 @@ function SaudiFooter({ nav, strings }) {
   const columns = (
     <>
       <div>
-        <Logo href={nav.homeHref} dark />
+        <Logo href={nav.homeHref} dark ar={ar ? logoAr : null} />
         <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/70">{c.footAbout}</p>
         <div className="mt-6 space-y-3">
           <p className="text-sm text-white/70">

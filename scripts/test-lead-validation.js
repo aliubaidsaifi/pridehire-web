@@ -25,7 +25,7 @@ const url = (p) => pathToFileURL(path.join(root, p)).href;
   for (const v of ['', ' ', '   ', '\t\n', null, undefined, 5]) ok(`name ${JSON.stringify(v)} refused`, !V.validateLead({ ...good, name: v }).ok);
   ok('one-letter name refused', !V.validateLead({ ...good, name: 'A' }).ok);
   for (const v of ['abc', '123', '12345', '1234567890123456', '0000000', '1111111', '+', '++9190000', '90000a0000', '(((()))', ' ']) ok(`phone ${JSON.stringify(v)} refused when given`, v === ' ' ? V.validateLead({ ...good, email: '', phone: v }).errors.contact : !V.validPhone(v));
-  for (const v of ['+91 90000 00000', '9000000000', '(011) 2345-6789', '+966 55 577 2900', '0091.90000.00000', '+٩٦٦ ٥٥ ٥٧٧ ٢٩٠٠', '1234567', '123456789012345']) ok(`phone ${v} accepted`, V.validPhone(v), v);
+  for (const v of ['+91 90000 00000', '9000000000', '(011) 2345-6789', '+966 53 183 2629', '0091.90000.00000', '+٩٦٦ ٥٥ ٥٧٧ ٢٩٠٠', '1234567', '123456789012345']) ok(`phone ${v} accepted`, V.validPhone(v), v);
   for (const v of ['not provided', 'a@b', '@x.com', 'a b@c.com', 'plain']) ok(`email ${JSON.stringify(v)} refused`, !V.validEmail(v));
   ok('email with spaces around it is accepted (trimmed)', V.validEmail('  a@b.co  '));
   ok('no email and no phone is refused (contact)', V.validateLead({ name: 'Asha Rao', message: 'x' }).errors.contact === V.MESSAGES.contact);

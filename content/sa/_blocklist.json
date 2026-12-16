@@ -2,10 +2,6 @@
   "note": "Patterns that must never appear in Saudi page copy. Enforced by scripts/check-content.js. The owner can extend this list; Arabic equivalents should be added by the native reviewer.",
   "patterns": [
     {
-      "regex": "waleed",
-      "reason": "Waleed Advertising is removed from scope entirely"
-    },
-    {
       "regex": "\\bVAT\\b|ZATCA|e-?invoic|invoice|\\bcontract",
       "reason": "no statements about contracts, invoicing, VAT or ZATCA"
     },

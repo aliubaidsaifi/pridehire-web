@@ -64,8 +64,8 @@ for (const slug of GROWTH) {
   const plan = BL.POST_LINKS[slug]; ok(`${slug}: link plan has 2 services + 1 city page`, !!plan && plan.services.length === 2 && !!plan.city);
   const sa = data.market === 'sa';
   ok(`${slug}: market is ${sa ? 'sa' : 'in'} and matches its slug group`, sa === ['sfda-calorie-labelling-on-menus', 'salla-vs-zid-vs-shopify', 'website-cost-in-saudi-arabia', 'zatca-e-invoicing-for-websites'].includes(slug));
-  if (sa) { ok(`${slug}: Saudi post has no hard-typed SAR amount (prices come from PRICING.sa tokens)`, !/\bSAR\s?\d|\d\s?(SAR|riyal)/i.test(all)); ok(`${slug}: no GST / waleed text`, !/\bGST\b|waleed/i.test(all)); }
-  else ok(`${slug}: India post has no GST / waleed text`, !/\bGST\b|waleed/i.test(all));
+  if (sa) { ok(`${slug}: Saudi post has no hard-typed SAR amount (prices come from PRICING.sa tokens)`, !/\bSAR\s?\d|\d\s?(SAR|riyal)/i.test(all)); ok(`${slug}: no tax-code text`, !new RegExp('\\bG' + 'ST\\b', 'i').test(all)); }
+  else ok(`${slug}: India post has no tax-code text`, !new RegExp('\\bG' + 'ST\\b', 'i').test(all));
   dates.push(data.date);
 }
 const ms = dates.map((d) => new Date(d).getTime()); const today = new Date('2026-12-13').getTime();

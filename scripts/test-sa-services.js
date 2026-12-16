@@ -33,11 +33,11 @@ const HUBS = ['website-software-development', 'seo-digital-growth', 'performance
     ok(`${p}: exactly one h1`, count(html, /<h1[\s>]/g) === 1, count(html, /<h1[\s>]/g));
     ok(`${p}: shared service template (svc-hero, sticky sub-nav, timeline), no old .ph3 shell`, /svc-hero/.test(html) && /svc-tl/.test(html) && !/class="ph3|ph3"/.test(html));
     ok(`${p}: coral closing CTA and mobile bar`, /svc-cta/.test(html) && /svc-bar/.test(html));
-    ok(`${p}: Saudi phone only (+966 55 577 2900), no India number`, /966\s?55\s?577\s?2900/.test(t) && !/\+91/.test(t));
+    ok(`${p}: Saudi phone only (+966 53 183 2629), no India number`, /966\s?53\s?183\s?2629/.test(t) && !/\+91/.test(t));
     ok(`${p}: hours Sun–Thu 9–6 KSA in the page language`, lang === 'ar' ? /الأحد–الخميس 9–6/.test(t) : /Sun–Thu 9–6 KSA/.test(t));
     ok(`${p}: areas Al Khobar / Dammam / Dhahran`, lang === 'ar' ? /الخبر/.test(t) && /الدمام/.test(t) && /الظهران/.test(t) : /Al Khobar/.test(t) && /Dammam/.test(t) && /Dhahran/.test(t));
     ok(`${p}: no in-person meeting claim, no partner note`, !/partner in Al Khobar|شريكنا في الخبر|meet(ing)? in person|face[- ]to[- ]face|نلتقي|اجتماع حضوري/i.test(t));
-    ok(`${p}: no Lighthouse scores, no Waleed, no Delhi`, !/Lighthouse/.test(t) && !/waleed/i.test(t) && !/Delhi/.test(t));
+    ok(`${p}: no Lighthouse scores, no Delhi`, !/Lighthouse/.test(t) && !/Delhi/.test(t));
     ok(`${p}: no Zapier / Make references`, !/Zapier|Make\.com/i.test(t));
     ok(`${p}: language and direction`, lang === 'ar' ? /dir="rtl"/.test(html) && ARABIC.test(t) : /dir="ltr"/.test(html));
     ok(`${p}: swipe hint and Pricing/Cost words are in the page language`, lang === 'ar' ? !/Swipe sideways/.test(t) : true);

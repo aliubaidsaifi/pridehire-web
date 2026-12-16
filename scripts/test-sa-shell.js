@@ -11,7 +11,7 @@ const get = async (p, opts = {}) => { const r = await fetch(BASE + p, { redirect
 const body = (h) => h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '');
 const text = (h) => body(h).replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
 const count = (h, re) => (body(h).match(re) || []).length;
-const SA_PHONE = '+966 55 577 2900';
+const SA_PHONE = '+966 53 183 2629';
 const ARABIC = /[؀-ۿ]/;
 
 (async () => {
@@ -21,7 +21,7 @@ const ARABIC = /[؀-ۿ]/;
     const { status, html } = await get(p);
     ok(`404 ${p}: status 404 and noindex`, status === 404 && /noindex/.test(html), `${status}`);
     ok(`404 ${p}: Saudi root layout (lang ${lang}-SA, dir ${dir}), not the India 404`, html.includes(`\\"lang\\":\\"${lang}-SA\\"`) || html.includes(`lang=\"${lang}-SA\"`) || new RegExp(`${lang}-SA`).test(html), 'no ' + lang + '-SA in the payload');
-    ok(`404 ${p}: Saudi phone and WhatsApp number are in the page`, html.includes('966 55 577 2900') && html.includes('wa.me/966555772900'));
+    ok(`404 ${p}: Saudi phone and WhatsApp number are in the page`, html.includes('966 53 183 2629') && html.includes('wa.me/966531832629'));
     ok(`404 ${p}: links point into /sa/${lang}`, html.includes(`/sa/${lang}`));
     if (lang === 'ar') ok('404 /sa/ar: the page text is Arabic (DRAFT wording)', html.includes('هذه الصفحة في إجازة اليوم') && html.includes('العودة إلى الرئيسية'));
   }
@@ -36,7 +36,7 @@ const ARABIC = /[؀-ۿ]/;
     const href = (a.match(/href="([^"]+)"/) || [])[1] || '';
     const label = (a.match(/aria-label="([^"]+)"/) || [])[1] || '';
     ok(`wa-float ${p}: exactly one floating button`, count(html, /class="wa-float"/g) === 1, count(html, /class="wa-float"/g));
-    ok(`wa-float ${p}: Saudi number 966555772900, never the India number`, href.startsWith('https://wa.me/966555772900?text=') && !/91945/.test(href), href);
+    ok(`wa-float ${p}: Saudi number 966531832629, never the India number`, href.startsWith('https://wa.me/966531832629?text=') && !/91945/.test(href), href);
     ok(`wa-float ${p}: label is in the page language`, lang === 'ar' ? ARABIC.test(label) : label === 'Chat with us on WhatsApp', label);
     ok(`wa-float ${p}: prefilled message is in the page language`, lang === 'ar' ? ARABIC.test(decodeURIComponent(href.split('text=')[1] || '')) : /Hi%20Pride%20Hire/.test(href), href);
   }
@@ -86,7 +86,7 @@ const ARABIC = /[؀-ۿ]/;
     ok(`home ${p}: India layout markers (svc-hero, coral svc-cta, warm services card, timeline, numbered FAQ)`, /svc-hero/.test(b) && /svc-cta/.test(b) && /border-line-warm bg-paper p-8 shadow-soft/.test(b) && /svc-tl-item/.test(b) && /id="faq"/.test(b));
     ok(`home ${p}: no old Saudi classes (class="ph3", hero-bg, sa-home.css)`, !/class="ph3"|class="hero relative|hero-bg|sa-home/.test(b) && !/sa-home/.test((html.match(/<link[^>]*stylesheet[^>]*>/g) || []).join(' ')));
     ok(`home ${p}: Saudi phone on the page, no India number, no tax-code mention`, t.includes(SA_PHONE) && !/\+91/.test(t) && !t.includes('G' + 'ST'));
-    ok(`home ${p}: portfolio tiles are the India projects without Delhi Dhamaka Sale and without Waleed`, /Modora/.test(t) && /The IT Guys/.test(t) && !/Delhi Dhamaka/i.test(t) && !/waleed/i.test(html));
+    ok(`home ${p}: portfolio tiles are the India projects without Delhi Dhamaka Sale`, /Modora/.test(t) && /The IT Guys/.test(t) && !/Delhi Dhamaka/i.test(t));
     ok(`home ${p}: no link to /portfolio or /pricing (Saudi pages come later) and no India-only link`, !/href="\/(portfolio|pricing|services|about|contact)/.test(b.replace(/<footer[\s\S]*?<\/footer>/, '')) );
     ok(`home ${p}: three area chips Al Khobar / Dammam / Dhahran`, lang === 'ar' ? /الخبر/.test(t) && /الدمام/.test(t) : /Al Khobar/.test(t) && /Dammam/.test(t) && /Dhahran/.test(t));
     if (lang === 'ar') ok('home /sa/ar: Arabic H1', ARABIC.test((b.match(/<h1[\s\S]*?<\/h1>/) || [''])[0]));

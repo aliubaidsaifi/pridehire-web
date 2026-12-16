@@ -2,7 +2,7 @@
 /**
  * Final owner checks on a running build (read-only; it never sends a review, lead or email):
  *  A. Portfolio: the three owner-confirmed projects appear on /portfolio in the owner's order (Modora Élan, no own-brand label), the removed projects appear nowhere, names only (no metric, result, description or link), the six old archived
- *     projects have no public page, and Waleed Advertising appears on no Saudi page.
+ *     projects have no public page, and Waleed Advertising is shown on the India and Saudi portfolios.
  *  B. Archived testimonials: none of the four reviewer names or their quotes appears on any public page (every sitemap URL, the six landing pages, the 404 page).
  *  C. components/Reviews.js is gone and nothing imports or references it.
  *  D. /api/review still behaves as designed: GET is refused, a post without the required fields is refused (400), a post with the honeypot filled is accepted silently
@@ -17,17 +17,17 @@ let fails = 0; const ok = (n, c, x = '') => { if (c) console.log('PASS  ' + n); 
 const text = (h) => h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#x27;|&apos;/g, "'").replace(/\s+/g, ' ');
 (async () => {
   // A. portfolio
-  const NAMES = ['Modora Élan', 'Heatlands Construction Ltd.', 'The IT Guys LLC', 'Honey Bagh', 'Shahi Dawakhana', 'QVerseway', 'Adynext', 'Delhi Dhamaka Sale']; // lib/portfolio.js: all eight, in this order (owner, 2026-12)
-  const EXCLUDED = ['Beezhive', 'ProCart']; // removed by the owner for good (Waleed Advertising was removed from the India site too, 2026-12, and is on no Saudi page)
+  const NAMES = ['Modora Élan', 'Heatlands Construction Ltd.', 'The IT Guys LLC', 'Honey Bagh', 'Shahi Dawakhana', 'QVerseway', 'Adynext', 'Waleed Advertising', 'Delhi Dhamaka Sale']; // lib/portfolio.js: all nine, in this order (owner, 2026-12)
+  const EXCLUDED = ['Beezhive', 'ProCart']; // removed by the owner for good (Waleed Advertising was added back on India and Saudi, owner 2026-12)
   const ph = await (await fetch(BASE + '/portfolio')).text(); const pt = text(ph);
   const pos = NAMES.map((n) => pt.indexOf(n));
-  ok('A: all eight projects are on /portfolio', pos.every((p) => p >= 0), NAMES.filter((n, i) => pos[i] < 0).join(', '));
+  ok('A: all nine projects are on /portfolio', pos.every((p) => p >= 0), NAMES.filter((n, i) => pos[i] < 0).join(', '));
   const ORDER = require('../lib/portfolio').featured(99).map((x) => x.name); const pos2 = ORDER.map((n) => pt.indexOf(n));
   ok('A: they appear in the lib/portfolio order (projects with a screenshot first)', pos2.every((p, i) => i === 0 || p > pos2[i - 1]));
   const ul = (((ph.match(/<main[\s\S]*/) || [''])[0]).match(/<ul[^>]*data-projects[^>]*>([\s\S]*?)<\/ul>/) || [])[1] || ''; // inside <main>: the project grid
   const h2 = [...ul.matchAll(/<h3[^>]*>([^<]*)<\/h3>/g)].map((m) => m[1]);
-  ok('A: exactly eight project tiles, one per project', h2.length === 8 && NAMES.every((n) => h2.includes(n)), h2.join('|'));
-  ok('A: Waleed Advertising is not on the India /portfolio or home', !/Waleed/i.test(pt) && !/Waleed/i.test(text(await (await fetch(BASE + '/')).text())) && !fs.existsSync(path.join(root, 'public/work/waleed-advertising.webp')));
+  ok('A: exactly nine project tiles, one per project', h2.length === 9 && NAMES.every((n) => h2.includes(n)), h2.join('|'));
+  ok('A: Waleed Advertising is on the India /portfolio, links to waleedadv.com, and its screenshot exists', /Waleed Advertising/.test(pt) && ph.includes('https://waleedadv.com') && fs.existsSync(path.join(root, 'public/work/waleed-advertising.webp')));
   const dd = (ul.split('<li').find((x) => x.includes('Delhi Dhamaka Sale')) || '');
   ok('A: Delhi Dhamaka Sale is an Ads card: services, one-liner, no link, no website screenshot', /Ads/.test(dd) && dd.includes('Meta Ads · Click-to-WhatsApp campaigns') && dd.includes('Ran Meta click-to-WhatsApp ad campaigns for a gift and crockery store.') && !/<a /.test(dd) && !/<img/.test(dd) && !/delhidhamakasale/.test(ul), dd.slice(0, 200));
   ok('A: Modora Élan lists Meta Ads; the Ads filter chip appears on /portfolio', ((ul.split('<li').find((x) => x.includes('Modora')) || '').includes('Meta Ads')) && />Ads</.test(ph));
@@ -52,8 +52,8 @@ const text = (h) => h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[
   const urls = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace('https://www.pridehire.com', '') || '/');
   ok('A: no project page is in the sitemap', !urls.some((u) => u.startsWith('/portfolio/')));
   const saUrls = urls.filter((u) => u.startsWith('/sa/'));
-  let waleed = []; for (const u of saUrls) { const t = text(await (await fetch(BASE + u)).text()); if (/Waleed/i.test(t)) waleed.push(u); }
-  ok(`A: Waleed Advertising appears on none of the ${saUrls.length} Saudi pages`, waleed.length === 0, waleed.join(','));
+  const saPf = ['/sa/en/portfolio', '/sa/ar/portfolio']; let waleed = []; for (const u of saPf) { const t = text(await (await fetch(BASE + u)).text()); if (!/Waleed/i.test(t)) waleed.push(u); }
+  ok('A: Waleed Advertising is on the Saudi portfolio in English and Arabic', waleed.length === 0, waleed.join(','));
   ok('A: no Saudi page links to /portfolio', (await Promise.all(saUrls.slice(0, 6).map(async (u) => /href="\/portfolio/.test(await (await fetch(BASE + u)).text())))).every((x) => !x));
   ok('A: no tile carries an "Our own brand" label (removed by the owner, 2026-12)', !/Our own brand/.test(ul) && /Modora Élan[\s\S]*?<\/h3>/.test(ul));
   const md = (ph.match(/<meta name="description" content="([^"]*)"/) || [])[1];
