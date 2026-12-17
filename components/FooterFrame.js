@@ -21,7 +21,7 @@ export default function FooterFrame({ top = null, columns, bottom }) {
         )}
         <div className="grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:gap-10">{columns}</div>
         <div className="flex flex-col items-start justify-between gap-4 border-t border-white/15 py-6 text-xs text-white/70 lg:flex-row lg:items-center">{bottom}</div>
-        <svg viewBox="0 0 1200 170" className="ph-wordmark pb-6 pt-2" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet">
+        <svg viewBox="0 0 1200 170" className="ph-wordmark pb-6 pt-2" style={{ direction: 'ltr' }} aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet">
           <text x="0" y="150" textLength="1200" lengthAdjust="spacingAndGlyphs" fill="none" strokeWidth="2" className="stroke-ink-700" fontSize={190} fontWeight={700}>PRIDE HIRE</text>
         </svg>
       </div>
