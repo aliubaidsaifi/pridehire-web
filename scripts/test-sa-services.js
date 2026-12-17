@@ -69,7 +69,8 @@ const HUBS = ['website-software-development', 'seo-digital-growth', 'performance
 
   // ---- hreflang while both languages are live in the preview: each page links en-SA and ar-SA to each other
   const hl = await get('/sa/en/web-development');
-  ok('hreflang (preview, both languages live): en-SA and ar-SA pair present', /hrefLang="en-SA"/i.test(hl.html) && /hrefLang="ar-SA"/i.test(hl.html));
+  const ARLIVE = require('../lib/launch').sa.ar === true; // launch-aware: the pair exists only while Arabic is live; otherwise no ar-SA is advertised
+  ok(`hreflang (launch sa.ar=${require('../lib/launch').sa.ar}): ` + (ARLIVE ? 'en-SA and ar-SA pair present' : 'en-SA only, no ar-SA'), ARLIVE ? /hrefLang="en-SA"/i.test(hl.html) && /hrefLang="ar-SA"/i.test(hl.html) : /hrefLang="en-SA"/i.test(hl.html) && !/hrefLang="ar-SA"/i.test(hl.html));
 
   // ---- Temporary 302 rules (live site, Saudi off): evaluated from next.config.js under NODE_ENV=production
   // `launch` replaces lib/launch.js for the run (the real file says Saudi English is live, so the temporary 302s are off by themselves)
@@ -95,7 +96,7 @@ const HUBS = ['website-software-development', 'seo-digital-growth', 'performance
   const withSa = run({ PH_SHOW_SA: '1' });
   ok('302: switched off when Saudi is shown (PH_SHOW_SA=1)', Array.isArray(withSa) && !withSa.some((x) => x.statusCode === 302), withSa && withSa.filter((x) => x.statusCode === 302).length);
   const launch = fs.readFileSync(path.join(root, 'lib/launch.js'), 'utf8');
-  ok('launch flags: sa.en and sa.ar exist in lib/launch.js', /sa:\s*\{\s*en:\s*(true|false),\s*ar:\s*(true|false|'preview')\s*\}/.test(launch));
+  ok('launch flags: sa.en and sa.ar exist in lib/launch.js', /sa:\s*\{\s*en:\s*(true|false),\s*ar:\s*(true|false|'preview')\s*(,\s*arDraftOk:\s*(true|false)\s*)?\}/.test(launch));
   ok('302: next.config.js keys the rule on LAUNCH.sa.en (switches off automatically)', /LAUNCH\.sa\.en !== true/.test(fs.readFileSync(path.join(root, 'next.config.js'), 'utf8')));
 
   console.log(fails ? `\n${fails} FAILED` : '\nall passed');

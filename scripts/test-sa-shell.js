@@ -52,7 +52,8 @@ const ARABIC = /[؀-ۿ]/;
   ok('restaurant: /sa/en/restaurant-menu-design 301 to /sa/en/restaurant-digital-menu', old.status === 301 && /\/sa\/en\/restaurant-digital-menu$/.test(old.loc || ''), `${old.status} ${old.loc}`);
   const alt = (h) => [...h.matchAll(/<link[^>]*rel="alternate"[^>]*>/g)].map((m) => m[0]);
   const altEn = alt(en.html).join(' ');
-  ok('restaurant: hreflang pairs the two slugs (en-SA -> /sa/en/..., ar-SA -> /sa/ar/...)', /hrefLang="en-SA"[^>]*restaurant-digital-menu|restaurant-digital-menu[^>]*hrefLang="en-SA"/i.test(altEn) && /sa\/ar\/restaurant-digital-menu/.test(altEn), altEn.slice(0, 300));
+  const ARLIVE = require('../lib/launch').sa.ar === true; // launch-aware: pairs only while Arabic is live
+  ok('restaurant: hreflang (' + (ARLIVE ? 'en-SA -> /sa/en/..., ar-SA -> /sa/ar/...' : 'en-SA only while Arabic is not live') + ')', /hrefLang="en-SA"[^>]*restaurant-digital-menu|restaurant-digital-menu[^>]*hrefLang="en-SA"/i.test(altEn) && (ARLIVE ? /sa\/ar\/restaurant-digital-menu/.test(altEn) : !/sa\/ar\//.test(altEn)), altEn.slice(0, 300));
   let stale = [];
   for (const p of ['/sa/en', '/sa/en/about', '/sa/en/creative-branding', '/sa/en/qr-menus', '/sa/en/web-development']) { const { html } = await get(p); if (html.includes('restaurant-menu-design')) stale.push(p); }
   ok('restaurant: no Saudi page links to the old slug', stale.length === 0, stale.join(' '));

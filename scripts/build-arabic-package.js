@@ -19,7 +19,7 @@ const P3_PAGES = ['blog', 'ai-visibility', 'sfda-menu-labelling', 'portfolio'];
 const pagePrio = (id) => (P1_PAGES.includes(id) ? 1 : P3_PAGES.includes(id) ? 3 : 2);
 // Fields that changed after the first review round are priority 1 even on a priority 2 page: the new home FAQ answer about cost (hub, section 5) and the lengthened graphic-design sentence (section 4).
 const P1_FIELDS = new Set(['hub:sections.5.answer', 'hub:sections.5.heading', 'graphic-design:sections.4.answer']);
-const fieldPrio = (id, key) => (P1_FIELDS.has(`${id}:${key}`) || /^nav\./.test(key) ? 1 : pagePrio(id)); // navbar labels are priority 1 wherever they live
+const fieldPrio = (id, key) => (P1_FIELDS.has(`${id}:${key}`) || id === 'hub' || /^nav\./.test(key) ? 1 : pagePrio(id)); // every field of the Arabic home (hub) is Priority 1 (owner, 2026-12-17: it went live as a draft) // navbar labels are priority 1 wherever they live
 const P3_HOME_KEYS = /: (nfTitle|nfBody|nfHome|nfServices)$/; // the 404 page
 const uiPrio = ([e, a, w]) => {
   w = String(w);

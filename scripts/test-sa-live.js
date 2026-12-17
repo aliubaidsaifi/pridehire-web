@@ -15,6 +15,7 @@ const launch = fs.readFileSync(path.join(root, 'lib/launch.js'), 'utf8');
 const pages = fs.readdirSync(path.join(root, 'content/sa')).filter((f) => f.endsWith('.json') && !f.startsWith('_')).map((f) => JSON.parse(fs.readFileSync(path.join(root, 'content/sa', f), 'utf8'))).filter((p) => p.paths && p.id !== 'footer');
 
 (async () => {
+  if (require('../lib/launch').sa.ar === true) { console.log('skipped: this suite covers the Arabic PREVIEW state; Arabic is live (lib/launch.js sa.ar true), see scripts/test-sa-ar-live.js'); process.exit(0); }
   ok("launch flags: sa.en true and sa.ar 'preview' in lib/launch.js", /en:\s*true/.test(launch) && /ar:\s*'preview'/.test(launch));
   ok('content: every Saudi page is approved in English, none in Arabic', pages.every((p) => Object.values(p.fields).filter((f) => f.en.text).every((f) => f.en.reviewStatus === 'approved')) && pages.every((p) => Object.values(p.fields).every((f) => f.ar.reviewStatus !== 'approved')));
   ok('content: every approved English field has the history entry "approved by owner <date> — live review"', pages.every((p) => p.approvalLocked || Object.values(p.fields).filter((f) => f.en.text).every((f) => (f.en.history || []).some((h) => /approved by owner \d{4}-\d{2}-\d{2} — live review/.test(h.note || '')) || f.en.approvedBy)));

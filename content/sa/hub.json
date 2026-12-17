@@ -7,7 +7,6 @@
   },
   "cluster": "Saudi Arabia (national digital-services hub)",
   "notes": "Saudi Arabia-wide digital services only, delivered remotely by the India team,; no in-person meetings. Four equal categories: 1 Website & Software Development, 2 SEO & Digital Growth, 3 Performance Marketing & Lead Generation, 4 Creative & Branding Solutions. CONFIRMED capabilities only (owner list, 2026-11): business websites, landing pages, e-commerce, custom software, basic CRM setup, basic business automation, SEO (technical, on-page, local), AEO and AI visibility, Google Ads and Meta Ads, B2B lead generation, conversion tracking with GA4/GTM/Pixel, digital designing, logo/brand identity/guidelines, digital brochures/catalogues/presentations, digital restaurant menu design, static 3D-style menu design, QR codes linking to a client-hosted URL or PDF. NOT claimed: Saudi office/branch/legal entity or formal partnership; printing, physical products, installation or physical delivery; advanced CRM; Arabic website development; AI agents; WhatsApp automation or integration; guaranteed rankings, leads or sales; unconfirmed clients, awards or results. No proof or client counts; nothing on contracts, invoicing, VAT or ZATCA; no hours, response-time, timeline or pricing claims. The Arabic text predates the EN homepage V2 rewrite (arStale). Internal homepage links: only /sa/en/sfda-menu-labelling until the audited service pages are revised.",
-  "arStale": "EN homepage V2: the Arabic text predates the rewrite and must be corrected and re-reviewed before approval",
   "approvalLocked": "Approvals only via scripts/content-approve-manifest.js (hub-homepage-v2 manifest)",
   "ctaHref": "/sa/en/free-audit",
   "ctaHrefs": {
@@ -737,7 +736,7 @@
         ]
       },
       "ar": {
-        "text": "يعمل السيو على ظهورك في البحث بمرور الوقت، بينما تضع إعلانات جوجل وميتا نشاطك أمام الناس عبر حملات مدفوعة. تعتمد نقطة البداية المناسبة على أهدافك. أخبرنا عن نشاطك وسنوصي بالبدء من أين.",
+        "text": "يعمل السيو على ظهورك في البحث بمرور الوقت، بينما تضع إعلانات جوجل وميتا نشاطك أمام الناس عبر حملات مدفوعة. تعتمد نقطة البداية المناسبة على أهدافك. أخبرنا عن نشاطك وسنوصيك بنقطة البداية المناسبة.",
         "reviewStatus": "draft",
         "reviewedBy": null,
         "reviewedAt": null,
