@@ -152,7 +152,7 @@ function SaudiFooter({ nav, strings, logoAr = null }) {
 
   const bottom = (
     <>
-      <p><span dir="ltr" className="inline-block">© {year} {SITE.name}.</span> {S('footer.rights', 'All rights reserved.')}</p>
+      <p>{ar ? <span>© {year} برايد هاير.</span> : <span dir="ltr" className="inline-block">© {year} {SITE.name}.</span>} {S('footer.rights', 'All rights reserved.')}</p>
       <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
         <Link href="/privacy" className={legal}>{S('footer.privacy', 'Privacy')}</Link>
         <Link href="/terms" className={legal}>{S('footer.terms', 'Terms')}</Link>
@@ -164,5 +164,5 @@ function SaudiFooter({ nav, strings, logoAr = null }) {
       </div>
     </>
   );
-  return <FooterFrame top={top} columns={columns} bottom={bottom} />;
+  return <FooterFrame top={top} columns={columns} bottom={bottom} wordmark={ar ? 'ar' : 'en'} />;
 }
