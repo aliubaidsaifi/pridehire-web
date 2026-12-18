@@ -23,9 +23,9 @@ export default function FooterFrame({ top = null, columns, bottom, wordmark = 'e
         <div className="flex flex-col items-start justify-between gap-4 border-t border-white/15 py-6 text-xs text-white/70 lg:flex-row lg:items-center">{bottom}</div>
         {wordmark === 'ar' ? (
           // Arabic pages: "برايد هاير" in IBM Plex Sans Arabic Bold (the page font), same outline and colour. direction rtl + text-anchor middle at x=50% keeps it centred and on screen;
-          // textLength (spacingAndGlyphs, ~13% scale) fills the width like the English one and never inserts gaps, so the letters stay joined. Natural width at 280px is about 1030.
-          <svg data-wordmark="ar" viewBox="0 0 1200 440" className="ph-wordmark pb-6 pt-2" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet">
-            <text x="50%" y="320" textAnchor="middle" direction="rtl" textLength="1160" lengthAdjust="spacingAndGlyphs" fill="none" strokeWidth="2" className="stroke-ink-700" fontSize={280} fontWeight={700} style={{ fontFamily: "'Plex AR', var(--font-body), system-ui, sans-serif" }}>برايد هاير</text>
+          // Same height as the English wordmark (viewBox 1200x170); the letters are drawn at their natural proportions (no stretching, so they stay joined), which makes the text narrower than the English one.
+          <svg data-wordmark="ar" viewBox="0 0 1200 170" className="ph-wordmark pb-6 pt-2" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet">
+            <text x="50%" y="128" textAnchor="middle" direction="rtl" fill="none" strokeWidth="2" className="stroke-ink-700" fontSize={105} fontWeight={700} style={{ fontFamily: "'Plex AR', var(--font-body), system-ui, sans-serif" }}>برايد هاير</text>
           </svg>
         ) : (
           <svg data-wordmark="en" viewBox="0 0 1200 170" className="ph-wordmark pb-6 pt-2" style={{ direction: 'ltr' }} aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet">

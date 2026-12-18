@@ -3,8 +3,8 @@
  * Footer wordmark + copyright, in a real browser at 1440 and 390 px, on /sa/ar, /sa/en and /.
  *   node scripts/test-footer.js --url=http://localhost:3135
  * /sa/ar: the big outlined wordmark reads "برايد هاير" (Plex AR 700, direction rtl, text-anchor middle), the copyright reads "© <year> برايد هاير. جميع الحقوق محفوظة."
- * /sa/en and /: the wordmark reads "PRIDE HIRE" and the copyright "© <year> Pride Hire." Everywhere: the wordmark is at least 80% of the viewport wide at 1440 (the
- * container is 1200) and fully on screen, no sideways scroll, same outline (stroke-ink-700, no fill), and the footer links are present.
+ * /sa/en and /: the wordmark reads "PRIDE HIRE" and the copyright "© <year> Pride Hire." Everywhere: the wordmark SVG is the same height as the English one, fully on screen
+ * (the Arabic text is narrower: natural letter proportions, centred), no sideways scroll, same outline (stroke-ink-700, no fill), and the footer links are present.
  */
 const { spawn } = require('child_process');
 const BASE = ((process.argv.find((a) => a.startsWith('--url=')) || '--url=' + require('./config').PREVIEW_URL).slice(6));
@@ -24,12 +24,14 @@ let pass = 0, fail = 0; const ok = (n, c, d = '') => { if (c) pass++; else { fai
       const AR = p === '/sa/ar', tag = `${w}px ${p}`;
       await send('Emulation.setDeviceMetricsOverride', { width: w, height: 900, deviceScaleFactor: 1, mobile: w < 500 });
       await send('Page.navigate', { url: BASE + p }); await sleep(3000);
-      const r = await send('Runtime.evaluate', { returnByValue: true, expression: `(async () => { await document.fonts.ready; const f = document.querySelector('footer'); const s = f && f.querySelector('svg.ph-wordmark'); const tx = s && s.querySelector('text'); if (!f || !tx) return { err: 'no footer or wordmark' }; const b = tx.getBoundingClientRect(); const cs = getComputedStyle(tx); const copy = [...f.querySelectorAll('p')].map((x) => x.textContent.replace(/\\s+/g, ' ').trim()).find((x) => x.includes('©')) || ''; return { text: tx.textContent.trim(), kind: s.getAttribute('data-wordmark'), left: Math.round(b.left), width: Math.round(b.width), vw: innerWidth, overflow: document.documentElement.scrollWidth > innerWidth, links: f.querySelectorAll('a').length, fill: tx.getAttribute('fill'), stroke: tx.getAttribute('class'), weight: cs.fontWeight, family: cs.fontFamily, dir: tx.getAttribute('direction'), anchor: tx.getAttribute('text-anchor'), x: tx.getAttribute('x'), copy }; })()`, awaitPromise: true });
+      const r = await send('Runtime.evaluate', { returnByValue: true, expression: `(async () => { await document.fonts.ready; const f = document.querySelector('footer'); const s = f && f.querySelector('svg.ph-wordmark'); const sh = s && Math.round(s.getBoundingClientRect().height); const tx = s && s.querySelector('text'); if (!f || !tx) return { err: 'no footer or wordmark' }; const b = tx.getBoundingClientRect(); const cs = getComputedStyle(tx); const copy = [...f.querySelectorAll('p')].map((x) => x.textContent.replace(/\\s+/g, ' ').trim()).find((x) => x.includes('©')) || ''; return { text: tx.textContent.trim(), kind: s.getAttribute('data-wordmark'), sh, cx: Math.round(b.left + b.width / 2), left: Math.round(b.left), width: Math.round(b.width), vw: innerWidth, overflow: document.documentElement.scrollWidth > innerWidth, links: f.querySelectorAll('a').length, fill: tx.getAttribute('fill'), stroke: tx.getAttribute('class'), weight: cs.fontWeight, family: cs.fontFamily, dir: tx.getAttribute('direction'), anchor: tx.getAttribute('text-anchor'), x: tx.getAttribute('x'), copy }; })()`, awaitPromise: true });
       const v = r.result.result.value || {};
       if (v.err) { ok(`${tag}: footer and wordmark exist`, false, v.err); continue; }
       ok(`${tag}: wordmark text`, v.text === (AR ? 'برايد هاير' : 'PRIDE HIRE'), v.text);
       ok(`${tag}: wordmark kind`, v.kind === (AR ? 'ar' : 'en'), v.kind);
-      ok(`${tag}: wordmark at least 80% of the viewport width (container-limited at 390)`, w === 1440 ? v.width >= w * 0.8 : v.width >= v.vw - 60, `${v.width}/${v.vw}`);
+      if (AR) { ok(`${tag}: Arabic wordmark is centred`, Math.abs(v.cx - w / 2) <= 16, `${v.cx} vs ${w / 2}`); ok(`${tag}: Arabic wordmark at least a quarter of the viewport wide`, v.width >= w * 0.25, `${v.width}`); }
+      else ok(`${tag}: English wordmark at least 80% of the viewport width (container-limited at 390)`, w === 1440 ? v.width >= w * 0.8 : v.width >= v.vw - 60, `${v.width}/${v.vw}`);
+      ok(`${tag}: wordmark SVG height is the English one (${w === 1440 ? 170 : 70}px + padding)`, Math.abs(v.sh - (w === 1440 ? 202 : 82)) <= 4, `${v.sh}`);
       ok(`${tag}: wordmark fully on screen`, v.left >= -2 && v.left + v.width <= w + 2, `${v.left}..${v.left + v.width}`);
       ok(`${tag}: no sideways scroll`, !v.overflow);
       ok(`${tag}: same outline (no fill, stroke-ink-700), weight 700`, v.fill === 'none' && /stroke-ink-700/.test(v.stroke || '') && String(v.weight) === '700', `${v.fill} ${v.stroke} ${v.weight}`);
