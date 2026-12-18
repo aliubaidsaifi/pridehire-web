@@ -1,8 +1,9 @@
 import { NextResponse } from 'next/server';
-import { marketFromRequest, MARKET_LABEL } from '@/lib/lead-market';
+import { leadMarketFromRequest, leadSubject } from '@/lib/lead-market';
 import { validateLead, firstError } from '@/lib/lead-validation';
 
 const TO_EMAIL = process.env.CONTACT_TO_EMAIL || 'hr@pridehire.com';
+const BREVO_URL = process.env.BREVO_API_URL || 'https://api.brevo.com/v3/smtp/email'; // overridable only so scripts/test-lead-market.js can point it at a local fake mail server
 const FROM_EMAIL = process.env.CONTACT_FROM_EMAIL || 'noreply@pridehire.com';
 
 const escapeHtml = (s = '') =>
@@ -25,8 +26,8 @@ export async function POST(request) {
     // Validation (lib/lead-validation.js, the same rules the forms use): name and message required, phone required (India / global) or phone-or-email (Saudi), and every value given must be valid.
     // Invalid input is refused here with 400, before anything is sent to the email service.
     // India / global enquiries need a phone number (email is optional but validated when given); Saudi enquiries keep "phone or email".
-    const market = marketFromRequest(request, data.market);
-    const check = validateLead({ name, email, phone, message }, { requireMessage: true, requirePhone: market !== 'sa' });
+    const lead = leadMarketFromRequest(request, data.path); // market comes from the page route (Referer / page path), never from a form field
+    const check = validateLead({ name, email, phone, message }, { requireMessage: true, requirePhone: lead.market !== 'sa' });
     if (!check.ok) return NextResponse.json({ ok: false, error: firstError(check.errors), errors: check.errors }, { status: 400 });
 
     const apiKey = process.env.BREVO_API_KEY;
@@ -39,7 +40,7 @@ export async function POST(request) {
       <div style="font-family:Inter,Arial,sans-serif;font-size:15px;color:#0e0e12;line-height:1.6">
         <h2 style="margin:0 0 16px">New project enquiry</h2>
         <table cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse">
-          <tr><td style="padding:6px 0;color:#6b6b76;width:130px">Market</td><td><b>${MARKET_LABEL[market]}</b></td></tr>
+          <tr><td style="padding:6px 0;color:#6b6b76;width:130px">Market</td><td><b>${lead.label}</b></td></tr>
           <tr><td style="padding:6px 0;color:#6b6b76">Name</td><td>${escapeHtml(name)}</td></tr>
           <tr><td style="padding:6px 0;color:#6b6b76">Email</td><td>${email.trim() ? `<a href="mailto:${escapeHtml(email.trim())}">${escapeHtml(email.trim())}</a>` : '—'}</td></tr>
           <tr><td style="padding:6px 0;color:#6b6b76">Phone</td><td>${escapeHtml(phone.trim()) || '—'}</td></tr>
@@ -52,15 +53,15 @@ export async function POST(request) {
       </div>
     `;
 
-    const res = await fetch('https://api.brevo.com/v3/smtp/email', {
+    const res = await fetch(BREVO_URL, {
       method: 'POST',
       headers: { 'api-key': apiKey, 'Content-Type': 'application/json', accept: 'application/json' },
       body: JSON.stringify({
         sender: { name: 'PrideHire Website', email: FROM_EMAIL },
         to: [{ email: TO_EMAIL, name: 'PrideHire' }],
         ...(email.trim() ? { replyTo: { email: email.trim(), name } } : {}),
-        subject: `[${market.toUpperCase()}] New enquiry — ${name}${projectType ? ` · ${projectType}` : ''}`,
-        tags: ['website-lead', 'contact-form', `market-${market}`],
+        subject: leadSubject(lead, `New enquiry — ${name}${projectType ? ` · ${projectType}` : ''}`),
+        tags: ['website-lead', 'contact-form', `market-${lead.tag.toLowerCase()}`],
         htmlContent: html,
       }),
     });

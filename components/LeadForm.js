@@ -3,7 +3,6 @@
 import { useEffect, useId, useState } from 'react';
 import { waLink } from '@/lib/markets';
 import { track } from '@/lib/track';
-import { currentMarket } from '@/lib/lead-market';
 import { validateLead, MESSAGES } from '@/lib/lead-validation';
 import BRAND from '@/lib/brand';
 
@@ -46,7 +45,7 @@ export default function LeadForm({ service: serviceProp = '', variant = 'card', 
           name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), company: '',
           projectType: service, budget: '',
           message: `${inline ? 'Home page' : 'Landing page'}: ${service}\nPhone: ${f.phone.trim()}\n\n${f.message.trim() || 'No message'}`,
-          website: f.website, market: currentMarket(),
+          website: f.website, path: window.location.pathname,
         }),
       });
       const data = await res.json().catch(() => ({}));

@@ -1,9 +1,10 @@
 import { NextResponse } from 'next/server';
-import { marketFromRequest, MARKET_LABEL } from '@/lib/lead-market';
+import { leadMarketFromRequest, leadSubject } from '@/lib/lead-market';
 import { validateLead, firstError } from '@/lib/lead-validation';
 import BRAND from '@/lib/brand';
 
 const TO_EMAIL = process.env.CONTACT_TO_EMAIL || 'contact@pridehire.com';
+const BREVO_URL = process.env.BREVO_API_URL || 'https://api.brevo.com/v3/smtp/email'; // overridable only so scripts/test-lead-market.js can point it at a local fake mail server
 const FROM_EMAIL = process.env.CONTACT_FROM_EMAIL || 'noreply@pridehire.com';
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -30,24 +31,24 @@ export async function POST(request) {
       return NextResponse.json({ ok: false, error: 'Not configured yet.' }, { status: 503 });
     }
 
-    const market = marketFromRequest(request, d.market);
+    const lead = leadMarketFromRequest(request, d.path); const market = lead.market; // market comes from the page route (Referer / page path), never from a form field
     const rows = [
-      ['Market', MARKET_LABEL[market]], ['Name', d.name], ['Business', d.businessName], ['Has website', d.hasWebsite],
+      ['Market', lead.label], ['Name', d.name], ['Business', d.businessName], ['Has website', d.hasWebsite],
       ['Website', d.websiteUrl], ['Google Maps', d.mapsLink], ['Email', d.email],
       ['Phone', d.phone], ['Service', d.service], ['Budget', d.budget],
       ['Start', d.startWhen], ['Message', d.message],
     ].filter(([, v]) => v).map(([k, v]) => `<p><b>${k}:</b> ${esc(v)}</p>`).join('');
 
     // notify team
-    const notify = await fetch('https://api.brevo.com/v3/smtp/email', {
+    const notify = await fetch(BREVO_URL, {
       method: 'POST',
       headers: { 'api-key': apiKey, 'Content-Type': 'application/json', accept: 'application/json' },
       body: JSON.stringify({
         sender: { name: 'Pride Hire Website', email: FROM_EMAIL },
         to: [{ email: TO_EMAIL, name: 'Pride Hire' }],
         replyTo: { email: d.email, name: d.name },
-        subject: `🔍 [${market.toUpperCase()}] New audit request — ${d.name}`,
-        tags: ['website-lead', 'audit-form', `market-${market}`],
+        subject: leadSubject(lead, `🔍 New audit request — ${d.name}`),
+        tags: ['website-lead', 'audit-form', `market-${lead.tag.toLowerCase()}`],
         htmlContent: `<div style="font-family:Inter,Arial,sans-serif;font-size:15px;color:#0a0a0b;line-height:1.6"><h2>New free-audit request</h2>${rows}</div>`,
       }),
     });
@@ -57,7 +58,7 @@ export async function POST(request) {
     }
 
     // thank-you to customer (best-effort)
-    fetch('https://api.brevo.com/v3/smtp/email', {
+    fetch(BREVO_URL, {
       method: 'POST',
       headers: { 'api-key': apiKey, 'Content-Type': 'application/json', accept: 'application/json' },
       body: JSON.stringify({

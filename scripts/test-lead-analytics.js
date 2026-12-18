@@ -63,7 +63,7 @@ const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } els
   const lead = JSON.parse(await ev('JSON.stringify(window.__leads.filter(l=>/api\\/contact/.test(l.url)))'));
   ok('contact form: exactly one POST to /api/contact', lead.length === 1, JSON.stringify(lead).slice(0, 200));
   const b = lead[0] && lead[0].body || {};
-  ok('contact form payload carries market "sa", the chosen category, name, email, message, and an empty honeypot', b.market === 'sa' && b.projectType === 'SEO & Digital Growth' && b.name === 'Test Person' && b.email === 'test@example.com' && /only a test/.test(b.message || '') && (b.website || '') === '', JSON.stringify(b).slice(0, 220));
+  ok('contact form payload carries the page path "/sa/en/contact" (no market), the chosen category, name, email, message, and an empty honeypot', b.path === '/sa/en/contact' && !('market' in b) && b.projectType === 'SEO & Digital Growth' && b.name === 'Test Person' && b.email === 'test@example.com' && /only a test/.test(b.message || '') && (b.website || '') === '', JSON.stringify(b).slice(0, 220));
   const evs = JSON.parse(await ev(`JSON.stringify((window.dataLayer||[]).filter(e=>e.event==='Contact'||e.event==='SubmitForm').map(e=>({event:e.event,market:e.market,hasId:!!e.event_id})))`));
   ok('contact form: Contact and SubmitForm events are pushed with market "sa" and an event id', evs.length === 2 && evs.every((e) => e.market === 'sa' && e.hasId), JSON.stringify(evs));
   ok('contact form: the success message replaces the form', (await ev("!document.querySelector('form')")) === true);
@@ -77,7 +77,7 @@ const ok = (n, c, x = '') => { if (c) { pass++; console.log('PASS  ' + n); } els
   await ev(setVal('input[type=email]', 'audit@example.com')); await ev(setVal('input[placeholder*="."], input[type=text]:not([aria-hidden])', 'https://example.com'));
   await ev("document.querySelector('form button[type=submit]').click(); 1"); await sleep(1500);
   const al = JSON.parse(await ev('JSON.stringify(window.__leads.filter(l=>/api\\/audit/.test(l.url)))'));
-  ok('free-audit form: exactly one POST to /api/audit with market "sa"', al.length === 1 && al[0].body && al[0].body.market === 'sa', JSON.stringify(al).slice(0, 220));
+  ok('free-audit form: exactly one POST to /api/audit with the page path "/sa/en/free-audit" (no market)', al.length === 1 && al[0].body && /^\/sa\/en\/free-audit$/.test(al[0].body.path || '') && !('market' in al[0].body), JSON.stringify(al).slice(0, 220));
   const adl = JSON.parse(await ev(`JSON.stringify((window.dataLayer||[]).filter(e=>e.event==='AuditRequest'||e.event==='SubmitForm').map(e=>({event:e.event,market:e.market,label:e.label,service:e.service,hasEmail:'email' in e})))`));
   ok('free-audit form: pushes AuditRequest and SubmitForm to the dataLayer (market sa, label, service, no email or phone)', adl.length === 2 && adl.some((e) => e.event === 'AuditRequest') && adl.every((e) => e.market === 'sa' && e.label === 'Free audit' && !!e.service && !e.hasEmail), JSON.stringify(adl));  ws.close(); proc.kill();
   console.log(`\n${fail ? fail + ' FAILED, ' : 'all '}${pass} passed`);

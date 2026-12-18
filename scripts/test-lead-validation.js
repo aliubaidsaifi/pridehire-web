@@ -52,7 +52,7 @@ const url = (p) => pathToFileURL(path.join(root, p)).href;
   const origLog = console.warn; console.warn = () => {}; const origErr = console.error; console.error = () => {};
   for (const route of ['contact', 'audit']) {
     const POST = await load(route);
-    const base = route === 'contact' ? { name: 'Asha Rao', email: 'asha@example.com', phone: '+91 90000 00000', company: '', projectType: 'SEO', budget: '', message: 'Hello there', website: '', market: 'in' } : { name: 'Asha Rao', email: 'asha@example.com', phone: '', businessName: 'Rao Traders', service: 'SEO', message: '', website: '', market: 'in' };
+    const base = route === 'contact' ? { name: 'Asha Rao', email: 'asha@example.com', phone: '+91 90000 00000', company: '', projectType: 'SEO', budget: '', message: 'Hello there', website: '', path: '/contact' } : { name: 'Asha Rao', email: 'asha@example.com', phone: '', businessName: 'Rao Traders', service: 'SEO', message: '', website: '', path: '/contact' };
     const refuse = async (label, body, raw) => { const r = await call(POST, body, raw); ok(`${route}: ${label} -> 400 and nothing sent`, r.status === 400 && r.sends === 0 && r.json.ok === false && !!r.json.error, `status ${r.status}, sends ${r.sends}, ${JSON.stringify(r.json).slice(0, 120)}`); return r; };
     await refuse('empty object', {});
     await refuse('whitespace-only name', { ...base, name: '   ' });
@@ -69,7 +69,7 @@ const url = (p) => pathToFileURL(path.join(root, p)).href;
       await refuse('blank message', { ...base, message: '   ' });
       await refuse('neither email nor phone', { ...base, email: '', phone: '' });
       await refuse('India / global: email only (phone is required)', { ...base, phone: '' });
-      const sa = await call(POST, { ...base, phone: '', market: 'sa' });
+      const sa = await call(POST, { ...base, phone: '', path: '/sa/en/contact' });
       ok('contact: Saudi keeps phone-or-email (email only is accepted)', sa.status === 200 && sa.sends === 1, JSON.stringify(sa).slice(0, 160));
       const r = await call(POST, { ...base, email: '', phone: '+91 90000 00000' });
       ok('contact: phone only (no email) is accepted, sent once, and has no reply-to', r.status === 200 && r.sends === 1 && !r.first.body.replyTo && /Phone/.test(r.first.body.htmlContent) && /\+91 90000 00000/.test(r.first.body.htmlContent), JSON.stringify(r).slice(0, 200));

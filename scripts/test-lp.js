@@ -2,7 +2,7 @@
 /**
  * Paid landing pages (/lp/<slug>): every page answers 200 with a noindex robots tag, one H1, the lead form (twice: hero and closing band), phone / email / WhatsApp
  * links, FAQ schema; carries no named reviewers, no rating, no headline statistic and no result figure; and the form still submits (browser test): one POST to
- * /api/contact with the page's service, market, name and phone, then Lead and SubmitForm events with an event id. The lead API is replaced inside the page by a
+ * /api/contact with the page's service, page path, name and phone, then Lead and SubmitForm events with an event id. The lead API is replaced inside the page by a
  * recorder, so no email or CRM entry is ever created.
  *   node scripts/test-lp.js --url=http://localhost:3134
  */
@@ -61,7 +61,7 @@ const ok = (n, c, x = '') => { if (c) pass++; else { fail++; console.log('FAIL  
     const leads = JSON.parse(await ev('JSON.stringify(window.__leads.filter(l=>/api\\/contact/.test(l.url)))'));
     ok(`${slug}: exactly one POST to /api/contact`, leads.length === 1, JSON.stringify(leads).slice(0, 160));
     const b = (leads[0] && leads[0].body) || {};
-    ok(`${slug}: payload carries the page's service, the name, the phone and a market`, b.projectType === badge && b.name === 'Test Person' && /Landing page: /.test(b.message || '') && /\+91 90000 00000/.test(b.message || '') && !!b.market && (b.website || '') === '', JSON.stringify(b).slice(0, 200));
+    ok(`${slug}: payload carries the page's service, the name, the phone and the page path (no market)`, b.projectType === badge && b.name === 'Test Person' && /Landing page: /.test(b.message || '') && /\+91 90000 00000/.test(b.message || '') && /^\/lp\//.test(b.path || '') && !('market' in b) && (b.website || '') === '', JSON.stringify(b).slice(0, 200));
     const evs = JSON.parse(await ev(`JSON.stringify((window.dataLayer||[]).filter(e=>e.event==='Lead'||e.event==='SubmitForm').map(e=>({event:e.event,label:e.label,hasId:!!e.event_id,market:e.market})))`));
     ok(`${slug}: Lead and SubmitForm events are pushed with the service label and an event id`, evs.length === 2 && evs.every((e) => e.label === badge && e.hasId), JSON.stringify(evs));
     ok(`${slug}: the thank-you message is shown`, /Thank you, Test/.test(await ev('document.body.innerText')));

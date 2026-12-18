@@ -4,7 +4,6 @@ import { useEffect, useState } from 'react';
 import { SITE, SERVICES } from '@/lib/site';
 import { contactFor, waLink, telLink, getMarket } from '@/lib/markets';
 import { track } from '@/lib/track';
-import { currentMarket } from '@/lib/lead-market';
 import { validPhone, MESSAGES, MESSAGES_AR } from '@/lib/lead-validation';
 import '../app/sa-home.css';
 import BRAND from '@/lib/brand';
@@ -80,7 +79,7 @@ export default function ContactPage({ market = 'global', strings = null }) {
     try {
       const res = await fetch('/api/contact', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), company: '', projectType: f.service, budget: '', message: `Phone: ${f.phone || '—'}\n\n${f.message}`, website: f.website, market: sa ? 'sa' : currentMarket() }),
+        body: JSON.stringify({ name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), company: '', projectType: f.service, budget: '', message: `Phone: ${f.phone || '—'}\n\n${f.message}`, website: f.website, path: window.location.pathname }),
       });
       const data = await res.json().catch(() => ({}));
       if (res.status === 400 && data.error && !sa) { setStatus('idle'); setError(data.error); return; }

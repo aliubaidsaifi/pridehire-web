@@ -3,7 +3,6 @@
 import { useEffect, useState } from 'react';
 import SectionHeader from '@/components/SectionHeader';
 import { SITE, SERVICES } from '@/lib/site';
-import { currentMarket } from '@/lib/lead-market';
 import { track } from '@/lib/track';
 import { validPhone, MESSAGES, MESSAGES_AR } from '@/lib/lead-validation';
 import '../app/sa-home.css';
@@ -45,7 +44,7 @@ export default function FreeAuditPage({ market = 'global', strings = null }) {
     if (f.phone.trim() && !validPhone(f.phone)) { setError(S('err.phone', document.documentElement.lang.startsWith('ar') ? MESSAGES_AR.phoneInvalid : MESSAGES.phoneInvalid)); return; }
     setError(''); setStatus('sending');
     try {
-      const res = await fetch('/api/audit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...f, name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), market: sa ? 'sa' : currentMarket() }) });
+      const res = await fetch('/api/audit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...f, name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), path: window.location.pathname }) });
       const data = await res.json().catch(() => ({}));
       if (res.status === 400 && data.error && !sa) { setStatus('idle'); setError(data.error); return; }
       if (!res.ok || !data.ok) throw new Error(data.error || 'Failed');
