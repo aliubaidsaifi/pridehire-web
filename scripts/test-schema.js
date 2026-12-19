@@ -1,5 +1,5 @@
 // Structured-data validation. Fetches every URL in /sitemap.xml (plus the Arabic Saudi twins of the /sa/en pages) from a RUNNING server and checks the JSON-LD of each page:
-//   every page   : all ld+json blocks parse; one Organization (sameAs = LinkedIn + Instagram + Facebook, founder Person "Ubaid Saifi", areaServed, no empty values); one WebSite
+//   every page   : all ld+json blocks parse; one Organization (sameAs = LinkedIn + Instagram + Facebook, founder Person "Muhammad Suhail", areaServed, no empty values); one WebSite
 //   non-home page: exactly ONE BreadcrumbList; >= 2 items; positions 1..n; first = Home; last item URL = the page URL; every item URL is in the sitemap (or is an Arabic twin)
 //   blog post    : BlogPosting with author Person "Ubaid Saifi", publisher Organization, headline, datePublished
 //   /pricing     : Service whose offers are Offer nodes with priceCurrency + priceSpecification (also /sa/en/pricing, /sa/ar/pricing)
@@ -55,7 +55,7 @@ const hasEmpty = (o, path = '') => {
       const o = org[0];
       const sa = o.sameAs || [];
       ok(`${path}: Organization.sameAs has LinkedIn, Instagram and Facebook`, ['linkedin.com', 'instagram.com', 'facebook.com'].every((d) => sa.some((u) => u.includes(d))));
-      ok(`${path}: Organization.founder is Person "Ubaid Saifi"`, o.founder && o.founder['@type'] === 'Person' && o.founder.name === 'Ubaid Saifi');
+      ok(`${path}: Organization.founder is Person "Muhammad Suhail"`, o.founder && o.founder['@type'] === 'Person' && o.founder.name === 'Muhammad Suhail' && o.founder.jobTitle === 'Founder & Sr Graphic Designer');
       ok(`${path}: Organization.areaServed is present`, Array.isArray(o.areaServed) ? o.areaServed.length > 0 : !!o.areaServed);
       ok(`${path}: Organization has no empty values`, !hasEmpty(o), hasEmpty(o) || '');
     }

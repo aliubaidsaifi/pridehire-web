@@ -6,7 +6,7 @@ import BlogCover from '@/components/BlogCover';
 import FromOurWork from '@/components/FromOurWork';
 import ShareLinks from '@/components/ShareLinks';
 import { Sec } from '@/components/service/Sections';
-import { BreadcrumbSchema, FaqSchema, WebPageSchema, founderPerson, FOUNDER } from '@/components/Schema';
+import { BreadcrumbSchema, FaqSchema, WebPageSchema, authorPerson, AUTHOR } from '@/components/Schema';
 import { saPost, saPosts, withToc } from '@/lib/sa-posts';
 import { saNav } from '@/lib/sa-nav';
 import { findSaPage, copyOf } from '@/lib/city-pages';
@@ -41,12 +41,12 @@ export default function SaPostPage({ slug }) {
     ...(cityPage ? [{ href: plan.city, title: copyOf(cityPage, 'en').title, kind: 'Near you' }] : []),
   ];
   const exp = experienceFor(path, 'sa', 'en');
-  const founder = T.visibleMembers().find((m) => m.name === FOUNDER.name);
+  const founder = T.visibleMembers().find((m) => m.name === AUTHOR.name);
   const others = saPosts().filter((p) => p.slug !== slug).slice(0, 3);
   const blog = nav.blog;
   const schema = {
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: post.meta.title, description: post.meta.excerpt, datePublished: post.meta.date, inLanguage: 'en-SA',
-    author: founderPerson(), publisher: { '@type': 'Organization', '@id': `${CANONICAL_HOST}/#organization`, name: 'Pride Hire' }, mainEntityOfPage: absoluteUrl(path),
+    author: authorPerson(), publisher: { '@type': 'Organization', '@id': `${CANONICAL_HOST}/#organization`, name: 'Pride Hire' }, mainEntityOfPage: absoluteUrl(path),
   };
   const crumbs = [{ name: 'Home', path: '/sa/en' }, ...(blog ? [{ name: blog.label, path: blog.href }] : []), { name: post.meta.title, path }];
 
@@ -77,7 +77,7 @@ export default function SaPostPage({ slug }) {
             {post.meta.excerpt && <p className="lead mt-6">{post.meta.excerpt}</p>}
             <p className="mt-6 flex items-center gap-3 text-sm font-semibold text-ink">
               <span className="icon-chip !h-9 !w-9 !rounded-pill"><Icon name="users" className="h-4 w-4" /></span>
-              By {FOUNDER.name}, {FOUNDER.jobTitle}
+              By {AUTHOR.name}, {AUTHOR.jobTitle}
             </p>
           </div>
         </div>
@@ -121,10 +121,10 @@ export default function SaPostPage({ slug }) {
               </aside>
             )}
             <aside aria-label="About the author" className="mt-8 flex items-start gap-4 rounded-2xl border border-line-warm p-6">
-              <span className="grid h-12 w-12 flex-none place-items-center rounded-pill bg-ink text-sm font-semibold text-white" aria-hidden>{T.initials(FOUNDER.name)}</span>
+              <span className="grid h-12 w-12 flex-none place-items-center rounded-pill bg-ink text-sm font-semibold text-white" aria-hidden>{T.initials(AUTHOR.name)}</span>
               <div>
                 <p className="text-xs font-semibold uppercase tracking-wider text-muted">Written by</p>
-                <p className="mt-1 text-lg font-semibold text-ink">{FOUNDER.name}, {FOUNDER.jobTitle}</p>
+                <p className="mt-1 text-lg font-semibold text-ink">{AUTHOR.name}, {AUTHOR.jobTitle}</p>
                 {founder && <p className="mt-1 text-sm text-muted">{founder.bio}</p>}
               </div>
             </aside>

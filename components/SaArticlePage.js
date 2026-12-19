@@ -32,7 +32,7 @@ export default function SaArticlePage({ id, lang = 'en' }) {
   const allQuestions = view.sections.length > 0 && view.sections.every((s) => /[?؟]\s*$/.test(s.heading));
   const others = nav.articles.filter((a) => a.id !== id);
   const toc = view.sections.map((s, i) => ({ id: `q-${i + 1}`, label: s.heading }));
-  const author = { '@type': 'Person', name: 'Ubaid Saifi', jobTitle: 'Founder', worksFor: { '@type': 'Organization', name: 'Pride Hire' } };
+  const author = { '@type': 'Person', name: 'Ubaid Saifi', jobTitle: 'Developer', worksFor: { '@type': 'Organization', name: 'Pride Hire' } };
   const article = { '@context': 'https://schema.org', '@type': 'Article', headline: view.h1, description: view.description, inLanguage: ar ? 'ar-SA' : 'en-SA', author, publisher: { '@type': 'Organization', name: 'Pride Hire' }, mainEntityOfPage: absoluteUrl(view.path) };
 
   return (

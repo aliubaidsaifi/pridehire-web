@@ -6,10 +6,15 @@ const BASE = CANONICAL_HOST;
 const ld = (schema) => <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
 const dropNulls = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== null && v !== undefined && v !== ''));
 
-/** The founder, one Person node reused by Organization.founder and by every Article author. Real person (lib/team.js); LinkedIn/photo added only when supplied there. */
-export const FOUNDER = { name: 'Ubaid Saifi', jobTitle: 'Founder', slug: 'ubaid-saifi' };
+/** The founder: Person node for Organization.founder. Real person (lib/team.js); LinkedIn/photo added only when supplied there. */
+export const FOUNDER = { name: 'Muhammad Suhail', jobTitle: 'Founder & Sr Graphic Designer', slug: 'muhammad-suhail' };
 export function founderPerson() {
   return dropNulls({ '@type': 'Person', '@id': `${BASE}/#founder`, name: FOUNDER.name, jobTitle: FOUNDER.jobTitle, url: absoluteUrl('/about'), worksFor: { '@id': `${BASE}/#organization` } });
+}
+/** The blog author (writes and publishes the posts): Developer. One Person node reused by every Article / BlogPosting author. */
+export const AUTHOR = { name: 'Ubaid Saifi', jobTitle: 'Developer', slug: 'ubaid-saifi' };
+export function authorPerson() {
+  return dropNulls({ '@type': 'Person', '@id': `${BASE}/#author`, name: AUTHOR.name, jobTitle: AUTHOR.jobTitle, url: absoluteUrl('/about'), worksFor: { '@id': `${BASE}/#organization` } });
 }
 
 /** Countries we actively serve (market.serving === true). Drives Organization.areaServed and Service.areaServed. */

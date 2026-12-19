@@ -76,8 +76,8 @@ const about = {
       'نعمل عن بُعد من الهند مع شركات في المملكة العربية السعودية، عبر واتساب والهاتف والبريد الإلكتروني. وكل ما نسلمه رقمي.',
     ] },
     team: { eyebrow: 'الفريق', title: 'الأشخاص', accent: 'خلف العمل.', lead: 'فريق صغير، لذلك تتحدث دائمًا مع من ينفّذ العمل.', linkedin: 'على لينكدإن', members: {
-      'ubaid-saifi': { role: 'المؤسس ومطوّر رئيسي', bio: 'يبني المواقع والأتمتة، وهو نقطة اتصالك الرئيسية.' },
-      'muhammad-suhail': { role: 'قائد التصميم والهوية البصرية', bio: 'يصمم الشعارات والهويات البصرية والمطبوعات وتصاميم الإعلانات.' },
+      'ubaid-saifi': { role: 'مطوّر', bio: 'يبني المواقع والأتمتة، وهو نقطة اتصالك الرئيسية.' },
+      'muhammad-suhail': { role: 'المؤسس ومصمم جرافيك أول', bio: 'يصمم الشعارات والهويات البصرية والمطبوعات وتصاميم الإعلانات.' },
     } },
     values: { eyebrow: 'ما نؤمن به', title: 'أربعة أمور', accent: 'نلتزم بها.', lead: 'القواعد التي نعمل بها، مهما كان حجم المشروع.', items: [
       ['نصيحة صادقة', 'نخبرك بما تحتاجه وما لا تحتاجه، حتى لو كان ذلك يعني مشروعًا أصغر.'],
@@ -100,13 +100,13 @@ const about = {
 // Article pages (blog index, AI visibility, SFDA guide): labels and the per-article category chip / cover. Author line on every article.
 const articles = {
   en: {
-    home: 'Home', onPage: 'On this page', author: 'Ubaid Saifi, Founder', byline: 'By', readMin: 'min read', readArticle: 'Read the article', allPosts: 'All posts', filterAria: 'Filter by category', noPosts: 'No articles in this category yet.',
+    home: 'Home', onPage: 'On this page', author: 'Ubaid Saifi, Developer', byline: 'By', readMin: 'min read', readArticle: 'Read the article', allPosts: 'All posts', filterAria: 'Filter by category', noPosts: 'No articles in this category yet.',
     related: 'Related service', learnMore: 'Learn more', reviewed: 'Reviewed', breadcrumb: 'Breadcrumb', wa: 'Message us on WhatsApp',
     cats: { 'ai-visibility': 'AI visibility', 'sfda-menu-labelling': 'SFDA guide' }, covers: { 'ai-visibility': 'ai-search-visibility', 'sfda-menu-labelling': '' },
     blogEyebrow: 'Blog',
   },
   ar: {
-    home: 'الرئيسية', onPage: 'في هذه الصفحة', author: 'عبيد سيفي، المؤسس', byline: 'بقلم', readMin: 'دقيقة قراءة', readArticle: 'اقرأ المقال', allPosts: 'كل المقالات', filterAria: 'تصفية بحسب الفئة', noPosts: 'لا توجد مقالات في هذه الفئة بعد.',
+    home: 'الرئيسية', onPage: 'في هذه الصفحة', author: 'عبيد سيفي، المطوّر', byline: 'بقلم', readMin: 'دقيقة قراءة', readArticle: 'اقرأ المقال', allPosts: 'كل المقالات', filterAria: 'تصفية بحسب الفئة', noPosts: 'لا توجد مقالات في هذه الفئة بعد.',
     related: 'خدمة ذات صلة', learnMore: 'اعرف المزيد', reviewed: 'روجع في', breadcrumb: 'مسار التنقل', wa: 'راسلنا على واتساب',
     cats: { 'ai-visibility': 'الظهور في الذكاء الاصطناعي', 'sfda-menu-labelling': 'دليل هيئة الغذاء والدواء' }, covers: { 'ai-visibility': 'ai-search-visibility', 'sfda-menu-labelling': '' },
     blogEyebrow: 'المدونة',

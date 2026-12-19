@@ -74,7 +74,7 @@ const BAD_CLAIM = /in-person|face[- ]to[- ]face|our office|representative|حضو
     const p = `/sa/${lang}/${id}`;
     const { html } = await get(p);
     const t = text(html);
-    ok(`${p}: author line (Ubaid Saifi / عبيد سيفي)`, lang === 'ar' ? /عبيد سيفي/.test(t) : /Ubaid Saifi, Founder/.test(t));
+    ok(`${p}: author line (Ubaid Saifi / عبيد سيفي)`, lang === 'ar' ? /عبيد سيفي/.test(t) : /Ubaid Saifi, Developer/.test(t));
     ok(`${p}: prose-ph reading body, sections with q-N anchors, on-this-page list`, /prose-ph/.test(html) && /id="q-1"/.test(html) && /href="#q-2"/.test(html));
     ok(`${p}: branded cover (svg scene or generic panel) with category chip`, /aria-hidden="true"[^>]*class="relative isolate/.test(html) || /relative isolate/.test(html));
     const j = ld(html);
