@@ -53,7 +53,7 @@ const BAD_CLAIM = /in-person|face[- ]to[- ]face|our office|representative|حضو
     const p = `/sa/${lang}/portfolio`;
     const { html } = await get(p);
     const t = text(html);
-    ok(`${p}: India projects shown (including Waleed Advertising), but not Delhi Dhamaka Sale`, !/Delhi Dhamaka/i.test(t) && /waleed/i.test(t) && count(main(html), /<h3 class="text-h3/g) >= 3, count(main(html), /<h3 class="text-h3/g));
+    ok(`${p}: India projects shown, but not Delhi Dhamaka Sale or Waleed Advertising`, !/Delhi Dhamaka/i.test(t) && !/waleed/i.test(t) && count(main(html), /<h3 class="text-h3/g) >= 3, count(main(html), /<h3 class="text-h3/g));
     ok(`${p}: Meta Ads project present`, /Meta Ads|ميتا/.test(t));
   }
 

@@ -6,7 +6,7 @@
     "ar": "/sa/ar/portfolio"
   },
   "cluster": "portfolio (Saudi)",
-  "notes": "Saudi portfolio page (round 4): the India projects except Delhi Dhamaka Sale (lib/portfolio.js forMarket(\"sa\")); Waleed stays blocked. Project names stay in English. Arabic is an unreviewed draft.",
+  "notes": "Saudi portfolio page (round 4): the India projects except Delhi Dhamaka Sale (lib/portfolio.js forMarket(\"sa\")); Waleed Advertising removed (owner, 2026-12-20). Project names stay in English. Arabic is an unreviewed draft.",
   "ctaHref": "/sa/en/free-audit",
   "ctaHrefs": {
     "en": "/sa/en/free-audit",
